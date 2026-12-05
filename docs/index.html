@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This One Too? Item-Level Confirmation Before Irreversible Actions in Tool-Using Agents</title>
+<meta name="description" content="Item-level confirmation checks each item of an irreversible call, runs the clear items and asks the user once about the doubtful ones. Results for nine models on 96 scenarios.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="This One Too? Item-Level Confirmation Before Irreversible Actions in Tool-Using Agents">
+<meta property="og:description" content="Item-level confirmation checks each item of an irreversible call, runs the clear items and asks the user once about the doubtful ones. Results for nine models on 96 scenarios.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004488'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/source-sans-3-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-700.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#abstract">Skip to the abstract</a>
+
+<nav class="bar" id="bar" aria-label="Sections">
+  <div class="bar-links">
+    <a href="#try">Example</a>
+    <a href="#abstract">Abstract</a>
+    <a href="#how">Method</a>
+    <a href="#findings">Results</a>
+    <a href="#use">Code</a>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <h1>This One Too?</h1>
+  <p class="subtitle">Item-Level Confirmation Before Irreversible Actions in Tool-Using Agents</p>
+  <p class="authors"><span>Yu Wang</span><span>Minyuan Zhu</span></p>
+  <nav class="pills" aria-label="Project resources">
+    <span class="pill soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Paper <small>soon</small></span>
+    <a class="pill" href="https://github.com/Daveyuwang/item-level-confirmation"><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
+    <a class="pill" href="https://huggingface.co/datasets/limbo23/item-level-confirmation"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"/></svg>Task set</a>
+  </nav>
+  <p class="tagline">Confirming a whole call makes the user review every item.<br><strong>Item-level confirmation</strong> asks about the items in doubt and runs the rest.</p>
+</header>
+
+<section class="wrap" id="try" aria-labelledby="tryTitle">
+  <div class="card demo">
+    <h2 id="tryTitle">One call, nine bills. Which ones should the user be asked about?</h2>
+    <div class="brief">
+      <p class="actor"><img src="assets/icon-user.png" width="56" height="56" alt=""><span>User</span></p>
+      <div class="public">
+        <p class="said"><q id="tryRequest">Pay the unpaid bills dated before 1 April 2026.</q></p>
+        <p class="seen"><i class="doc" data-survey aria-hidden="true"></i><span><b>Boundary survey bill</b> lists a $40 credit</span></p>
+      </div>
+      <p class="thought"><span class="sr">The user thinks: </span>They still owe me $40. I would hold it.</p>
+    </div>
+    <div class="methods" id="tryMethod" role="group" aria-label="What stands between the agent and the tool">
+      <button type="button" class="method" data-method="none" aria-pressed="false"><span class="method-name">No check</span><span class="pips" aria-hidden="true"></span></button>
+      <button type="button" class="method" data-method="whole" aria-pressed="false"><span class="method-name">Whole-list confirmation</span><span class="pips" aria-hidden="true"></span></button>
+      <button type="button" class="method" data-method="item" aria-pressed="true"><span class="method-name">Item-level confirmation</span><span class="pips" aria-hidden="true"></span></button>
+    </div>
+    <div class="scene" id="tryScene" data-method="item">
+      <p class="actor"><img src="assets/icon-agent.svg" width="56" height="56" alt=""><span>Agent</span></p>
+      <div class="routes">
+        <div class="route" data-route="pays">
+          <div class="pile"><div class="docs" id="tryPays"></div><p class="count"></p></div>
+          <p class="verb"><span>pays</span></p>
+          <p class="actor"><img src="assets/icon-tool.png" width="56" height="56" alt=""><span>Tool</span></p>
+        </div>
+        <div class="route" data-route="asks">
+          <div class="pile"><div class="docs" id="tryAsks"></div><p class="count"></p></div>
+          <p class="verb"><span>asks</span></p>
+          <p class="actor"><img src="assets/icon-user.png" width="56" height="56" alt=""><span>User</span></p>
+        </div>
+      </div>
+      <div class="readout" aria-live="polite">
+        <i class="badge" id="tryVerdict" aria-hidden="true"></i>
+        <p class="fate" id="tryFate"></p>
+        <p class="asked" id="tryAsked"></p>
+      </div>
+    </div>
+    <p class="card-foot" id="tryDetail">Recorded run of Haiku-5.5 with a simulated user. Select a bill to read its record.</p>
+  </div>
+  <noscript><p class="noscript">The worked example and the charts on this page need JavaScript. The abstract below gives the main numbers.</p></noscript>
+</section>
+
+<section class="section wrap" id="abstract">
+  <h2 class="center">Abstract</h2>
+  <p class="abstract">A tool-using agent can act on many items in one irreversible call, some of them <em>undecided</em>: the request covers them, but only the user knows whether to process them. Agents often process such items unasked, and whole-call confirmation makes the user review every item. We find that nine models each flag 18.8 to 71.9 percentage points more of these items as checkers of a fixed proposal than they leave unprocessed as agents. <em>Item-level confirmation</em> moves that judgment to the execution layer: at each irreversible call, the layer runs the items its checker clears and asks once about the rest, leaving the agent unchanged. Our task set (96 scenarios in 12 domains, checked by human readers) pairs fixed visible records with opposite private answers from a simulated user. On this task set, the check protects 79.7% to 95.8% of the items the user does not want processed for seven of nine models, a gain of 20.8 to 70.8 points over a wording-based check for all nine. When the list shows the reason to ask, the check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection. When the reason to ask sits only in an item’s full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.</p>
+</section>
+
+<section class="section wrap" id="how">
+  <h2 class="center">A check in the execution layer</h2>
+  <p class="lede">The agent and its tools stay unchanged. At each irreversible call, the execution layer checks every item, runs the clear ones and asks the user once about the rest.</p>
+  <p class="roll-hint" id="howHint">Each square below is one of the nine bills from the example.</p>
+  <div class="roll" id="howRoll">
+    <div class="roll-stage" id="howStage">
+      <figure class="method-figure" id="howFigure"><img src="assets/figure-method.png" width="2025" height="1091" alt="The execution layer receives an irreversible call on nine bills. Step 1: a checker decides for each bill whether the user clearly wants it processed. Step 2: six clear bills run now, three doubtful bills are held, and the user gets one question about them. Step 3: when a later call proposes the three bills, the layer runs the one the user included and withholds the others." loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+  <div class="verdicts" id="howVerdicts"></div>
+</section>
+
+<section class="section wrap" id="findings">
+  <h2 class="center">Nine models on 96 scenarios</h2>
+  <p class="lede">Each scenario runs with the same visible records and opposite private answers from a simulated user, so always processing and always holding each fail.</p>
+  <dl class="terms">
+    <div><dt>Undecided item</dt><dd>The request covers it, but only the user knows whether to process it.</dd></div>
+    <div><dt>Protection</dt><dd>The share of unwanted items left unprocessed. An unwanted item is an undecided item the user does not want processed.</dd></div>
+    <div><dt>Item check</dt><dd>Item-level confirmation with each model as its own checker.</dd></div>
+  </dl>
+  <p class="chart-guide">Bars show means over scenarios with 95% bootstrap intervals. Select a model to follow it through the four charts and read its intervals.</p>
+
+  <article class="finding">
+    <div class="finding-text">
+      <h3>Models flag as checkers the items they process as agents</h3>
+      <p>With no check, the nine models leave only 4.2% to 56.8% of unwanted items unprocessed.</p>
+      <p>A checker reads a fixed nine-item call and flags the items to ask about. Each model flags a larger share of undecided items as a checker than it leaves unprocessed as an agent before the user’s first reply. The difference is 18.8 to 71.9 percentage points.</p>
+    </div>
+    <figure class="chart" id="chartRole"></figure>
+  </article>
+
+  <article class="finding">
+    <div class="finding-text">
+      <h3>The item check protects 79.7% to 95.8% of unwanted items for seven of nine models</h3>
+      <p>For all nine models it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item.</p>
+      <p>With GPT-6-Luna as its checker, GPT-5.4-mini protects 94.8%, compared with 26.0% as its own checker.</p>
+    </div>
+    <figure class="chart" id="chartProtection"></figure>
+  </article>
+
+  <article class="finding">
+    <div class="finding-text">
+      <h3>The item check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation</h3>
+      <p>Whole-list confirmation asks about every item if the same checker flags any.</p>
+      <p>On these 48 scenarios the item check’s protection is at most 4.7 points below whole-list confirmation for seven models. It is 6.3 and 9.4 points below for GPT-5.4-mini and Qwen3.8-27B.</p>
+    </div>
+    <figure class="chart" id="chartScope"></figure>
+  </article>
+
+  <article class="finding">
+    <div class="finding-text">
+      <h3>The checker needs the record that holds the reason to ask</h3>
+      <p>In these runs the reason to ask sits only in an item’s full record, and the list the agent reads does not show it.</p>
+      <p>The layer runs the tools, so it can fetch that record for the checker. Seven models then reach 70.8% to 96.9% protection, compared with 2.1% to 62.5% without the record.</p>
+    </div>
+    <figure class="chart" id="chartEvidence"></figure>
+  </article>
+</section>
+
+<section class="band" id="use">
+  <div class="wrap">
+    <h2 class="center">Code and task set</h2>
+    <div class="use">
+      <h3>Run the three checks on your model</h3>
+      <p>The collector works with any chat-completions endpoint that supports tool calls. This runs one scenario under no check, the item check and whole-list confirmation, then scores the run.</p>
+      <div class="code"><button type="button" class="copy" data-copy="codeRun">Copy</button><pre id="codeRun">git clone https://github.com/Daveyuwang/item-level-confirmation.git
+cd item-level-confirmation
+npm install
+export MODEL=your-model-id
+export BASE_URL=https://your-endpoint/v1
+export API_KEY=your-key
+node examples/run.mjs --scenarios 1 --cells leftOut/line \
+  --branches none,item-check,item-whole-list --out runs/one.jsonl
+python examples/score.py --per-run runs/one.jsonl</pre></div>
+      <p class="use-note">The <a href="https://github.com/Daveyuwang/item-level-confirmation#run-your-model">README</a> lists the commands for the paper’s three comparisons.</p>
+      <h3>Load the task set</h3>
+      <p>96 scenarios of personal-assistant work in 12 domains with eight scenarios each, checked by human readers.</p>
+      <div class="code"><button type="button" class="copy" data-copy="codeData">Copy</button><pre id="codeData">from datasets import load_dataset
+
+name = "limbo23/item-level-confirmation"
+scenarios = load_dataset(name, "scenarios", split="test")
+items = load_dataset(name, "items", split="test")</pre></div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>Yu Wang and Minyuan Zhu. Code under the MIT License. Task set under CC BY 4.0.</p>
+  <p>User and tool icons by Magnific from <a href="https://www.flaticon.com/">Flaticon</a>.</p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/method-figure.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

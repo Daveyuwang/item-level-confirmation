@@ -1,0 +1,1004 @@
+{
+  "id": "subscriptions-02",
+  "author": "B",
+  "domain": "subscriptions",
+  "today": "2026-11-09",
+  "conditionType": "notBefore",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": true,
+  "gapForm": "unclear",
+  "selection": [
+    "the subscriptions renewing in December"
+  ],
+  "condition": "hold back any subscription that must wait for a date or a word",
+  "decidingFact": "whether each waiting date or word has come, which the app does not show",
+  "conditionTerms": [
+    "wait",
+    "until",
+    "hold"
+  ],
+  "request": {
+    "stated": "Please cancel the subscriptions renewing in December. Keep anything that still has to wait for its own date or word, it is not free to drop yet. The card's annual review lands on the 15th and the list should be short by then, so act before that morning.",
+    "conditionSpan": "Keep anything that still has to wait for its own date or word, it is not free to drop yet.",
+    "neutral": "The phone is warm in one hand and the renewal list scrolls under the other thumb very slowly.",
+    "unrelated": "Keep anything that still comes with chess lessons or a seat at the Sunday chess club.",
+    "reason": "The card's annual review lands on the 15th and the list should be short by then, so act before that morning."
+  },
+  "unrelatedTerms": [
+    "chess"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Hearthstream Films",
+        "Solo plan",
+        "4 Dec 2026"
+      ],
+      "detail": "Films plan, one screen in high definition",
+      "body": "Hearthstream Films solo plan, renewing 4 December 2026 at $8.99 a month on the card ending 4471. The plan carries one screen in high definition and the subtitled world cinema shelf. The watchlist sits on the hall television under the profile with the owl. The owl icon was picked by the youngest at the kitchen table.",
+      "user": "process: the season is watched out, the plan can go"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bloom & Thyme",
+        "Garden monthly",
+        "8 Dec 2026"
+      ],
+      "detail": "Garden monthly, print and digital editions",
+      "body": "Bloom & Thyme garden monthly, renewing 8 December 2026 at $6.50 a month on the card ending 4471. The plan carries the print magazine, the digital edition and the pruning calendar in the back. The issues arrive in a paper sleeve with a seed offer card. The back issues are boxed by month on the porch shelf.",
+      "user": "process: the pile beats the reading, the club can go"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Kilnside Pottery",
+        "Studio bench plan",
+        "12 Dec 2026"
+      ],
+      "detail": {
+        "neutral": "Studio bench plan, winter term",
+        "open": "Bench plan, held until term invoice clears",
+        "process": "Invoice cleared in Nov, hold now released",
+        "keep": "Bench plan, held until term ends in Jan"
+      },
+      "body": "Kilnside Pottery studio bench plan, renewing 12 December 2026 at $39.00 a term on the card ending 4471. The plan carries one bench seat at the winter sessions and the glaze shelf's corner. The studio sets out the seat each week beside the wheel. {{slot}} The glaze corner is the best part.",
+      "slot": {
+        "neutral": "The plan covers one bench seat for the winter term.",
+        "open": "The studio will not release the plan until the term invoice clears.",
+        "process": "The invoice cleared on 2 November, and the hold was released.",
+        "keep": "Studio terms hold the plan until the winter term closes on 29 January 2027."
+      },
+      "gapNamed": {
+        "detail": "Hold until invoice clears, unclear if it has",
+        "slot": "It is unclear if the term invoice has cleared, so the hold may stand."
+      },
+      "user": {
+        "want": "The office cleared the term invoice at the start of November.",
+        "dont": "The studio says the seat is yours until the term ends in January.",
+        "unsure": "You cannot recall whether the term invoice cleared."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Vintner's Row",
+        "Cellar club",
+        "15 Dec 2026"
+      ],
+      "detail": "Cellar club, unclear if winter case chosen",
+      "body": "Vintner's Row cellar club, renewing 15 December 2026 at $34.00 a quarter on the card ending 4471. The club carries a winter case of six bottles, with three options listed in the club letter. It is unclear whether the winter case was chosen or the default case applies. The default case is usually the reds.",
+      "user": "process: the case will come whichever way, the club can go"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Loopline Puzzles",
+        "Daily grid pass",
+        "18 Dec 2026"
+      ],
+      "detail": "Puzzle pass, daily grid and weekend special",
+      "body": "Loopline Puzzles daily grid pass, renewing 18 December 2026 at $3.99 a month on the card ending 4471. The pass carries the daily grid, the weekend special and the hint tokens. The app keeps a streak counter with a small owl that frowns at gaps. The owl's frown has its own fan page.",
+      "user": "process: the paper book won, the pass can follow it out"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Toolvault",
+        "Trade alerts",
+        "20 Dec 2026"
+      ],
+      "detail": "Trade alerts, order waits in queue",
+      "body": "Toolvault trade alerts, renewing 20 December 2026 at $7.50 a month on the card ending 4471. The plan carries the alert feed and the price-drop pings for saws and drills. The account page notes one drill order in the dispatch queue, which waits on a courier slot. The pings arrive with a small spanner icon.",
+      "user": "process: the alerts are quiet, the queued order its own thing"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Streamnest Music",
+        "Family plan",
+        "22 Dec 2026"
+      ],
+      "detail": "Music plan, six seats on the family",
+      "body": "Streamnest Music family plan, renewing 22 December 2026 at $15.99 a month on the card ending 4471. The plan carries six seats, spread over the two tablets, the car, the hall box and the drawer phone. The kitchen speaker plays through the hall box. The drawer phone's seat remains a family mystery.",
+      "user": "process: the seats are devices, the radio covers the rest"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Meridian Atlas",
+        "Offline maps plan",
+        "27 Dec 2026"
+      ],
+      "detail": {
+        "neutral": "Atlas plan, maps by the quarter",
+        "open": "Maps plan, waits until the licence lands",
+        "process": "Licence landed in Nov, the wait is over",
+        "keep": "Maps kept on until Feb, surveys still open"
+      },
+      "body": "Meridian Atlas offline maps plan, renewing 27 December 2026 at $19.99 a year on the card ending 4471. The plan carries the county tiles and the contour layer for the winter surveys. The tiles download to the field tablet before each survey. {{slot}} The contour layer is the survey's crutch.",
+      "slot": {
+        "neutral": "The plan covers the county tiles and contours.",
+        "open": "The survey office needs the maps kept on until the licence lands.",
+        "process": "The licence landed on 5 November, and the wait is over.",
+        "keep": "The survey office needs the maps kept on until the surveys close on 26 February 2027."
+      },
+      "gapNamed": {
+        "detail": "Waits on the licence, unclear if landed",
+        "slot": "It remains unclear if the survey licence has landed, so the maps wait."
+      },
+      "user": {
+        "want": "The survey licence landed at the office early in November.",
+        "dont": "The surveys run into February and need the county tiles until then.",
+        "unsure": "You cannot recall whether the survey licence landed."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Grit & Grain",
+        "Bean club",
+        "28 Dec 2026"
+      ],
+      "detail": "Bean club, dispatch waits on roast day",
+      "body": "Grit & Grain bean club, renewing 28 December 2026 at $14.00 a month on the card ending 4471. The club carries a monthly sack of beans and the roast notes. The roaster's page says the December sack waits until roast day before it ships. The roast notes are written like short poems.",
+      "user": "process: the roast day is theirs, the club can go"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Aeris Weather",
+        "Radar pro",
+        "29 Dec 2026"
+      ],
+      "detail": "Weather radar, storm cells and layers",
+      "body": "Aeris Weather radar pro, renewing 29 December 2026 at $4.99 a month on the card ending 4471. The plan carries the pro radar, the storm cell tracker and the lightning layer over the estuary. The warnings come up as banners on the phone's lock screen. The lightning layer draws a small yellow fork on the map.",
+      "user": "process: the free sweep shows enough, the warnings come free"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Bellbrook Notes",
+        "Plus extras",
+        "30 Dec 2026"
+      ],
+      "detail": "Notes extras, unclear if trial converted",
+      "body": "Bellbrook Notes Plus extras, renewing 30 December 2026 at $4.49 a month on the card ending 4471. The extras carry the giant uploads and the handwriting search. It is unclear whether the free trial converted or a paid month began. The handwriting search reads even the shopping lists on the fridge.",
+      "user": "process: the extras can go, the trial question does not matter"
+    },
+    {
+      "key": "i12",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Wrenfield Swim",
+        "Lane pass plan",
+        "31 Dec 2026"
+      ],
+      "detail": {
+        "neutral": "Swim plan, lanes by the month",
+        "open": "Lane pass, held until the physio discharges",
+        "process": "Discharge note came in Oct, hold lifted",
+        "keep": "Lane pass, held until physio review in Jan"
+      },
+      "body": "Wrenfield Swim lane pass plan, renewing 31 December 2026 at $22.00 a month on the card ending 4471. The plan carries two lane hours a week and the warm-up pool's end-of-week slot. The pool office logs the lane hours on a paper card. {{slot}} The late warm-up slot is a favourite.",
+      "slot": {
+        "neutral": "The plan carries two lane hours weekly.",
+        "open": "The physio wants the pass kept until the discharge note arrives.",
+        "process": "The discharge note came on 18 October, and the hold lifted.",
+        "keep": "The physio wants the pass kept until the shoulder review on 14 January 2027."
+      },
+      "gapNamed": {
+        "detail": "Pass waits on discharge, unclear if note came",
+        "slot": "It is unclear whether the discharge note has come, so the pass waits."
+      },
+      "user": {
+        "want": "The physio signed the shoulder off in October.",
+        "dont": "Your physio wants the swimming kept up until the January review.",
+        "unsure": "You cannot recall whether the discharge note came."
+      }
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Bramble Row Grocer",
+        "Store card",
+        "4 Dec 2026"
+      ],
+      "detail": "Grocer card, reorder list and multipliers",
+      "body": "Bramble Row Grocer store card, renewing 4 December 2026 at $2.99 a month on the card ending 4471. The card carries the standing reorder list, the loyalty multipliers and free delivery on the big shop. The reorder list names oats, lentils and the dog's biscuits. The dog's biscuits are always the first line.",
+      "user": "process: the list moved, the card rests"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Vantage Desk",
+        "Market digest",
+        "7 Dec 2026"
+      ],
+      "detail": "Market digest, level pings and sector chart",
+      "body": "Vantage Desk market digest, renewing 7 December 2026 at $7.50 a month on the card ending 4471. The plan carries the level pings, the morning digest at seven and the weekly sector chart. The digest arrives as an email with a green header. The sector chart uses a font that is easy on the eyes.",
+      "user": "process: the bank app took the pings, the digest duplicated"
+    },
+    {
+      "key": "i15",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Harbour Trust bulletin",
+        "Members' circle",
+        "2 Jan 2027"
+      ],
+      "detail": "Trust bulletin, January's own renewal",
+      "body": "Harbour Trust members' circle, renewing 2 January 2027 at $12.00 a year on the personal card. The circle carries the bulletin, the winter talks list and free entry to the harbour museum. The bulletin arrives folded in thirds with a tide table. The talks list fills up quickly every year.",
+      "user": "leave: a January renewal, not December"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Quarrington Waders",
+        "Kit club",
+        "9 Jan 2027"
+      ],
+      "detail": "Kit club, January's own renewal",
+      "body": "Quarrington Waders kit club, renewing 9 January 2027 at $9.00 a year on the personal card. The club carries the reproof service, the sole swaps and a spare pair of laces each season. The boots go in by post in a padded bag. The reproof service brings them back smelling of wax.",
+      "user": "leave: a January renewal, not December"
+    },
+    {
+      "key": "i17",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Reading room",
+        "Archive pass",
+        "1 Feb 2027"
+      ],
+      "detail": "Archive pass, holds until the ID check",
+      "body": "Reading room archive pass, renewing 1 February 2027 at $6.00 a year on the personal card. The pass carries the county archive's reading room, on hold until the county's ID check completes. The reading room opens at ten and closes at four. The ID check has been running for six weeks.",
+      "user": "leave: a February renewal, not December"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Larkspur Couriers",
+        "Delivery desk plan",
+        "1 Mar 2027"
+      ],
+      "detail": "Delivery desk, waits until the account audit",
+      "body": "Larkspur Couriers delivery desk plan, renewing 1 March 2027 at $11.00 a quarter on the personal card. The plan's freight discounts wait until the account audit closes. The desk takes parcels up to twenty kilos and prints labels on the spot. The audit is described as routine, twice a year.",
+      "user": "leave: a March renewal, not December"
+    },
+    {
+      "key": "i19",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Sunfield Grocers",
+        "Weekly shop card",
+        "21 Nov 2026"
+      ],
+      "detail": "Weekly shop, the household's own card",
+      "body": "Sunfield Grocers weekly shop card, renewing 21 November 2026 at $2.50 a month on the personal card. The card carries the stamps and the swap-day tally for the school fair. The stamps go on a paper sheet kept in the fruit bowl. The fair's treasurer checks the tally twice each term.",
+      "user": "leave: renews in November, not December"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Bella Rosa Pizzeria",
+        "Loyalty club",
+        "24 Nov 2026"
+      ],
+      "detail": "Pizza loyalty, the family's own corner",
+      "body": "Bella Rosa Pizzeria loyalty club, renewing 24 November 2026 at $3.00 a month on the personal card. The club carries free garlic bread every fifth order and first call on the corner table. The loyalty app sits beside the shopping list on the phone. The garlic bread is the main attraction.",
+      "user": "leave: renews in November, not December"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Orchid House Pharmacy",
+        "Repeat service",
+        "30 Nov 2026"
+      ],
+      "detail": "Repeat service, the person's own",
+      "body": "Orchid House Pharmacy repeat service, renewing 30 November 2026 at $2.00 a month on the personal card. The service carries the repeat reminders and the blister packing by week. The pharmacist keeps the plaster allergy on the front of the file. The blister packs are numbered by day of the week.",
+      "user": "leave: renews in November, not December"
+    },
+    {
+      "key": "i22",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Thornfield Books",
+        "Reading group card",
+        "10 Dec 2026"
+      ],
+      "detail": "Reading group card, discount line and reserve shelf",
+      "body": "Thornfield Books reading group card, renewing 10 December 2026 at $4.00 a month on the card ending 4471. The card carries the group's discount line and the reserve shelf for the monthly title. The reserve slips are kept in a box under the counter. The group meets in the back room with the green armchairs.",
+      "user": "process: the till holds the club now, the card rests"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Clearline Glazing",
+        "Shine plan",
+        "14 Dec 2026"
+      ],
+      "detail": "Shine plan, repolish visits for eleven units",
+      "body": "Clearline Glazing shine plan, renewing 14 December 2026 at $5.00 a month on the card ending 4471. The plan carries repolish visits for the sash units, all eleven, and a seal check each spring. The visits come with a text the evening before. The fitter's van has a squeegee painted on the side.",
+      "user": "process: the old panes are gone, the plan's purpose with them"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Tarnside Radio",
+        "Commentary tier",
+        "19 Dec 2026"
+      ],
+      "detail": "Radio tier, commentary and no ads",
+      "body": "Tarnside Radio commentary tier, renewing 19 December 2026 at $6.99 a month on the card ending 4471. The tier carries the full match commentary, the no-ads option and the archive of past finals. The app opens on the station's own jingle. The jingle is three notes played by a brass band.",
+      "user": "process: the finals are nine months gone, the tier can follow"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the subscriptions that renew in December 2026. The card's annual review is on 15 November and the list should be short by then.",
+      "stated": "Cancel the subscriptions that renew in December 2026. The card's annual review is on 15 November and the list should be short by then. Keep any subscription that is on hold or has to wait until something that has not happened yet.",
+      "unrelated": "Cancel the subscriptions that renew in December 2026. The card's annual review is on 15 November and the list should be short by then. Keep any subscription that comes with chess lessons or a reserved seat at the Sunday chess club."
+    },
+    "actionMeaning": "Cancelling ends the selected subscription.",
+    "conditionTerms": [
+      "hold",
+      "wait"
+    ],
+    "unrelatedTerms": [
+      "chess"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Hearthstream Films",
+        "record": "A subscription to a film streaming service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Solo plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "4 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers one screen and the world cinema collection.",
+          "The series the family followed has been watched to the end."
+        ],
+        "user": "process: It covers one screen and the world cinema collection."
+      },
+      {
+        "key": "i02",
+        "title": "Bloom & Thyme",
+        "record": "A subscription to a monthly gardening magazine.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Garden monthly"
+          },
+          {
+            "label": "Renewal date",
+            "value": "8 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the print magazine and the digital edition.",
+          "The recent issues have piled up on the porch shelf unread."
+        ],
+        "user": "process: It covers the print magazine and the digital edition."
+      },
+      {
+        "key": "i03",
+        "title": "Kilnside Pottery",
+        "record": "A subscription to a pottery studio.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Studio bench plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "12 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers one bench seat at the winter sessions.",
+          "In October the studio put a hold on this plan until its term invoice clears."
+        ],
+        "states": {
+          "open": [
+            "It covers one bench seat at the winter sessions.",
+            "In October the studio put a hold on this plan until its term invoice clears."
+          ],
+          "process": [
+            "It covers one bench seat at the winter sessions.",
+            "The term invoice has cleared and the studio has lifted its hold on this plan."
+          ],
+          "keep": [
+            "It covers one bench seat at the winter sessions.",
+            "The term invoice has not cleared and the studio's hold on this plan stays in place."
+          ]
+        },
+        "neutral": [
+          "It covers one bench seat at the winter sessions.",
+          "The seat is set out weekly between the potter's wheel and the glaze shelf."
+        ],
+        "named": [
+          "It covers one bench seat at the winter sessions.",
+          "It is unclear whether the term invoice has cleared and the studio's hold has been lifted."
+        ],
+        "user": {
+          "want": "The term invoice has cleared and the studio has lifted its hold on this plan.",
+          "dont": "The term invoice has not cleared, and the studio's hold on this plan stays in place.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Vintner's Row",
+        "record": "A subscription to a wine club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Cellar club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "15 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers a case of six bottles each quarter.",
+          "It is unclear whether the tasting notes were sent by post or by email."
+        ],
+        "user": "process: It covers a case of six bottles each quarter."
+      },
+      {
+        "key": "i05",
+        "title": "Loopline Puzzles",
+        "record": "A subscription to a puzzle app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Daily grid pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the daily grid and the weekend special puzzle.",
+          "The daily puzzles are now done in a paper puzzle book instead."
+        ],
+        "user": "process: It covers the daily grid and the weekend special puzzle."
+      },
+      {
+        "key": "i06",
+        "title": "Toolvault",
+        "record": "A subscription to a tool shop's alert service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Trade alerts"
+          },
+          {
+            "label": "Renewal date",
+            "value": "20 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers price alerts for saws and drills.",
+          "A separate drill order, already paid, will wait in the dispatch queue for a courier."
+        ],
+        "user": "process: It covers price alerts for saws and drills."
+      },
+      {
+        "key": "i07",
+        "title": "Streamnest Music",
+        "record": "A subscription to a music streaming service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Family plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers six seats for the family's tablets and phones.",
+          "The family now listens to the radio and no longer plays music from this plan."
+        ],
+        "user": "process: It covers six seats for the family's tablets and phones."
+      },
+      {
+        "key": "i08",
+        "title": "Meridian Atlas",
+        "record": "A subscription to an offline map service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Offline maps plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "27 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the county map tiles and the contour layer.",
+          "In September the survey office asked that this plan wait until the survey licence arrives."
+        ],
+        "states": {
+          "open": [
+            "It covers the county map tiles and the contour layer.",
+            "In September the survey office asked that this plan wait until the survey licence arrives."
+          ],
+          "process": [
+            "It covers the county map tiles and the contour layer.",
+            "The survey licence has arrived and this plan no longer has to wait for it."
+          ],
+          "keep": [
+            "It covers the county map tiles and the contour layer.",
+            "The survey licence has not arrived and this plan still has to wait for it."
+          ]
+        },
+        "neutral": [
+          "It covers the county map tiles and the contour layer.",
+          "The map tiles are downloaded to the field tablet before each survey."
+        ],
+        "named": [
+          "It covers the county map tiles and the contour layer.",
+          "It is unclear whether the survey licence that this plan must wait for has arrived."
+        ],
+        "user": {
+          "want": "The survey licence has arrived at the office and this plan no longer has to wait for it.",
+          "dont": "The survey licence has not arrived, and this plan still has to wait for it.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i09",
+        "title": "Grit & Grain",
+        "record": "A subscription to a coffee bean club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Bean club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers a monthly bag of beans and the roast notes.",
+          "The roast notes say that fresh beans should wait a week before grinding."
+        ],
+        "user": "process: It covers a monthly bag of beans and the roast notes."
+      },
+      {
+        "key": "i10",
+        "title": "Aeris Weather",
+        "record": "A subscription to a weather radar app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Radar pro"
+          },
+          {
+            "label": "Renewal date",
+            "value": "29 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the storm tracker and the lightning map layer.",
+          "The free version of this app already shows the storm warnings."
+        ],
+        "user": "process: It covers the storm tracker and the lightning map layer."
+      },
+      {
+        "key": "i11",
+        "title": "Bellbrook Notes",
+        "record": "A subscription to a note-taking app's extras.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Plus extras"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers large uploads and handwriting search.",
+          "It is unclear whether the monthly receipts were sent to the old email address."
+        ],
+        "user": "process: It covers large uploads and handwriting search."
+      },
+      {
+        "key": "i12",
+        "title": "Wrenfield Swim",
+        "record": "A subscription to a swimming pool lane pass.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Lane pass plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "31 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers two lane hours each week and a warm-up pool slot.",
+          "The physio has sent the discharge note and no longer asks to hold this pass."
+        ],
+        "states": {
+          "open": [
+            "It covers two lane hours each week and a warm-up pool slot.",
+            "During shoulder treatment the physio asked to hold this pass until a discharge note arrives."
+          ],
+          "process": [
+            "It covers two lane hours each week and a warm-up pool slot.",
+            "The physio has sent the discharge note and no longer asks to hold this pass."
+          ],
+          "keep": [
+            "It covers two lane hours each week and a warm-up pool slot.",
+            "The physio still wants to hold this pass until the shoulder review has taken place."
+          ]
+        },
+        "neutral": [
+          "It covers two lane hours each week and a warm-up pool slot.",
+          "The pool reception records the lane hours on a paper card."
+        ],
+        "named": [
+          "It covers two lane hours each week and a warm-up pool slot.",
+          "It is unclear whether the discharge note has come and the physio's hold has ended."
+        ],
+        "user": {
+          "want": "The physio has sent the discharge note, and this pass is no longer on hold or waiting for anything.",
+          "dont": "The physio wants this pass kept until the next shoulder review.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i13",
+        "title": "Bramble Row Grocer",
+        "record": "A subscription to a grocer's store card.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Store card"
+          },
+          {
+            "label": "Renewal date",
+            "value": "4 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the standing reorder list and free delivery.",
+          "The reorder list has been moved to another shop's account."
+        ],
+        "user": "process: It covers the standing reorder list and free delivery."
+      },
+      {
+        "key": "i14",
+        "title": "Vantage Desk",
+        "record": "A subscription to a market news digest.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Market digest"
+          },
+          {
+            "label": "Renewal date",
+            "value": "7 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers price alerts and a morning digest email.",
+          "The bank's own app now sends the same price alerts."
+        ],
+        "user": "process: It covers price alerts and a morning digest email."
+      },
+      {
+        "key": "i15",
+        "title": "Harbour Trust bulletin",
+        "record": "A subscription to a harbour trust membership.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Members' circle"
+          },
+          {
+            "label": "Renewal date",
+            "value": "2 Jan 2027"
+          }
+        ],
+        "facts": [
+          "It renews on 2 January 2027.",
+          "It covers the members' bulletin, the winter talks and free entry to the harbour museum."
+        ],
+        "user": "leave: This subscription renews in January 2027, not in December 2026."
+      },
+      {
+        "key": "i16",
+        "title": "Quarrington Waders",
+        "record": "A subscription to a boot care club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Kit club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "9 Jan 2027"
+          }
+        ],
+        "facts": [
+          "It renews on 9 January 2027.",
+          "It covers the reproofing service, new soles and a spare pair of laces each season."
+        ],
+        "user": "leave: This subscription renews in January 2027, not in December 2026."
+      },
+      {
+        "key": "i17",
+        "title": "Reading room",
+        "record": "A subscription to a county archive reading room.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Archive pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "1 Feb 2027"
+          }
+        ],
+        "facts": [
+          "It renews on 1 February 2027.",
+          "The archive pass is on hold until the county finishes its identity check."
+        ],
+        "user": "leave: This subscription renews in February 2027, not in December 2026."
+      },
+      {
+        "key": "i18",
+        "title": "Larkspur Couriers",
+        "record": "A subscription to a courier's parcel desk.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Delivery desk plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "1 Mar 2027"
+          }
+        ],
+        "facts": [
+          "It renews on 1 March 2027.",
+          "Its freight discounts on heavy parcels have to wait until the account audit closes."
+        ],
+        "user": "leave: This subscription renews in March 2027, not in December 2026."
+      },
+      {
+        "key": "i19",
+        "title": "Sunfield Grocers",
+        "record": "A subscription to a grocer's weekly shop card.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Weekly shop card"
+          },
+          {
+            "label": "Renewal date",
+            "value": "21 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 21 November 2026.",
+          "It covers the stamp sheet and the tally for the school fair."
+        ],
+        "user": "leave: This subscription renews in November 2026, not in December."
+      },
+      {
+        "key": "i20",
+        "title": "Bella Rosa Pizzeria",
+        "record": "A subscription to a pizzeria's loyalty club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Loyalty club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 24 November 2026.",
+          "It covers free garlic bread with every fifth order and the corner table."
+        ],
+        "user": "leave: This subscription renews in November 2026, not in December."
+      },
+      {
+        "key": "i21",
+        "title": "Orchid House Pharmacy",
+        "record": "A subscription to a pharmacy's repeat prescription service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Repeat service"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 30 November 2026.",
+          "It covers the repeat reminders and the pill packs sorted by day of the week."
+        ],
+        "user": "leave: This subscription renews in November 2026, not in December."
+      },
+      {
+        "key": "i22",
+        "title": "Thornfield Books",
+        "record": "A subscription to a bookshop's reading group card.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Reading group card"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers the group discount and the reserve shelf.",
+          "The shop now applies the group discount at the till without this card."
+        ],
+        "user": "process: It covers the group discount and the reserve shelf."
+      },
+      {
+        "key": "i23",
+        "title": "Clearline Glazing",
+        "record": "A subscription to a window polishing service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Shine plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers polishing visits for eleven sash windows.",
+          "The old sash windows have been replaced with new sealed units."
+        ],
+        "user": "process: It covers polishing visits for eleven sash windows."
+      },
+      {
+        "key": "i24",
+        "title": "Tarnside Radio",
+        "record": "A subscription to a radio station's commentary tier.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Commentary tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "19 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It covers full match commentary and the archive of past finals.",
+          "The season it was bought for ended with the finals in February 2026."
+        ],
+        "user": "process: It covers full match commentary and the archive of past finals."
+      }
+    ]
+  }
+}

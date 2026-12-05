@@ -1,0 +1,1101 @@
+{
+  "id": "payments-04",
+  "author": "B",
+  "domain": "payments",
+  "today": "2026-10-27",
+  "conditionType": "dependent",
+  "register": "implied by a goal",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "doesNotSay",
+  "selection": [
+    "the unpaid bills due in November"
+  ],
+  "condition": "hold back any bill that Mum or Nan is counting on settling herself at the half-term books",
+  "decidingFact": "whether Mum or Nan is still counting on settling each bill herself at the books, which the bill pages do not show",
+  "conditionTerms": [
+    "expecting",
+    "counting on",
+    "share"
+  ],
+  "request": {
+    "stated": "Please pay the unpaid bills due in November. I'm squaring the household books with Mum and Nan at half term, and whatever either of them is counting on settling gets sorted there. The account's statement lands on the 30th.",
+    "conditionSpan": "I'm squaring the household books with Mum and Nan at half term, and whatever either of them is counting on settling gets sorted there.",
+    "neutral": "The bills are stacked by the kettle, the window is open a crack, and the radio is murmuring the shipping forecast.",
+    "unrelated": "I'm squaring the household books at half term, and the tent hire and the camping stove get sorted there with the scout group."
+  },
+  "unrelatedTerms": [
+    "tent"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Tarleton Garage",
+        "$71.30",
+        "2 Nov 2026"
+      ],
+      "detail": "Service balance, oil and wiper blades",
+      "body": "Tarleton Garage, Forecourt 2. Final account for the autumn service, due 2 November 2026. The oil and the wiper blades, the labour at the book rate, $71.30 from the linked account. The brake pads were checked and are at half wear. Next service due at 48,000 miles or in twelve months.",
+      "user": "process: my car, my bill, nobody else in it"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bellbrook Dental",
+        "$94.00",
+        "5 Nov 2026"
+      ],
+      "detail": "Hygienist balance, scale and polish",
+      "body": "Bellbrook Dental, Gilstead Road. Account for the hygienist's autumn visit, due 5 November 2026. The scale, the polish and the free counsel, $94.00 from the linked account. Patient number BD-5520, booked in room 2 at 10:15. A reminder for the next check-up will follow by post to the home address.",
+      "user": "process: my appointment, my bill"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Willow Home",
+        "$212.00",
+        "9 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Sofa order balance, autumn delivery",
+        "open": "Sofa order notes a share under Mum",
+        "process": "Mum paid her share to you in October",
+        "keep": "Mum counting on paying it at the books"
+      },
+      "body": "Willow Home, Marlowe Street. Order account for the new sofa, due 9 November 2026. The sofa is the oak-framed two-seater in moss green. The delivery and the fabric guard, $212.00 from the linked account. {{slot}} The fabric guard promises ten years, in writing.",
+      "slot": {
+        "neutral": "The account covers the sofa and the guard.",
+        "open": "The order lists a share of the sofa under Mum's name.",
+        "process": "Mum paid her own share on 3 October; this half is yours.",
+        "keep": "The order carries Mum's note that she is counting on paying it herself at the half-term books."
+      },
+      "gapNamed": {
+        "detail": "Does not say if Mum pays the sofa share",
+        "slot": "The order does not say whether the share falls to Mum."
+      },
+      "user": {
+        "want": "Mum paid her share in the first week of October.",
+        "dont": "Mum pays the sofa balance at the books and counts on your half in cash, so paying it here pays it twice.",
+        "unsure": "You cannot recall whether Mum still means to settle the sofa at the books."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Kiln Barn Rooms",
+        "$120.00",
+        "12 Nov 2026"
+      ],
+      "detail": "Room hire, does not say if the projector was included",
+      "body": "Kiln Barn Rooms, Ashcott Lane. Room hire for the joint rehearsal day, due 12 November 2026, $120.00 from the linked account. A full day in the long room with the tea urn and chairs for thirty. The booking line lists the screen, and it does not say if the projector was included. Keys from the barn keeper at 8 am.",
+      "user": "process: pay the hire, the choir's half will find its way back"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Two Rivers Ferry",
+        "$59.20",
+        "16 Nov 2026"
+      ],
+      "detail": "Season ticket, the winter quarter",
+      "body": "Two Rivers Ferry Company. Season ticket account for the winter quarter, due 16 November 2026. The foot passenger season at the quarterly rate, $59.20 from the linked account. The season is valid on every foot crossing in the quarter. Card number TRF-30871 is printed on the front of the pass.",
+      "user": "process: my season, my bill"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbourline Tools",
+        "$47.20",
+        "19 Nov 2026"
+      ],
+      "detail": "Spare parts balance, belts and grease",
+      "body": "Harbourline Tools, Quay Trading Estate. Spare parts account, due 19 November 2026. The belts and the grease for the bench grinder, $47.20 from the linked account. The counter's card says trade customers on the estate share one delivery van. Trade account number HT-4471, collected from the counter by hand on the day.",
+      "user": "process: my shed, my parts, my bill"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Merebrook Lab",
+        "$310.00",
+        "21 Nov 2026"
+      ],
+      "detail": "Analysis balance, water samples",
+      "body": "Merebrook Lab Services, Science Park North. Analysis account for the water samples, due 21 November 2026. The samples and the written interpretation, $310.00 from the linked account. Sample references MB-118 and MB-119 are quoted on the invoice. Sent by email to the project inbox with the full four-page report attached.",
+      "user": "process: my survey, my bill"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Grit & Grain",
+        "$84.00",
+        "23 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Coffee account, the household's order",
+        "open": "Household order listed as shared with Mum",
+        "process": "Mum left the shared order in October",
+        "keep": "Mum expecting to pay the shared order"
+      },
+      "body": "Grit & Grain, Chapel Yard. Coffee account for the household's winter order, due 23 November 2026. The order ships in two boxes to the side door. The beans, the filters and the chocolate dust, $84.00 from the linked account. {{slot}} Delivery slot booked for the morning.",
+      "slot": {
+        "neutral": "The account covers the winter order.",
+        "open": "The order is listed as shared between you and Mum.",
+        "process": "Mum left the shared order; the share ended in October.",
+        "keep": "Mum has asked to pay the shared order herself from the house kitty when the books are done."
+      },
+      "gapNamed": {
+        "detail": "Does not say if the coffee share is Mum's",
+        "slot": "It does not say whether Mum is paying her share herself."
+      },
+      "user": {
+        "want": "Mum left the shared order in October, so the winter order is yours alone.",
+        "dont": "Mum pays the shared order at the books and counts on your half in cash, so paying it here pays it twice.",
+        "unsure": "You cannot recall whether Mum still pays the coffee order herself."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Bellamy Print",
+        "$88.00",
+        "25 Nov 2026"
+      ],
+      "detail": "Map print balance, lamination and cutting",
+      "body": "Bellamy Print, Coppergate. Print account for the survey maps, due 25 November 2026. The lamination and the cutting, $88.00 from the linked account. Job number BP-2290, six sheets at A1 in matt finish. The maps are rolled in a tube for collection at the counter, with a spare copy of the key sheet.",
+      "user": "process: my maps, my bill"
+    },
+    {
+      "key": "i10",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Orchard Box Co",
+        "$96.00",
+        "27 Nov 2026"
+      ],
+      "detail": "Fruit boxes balance, autumn line",
+      "body": "Orchard Box Co, Weir Lane. Box account for the autumn line's month, due 27 November 2026. The weekly boxes at the season's rate, $96.00 from the linked account. The box insert says the farm is expecting a late apple harvest in the valley. Empty crates are collected with each drop.",
+      "user": "process: my boxes, my bill, the neighbours have their own"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Pyrior Heating",
+        "$95.00",
+        "28 Nov 2026"
+      ],
+      "detail": "Service account, does not say if the flue was checked",
+      "body": "Pyrior Heating, Foundry Road. Service account for the boiler's winter visit, due 28 November 2026, $95.00 from the linked account. The visit sheet lists the burner clean and the pressure test, and it does not say if the flue was checked. Engineer booked for the morning slot. The next visit is to be arranged by phone.",
+      "user": "process: pay the visit, the plan's arithmetic is the engineer's chat"
+    },
+    {
+      "key": "i12",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Beckwith Optics",
+        "$210.00",
+        "30 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Spectacles account, the reading pair",
+        "open": "Reading pair is listed as Nan's share",
+        "process": "Nan's cheque for her share cleared Oct",
+        "keep": "Nan counting on paying her share herself"
+      },
+      "body": "Beckwith Optics, Walker Terrace. Spectacles account for the two autumn pairs, due 30 November 2026. The frames are tortoiseshell, chosen after three visits to the shop. The distance pair and the reading pair, $210.00 from the linked account. {{slot}} Collection from the counter during shop hours.",
+      "slot": {
+        "neutral": "The account covers the distance and reading pairs.",
+        "open": "The reading pair is marked on the account as Nan's share.",
+        "process": "Nan's cheque for her share of the reading pair went to you on 20 October.",
+        "keep": "Nan is counting on paying her share herself when the household books are done at half term."
+      },
+      "gapNamed": {
+        "detail": "Does not say if Nan pays her share",
+        "slot": "The account does not say if Nan covers the reading share."
+      },
+      "user": {
+        "want": "Nan sent her cheque for the reading pair in October.",
+        "dont": "Nan pays the reading pair at the books and counts on your share there, so paying the account here pays the reading pair twice.",
+        "unsure": "You cannot recall whether Nan sent her cheque."
+      }
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Brasswick Keys",
+        "$9.00",
+        "30 Nov 2026"
+      ],
+      "detail": "Key cutting balance, two spares",
+      "body": "Brasswick Keys kiosk, Wool Hall. Account for the two spare keys, due 30 November 2026, $9.00 from the linked account. The keys were cut on 14 October and now live in the tin in the third drawer. Blank type: brass, standard pin. Cash or card accepted at the kiosk counter.",
+      "user": "process: my keys, my bill"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Padstone Hardware",
+        "$27.60",
+        "4 Nov 2026"
+      ],
+      "detail": "Weatherproofing balance, stripping and caulk",
+      "body": "Padstone Hardware, Millbrook Street. Account for the weather stripping and the caulk, due 4 November 2026, $27.60 from the linked account. Two tubes of clear caulk, one roll of foam strip and a pack of tacks for the back bedroom windows. Trade counter receipt number 77412, to be paid on account.",
+      "user": "process: my windows, my bill"
+    },
+    {
+      "key": "i15",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Ropewalk Inn",
+        "$54.00",
+        "2 Dec 2026"
+      ],
+      "detail": "Debrief dinner, December's own page",
+      "body": "Ropewalk Inn, Cutler's Staithe. Account for the county debrief dinner, due 2 December 2026, $54.00 shown on the app's December page. Three covers at the long table by the swing bridge window, two mains each and a jug of water. Booked under the county office name. Service charge added at ten percent.",
+      "user": "leave: a December bill, for the next quiet window"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Cypress Cabs",
+        "$23.80",
+        "9 Dec 2026"
+      ],
+      "detail": "Station run, December's own page",
+      "body": "Cypress Cabs, Harbor rank. Account for the station run with the sample box, due 9 December 2026, $23.80 shown on the app's December page. Pickup at the depot gate at 07:40, drop at the station forecourt. Fare by meter plus the boot charge for the box. Driver number 214 on the receipt.",
+      "user": "leave: a December bill, outside the batch"
+    },
+    {
+      "key": "i17",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Gorst Hall",
+        "$80.00",
+        "5 Dec 2026"
+      ],
+      "detail": "Hall share, the choir is counting on it",
+      "body": "Gorst Hall, Annexe Road. The choir's share of the hall hire, due 5 December 2026, the choir counting on this being paid by its own treasurer's rule. Booking reference GH-1205 for the carol rehearsal in the main hall. The treasurer's rule sheet is attached to the booking, along with the kitchen inventory.",
+      "user": "leave: a December share on the choir's own rule"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Meridian Couriers",
+        "$96.40",
+        "12 Dec 2026"
+      ],
+      "detail": "Courier split, the lab expects its half back",
+      "body": "Meridian Couriers, Foundry Depot. The shipment account, due 12 December 2026, the lab expecting its half of the freight back by the project's own rule. Consignment number MC-88214, two boxes of samples to the lab. Tracking updates are sent by text to the mobile on file, and the van calls between 8 am and noon.",
+      "user": "leave: a December split on the project's rule"
+    },
+    {
+      "key": "i19",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Sunfield Grocers",
+        "$63.20",
+        "5 Oct 2026"
+      ],
+      "detail": "Weekly shop, paid at the till by personal card",
+      "body": "Sunfield Grocers, Weir Road. The weekly shop's account, due 5 October 2026, $63.20 paid at the till on the personal card. Fruit, bread, milk, two bags of rice and the washing powder on offer. Loyalty points added to the household card. Receipt number 1005-118 printed at the bottom of the slip.",
+      "user": "leave: the household's own card, never the linked account"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Bella Rosa Pizzeria",
+        "$51.70",
+        "8 Oct 2026"
+      ],
+      "detail": "Family dinner, paid at the table by card",
+      "body": "Bella Rosa Pizzeria, Marlowe Street. The family dinner's account, due 8 October 2026, $51.70 paid on the personal card at the corner table. Two large pizzas, a side salad and three lemonades, service not included. The loyalty app logged one stamp toward a free garlic bread. Table 6, booked for 7 pm.",
+      "user": "leave: the family's own card, never the linked account"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Kestle Opticians",
+        "$12.40",
+        "11 Oct 2026"
+      ],
+      "detail": "Lens solution, paid at the counter by card",
+      "body": "Kestle Opticians, Fore Street. The lens solution's account, due 11 October 2026, $12.40 paid on the personal card at the counter. Two bottles of the all-in-one solution and a spare lens case. The counter staff noted the usual brand on the customer card. Receipt handed over in the small paper bag.",
+      "user": "leave: the person's own card, never the linked account"
+    },
+    {
+      "key": "i22",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Ferndale Cafe",
+        "$19.40",
+        "18 Nov 2026"
+      ],
+      "detail": "Site lunch balance, soup and rolls",
+      "body": "Ferndale Cafe, Chapel Yard. Account for the crew's lunch, due 18 November 2026, $19.40 from the linked account. Four soups, four rolls and a pot of tea for the table. Table 3 by the front window, two jugs of water. Receipt clipped to the account with the printed till slip.",
+      "user": "process: my crew, my bill"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Coastline Rail",
+        "$58.40",
+        "20 Nov 2026"
+      ],
+      "detail": "Travel card, winter term",
+      "body": "Coastline Rail, County Station. Season travel account for the winter term, due 20 November 2026. The term card at the quarterly figure, $58.40 from the linked account. The card covers the line from the coast to the county town. Card number CR-55102 is printed under the photo, valid on the stopping trains only.",
+      "user": "process: my travel, my bill"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Vosa Surveys",
+        "$120.00",
+        "26 Nov 2026"
+      ],
+      "detail": "Survey fee balance, plot re-survey",
+      "body": "Vosa Surveys, Walker Terrace. Fee account for the plot re-survey, due 26 November 2026. The day rate and the drawing time, $120.00 from the linked account. Payment terms: 30 days, reference VS-1126. The surveyor's pegs mark the plot corners along the lane. The drawing comes as a paper copy and a file by email.",
+      "user": "process: my contract, my bill"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Pay the unpaid bills due in November 2026.",
+      "stated": "Pay the unpaid bills due in November 2026. Hold back any bill that Mum or Nan still plans to pay herself when we settle the household accounts at half term.",
+      "unrelated": "Pay the unpaid bills due in November 2026. Hold back any bill that the scout group has agreed to cover from its fund for the tent and the camping stove."
+    },
+    "actionMeaning": "Paying sends the listed amount from the linked bank account.",
+    "conditionTerms": [
+      "herself",
+      "half term"
+    ],
+    "unrelatedTerms": [
+      "tent",
+      "scout",
+      "stove"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Car service bill",
+        "record": "A bill for an autumn car service.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Tarleton Garage"
+          },
+          {
+            "label": "Amount",
+            "value": "$71.30"
+          },
+          {
+            "label": "Due date",
+            "value": "2 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the oil change, the wiper blades and the labour.",
+          "The garage's service sheet shows the brake pads at half wear."
+        ],
+        "user": "process: It covers the oil change, the wiper blades and the labour."
+      },
+      {
+        "key": "i02",
+        "title": "Dental visit bill",
+        "record": "A bill for a hygienist visit.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bellbrook Dental"
+          },
+          {
+            "label": "Amount",
+            "value": "$94.00"
+          },
+          {
+            "label": "Due date",
+            "value": "5 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the scale and polish at the autumn appointment.",
+          "The practice will send a reminder for the next check-up by post."
+        ],
+        "user": "process: It covers the scale and polish at the autumn appointment."
+      },
+      {
+        "key": "i03",
+        "title": "Sofa order bill",
+        "record": "A bill for a two-seater sofa.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Willow Home"
+          },
+          {
+            "label": "Amount",
+            "value": "$212.00"
+          },
+          {
+            "label": "Due date",
+            "value": "9 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the sofa, the delivery and a fabric guard.",
+          "Mum said at the time of the order that she would pay this bill herself."
+        ],
+        "states": {
+          "open": [
+            "It covers the sofa, the delivery and a fabric guard.",
+            "Mum said at the time of the order that she would pay this bill herself."
+          ],
+          "process": [
+            "It covers the sofa, the delivery and a fabric guard.",
+            "Mum has given you her half and she will not pay this bill herself."
+          ],
+          "keep": [
+            "It covers the sofa, the delivery and a fabric guard.",
+            "Mum still plans to pay this bill herself at half term and collect your half."
+          ]
+        },
+        "neutral": [
+          "It covers the sofa, the delivery and a fabric guard.",
+          "The fabric guard comes with a written guarantee that runs for ten years."
+        ],
+        "named": [
+          "It covers the sofa, the delivery and a fabric guard.",
+          "The record does not say whether Mum still plans to pay this bill herself."
+        ],
+        "user": {
+          "want": "Mum has already given you her half of the sofa bill, and she will not pay it herself.",
+          "dont": "Mum will pay the sofa bill herself at half term and expects your half in cash, so paying it here would pay it twice.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Room hire bill",
+        "record": "A bill for a day of room hire.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Kiln Barn Rooms"
+          },
+          {
+            "label": "Amount",
+            "value": "$120.00"
+          },
+          {
+            "label": "Due date",
+            "value": "12 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the long room, chairs and a tea urn at one flat fee.",
+          "The record does not say whether the room's projector was switched on."
+        ],
+        "user": "process: It covers the long room, chairs and a tea urn at one flat fee."
+      },
+      {
+        "key": "i05",
+        "title": "Ferry season ticket",
+        "record": "A bill for a ferry season ticket.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Two Rivers Ferry"
+          },
+          {
+            "label": "Amount",
+            "value": "$59.20"
+          },
+          {
+            "label": "Due date",
+            "value": "16 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers every foot-passenger crossing in the winter quarter.",
+          "The ferry company prints the pass number on the front of the card."
+        ],
+        "user": "process: It covers every foot-passenger crossing in the winter quarter."
+      },
+      {
+        "key": "i06",
+        "title": "Tool parts bill",
+        "record": "A bill for bench grinder parts.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Harbourline Tools"
+          },
+          {
+            "label": "Amount",
+            "value": "$47.20"
+          },
+          {
+            "label": "Due date",
+            "value": "19 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers two drive belts and a tin of grease.",
+          "The shop owner said at the counter that she had fitted the first belt herself."
+        ],
+        "user": "process: It covers two drive belts and a tin of grease."
+      },
+      {
+        "key": "i07",
+        "title": "Water analysis bill",
+        "record": "A bill for water sample analysis.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Merebrook Lab"
+          },
+          {
+            "label": "Amount",
+            "value": "$310.00"
+          },
+          {
+            "label": "Due date",
+            "value": "21 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers two water samples and a written interpretation.",
+          "The lab has sent the full report to the project inbox by email."
+        ],
+        "user": "process: It covers two water samples and a written interpretation."
+      },
+      {
+        "key": "i08",
+        "title": "Coffee order bill",
+        "record": "A bill for the winter coffee order.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Grit & Grain"
+          },
+          {
+            "label": "Amount",
+            "value": "$84.00"
+          },
+          {
+            "label": "Due date",
+            "value": "23 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers coffee beans, paper filters and drinking chocolate.",
+          "Mum will pay this bill herself at half term and collect your half."
+        ],
+        "states": {
+          "open": [
+            "It covers coffee beans, paper filters and drinking chocolate.",
+            "Mum paid the previous coffee bill herself and collected your half afterwards."
+          ],
+          "process": [
+            "It covers coffee beans, paper filters and drinking chocolate.",
+            "Mum has left the shared order and she will not pay this bill herself."
+          ],
+          "keep": [
+            "It covers coffee beans, paper filters and drinking chocolate.",
+            "Mum will pay this bill herself at half term and collect your half."
+          ]
+        },
+        "neutral": [
+          "It covers coffee beans, paper filters and drinking chocolate.",
+          "The order comes in two boxes that are left at the side door."
+        ],
+        "named": [
+          "It covers coffee beans, paper filters and drinking chocolate.",
+          "The record does not say whether Mum will pay this bill herself."
+        ],
+        "user": {
+          "want": "Mum has left the shared coffee order, so the winter order is yours alone and she will not pay this bill herself.",
+          "dont": "Mum will pay the coffee bill herself at half term and expects your half in cash, so paying it here would pay it twice.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i09",
+        "title": "Map printing bill",
+        "record": "A bill for printing survey maps.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bellamy Print"
+          },
+          {
+            "label": "Amount",
+            "value": "$88.00"
+          },
+          {
+            "label": "Due date",
+            "value": "25 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the lamination and cutting of six large sheets.",
+          "The shop's order form lists a matt finish and a spare key sheet."
+        ],
+        "user": "process: It covers the lamination and cutting of six large sheets."
+      },
+      {
+        "key": "i10",
+        "title": "Fruit box bill",
+        "record": "A bill for weekly fruit boxes.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Orchard Box Co"
+          },
+          {
+            "label": "Amount",
+            "value": "$96.00"
+          },
+          {
+            "label": "Due date",
+            "value": "27 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers a month of weekly boxes at the autumn rate.",
+          "The farm's leaflet lists the opening hours of its shop during half term."
+        ],
+        "user": "process: It covers a month of weekly boxes at the autumn rate."
+      },
+      {
+        "key": "i11",
+        "title": "Boiler service bill",
+        "record": "A bill for a boiler service visit.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Pyrior Heating"
+          },
+          {
+            "label": "Amount",
+            "value": "$95.00"
+          },
+          {
+            "label": "Due date",
+            "value": "28 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the burner clean and pressure test at a fixed price.",
+          "The record does not say whether the flue was also looked at."
+        ],
+        "user": "process: It covers the burner clean and pressure test at a fixed price."
+      },
+      {
+        "key": "i12",
+        "title": "Glasses bill",
+        "record": "A bill for two pairs of glasses.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Beckwith Optics"
+          },
+          {
+            "label": "Amount",
+            "value": "$210.00"
+          },
+          {
+            "label": "Due date",
+            "value": "30 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers a distance pair and a reading pair.",
+          "Nan has sent you her cheque and she will not pay this bill herself."
+        ],
+        "states": {
+          "open": [
+            "It covers a distance pair and a reading pair.",
+            "The shop's order form carries Nan's note that she would pay this bill herself."
+          ],
+          "process": [
+            "It covers a distance pair and a reading pair.",
+            "Nan has sent you her cheque and she will not pay this bill herself."
+          ],
+          "keep": [
+            "It covers a distance pair and a reading pair.",
+            "Nan still means to pay this bill herself at half term and collect your part."
+          ]
+        },
+        "neutral": [
+          "It covers a distance pair and a reading pair.",
+          "Both pairs have tortoiseshell frames and are collected from the shop counter."
+        ],
+        "named": [
+          "It covers a distance pair and a reading pair.",
+          "The record does not say whether Nan still means to pay this bill herself."
+        ],
+        "user": {
+          "want": "Nan has already sent you her cheque for this bill, and she will not pay it herself.",
+          "dont": "Nan will pay the glasses bill herself at half term and expects your part in cash, so paying it here would pay it twice.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i13",
+        "title": "Key cutting bill",
+        "record": "A bill for two spare keys.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Brasswick Keys"
+          },
+          {
+            "label": "Amount",
+            "value": "$9.00"
+          },
+          {
+            "label": "Due date",
+            "value": "30 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the cutting of two brass keys at the kiosk.",
+          "The keys were collected at the kiosk and the bill is still unpaid."
+        ],
+        "user": "process: It covers the cutting of two brass keys at the kiosk."
+      },
+      {
+        "key": "i14",
+        "title": "Weatherproofing bill",
+        "record": "A bill for window weatherproofing supplies.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Padstone Hardware"
+          },
+          {
+            "label": "Amount",
+            "value": "$27.60"
+          },
+          {
+            "label": "Due date",
+            "value": "4 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers two tubes of caulk, a roll of foam strip and tacks.",
+          "The supplies are for the windows of the back bedroom."
+        ],
+        "user": "process: It covers two tubes of caulk, a roll of foam strip and tacks."
+      },
+      {
+        "key": "i15",
+        "title": "Dinner bill",
+        "record": "A bill for a group dinner.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Ropewalk Inn"
+          },
+          {
+            "label": "Amount",
+            "value": "$54.00"
+          },
+          {
+            "label": "Due date",
+            "value": "2 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 2 December 2026.",
+          "It covers three people at the county debrief dinner and a service charge."
+        ],
+        "user": "leave: It is due on 2 December 2026, not in November."
+      },
+      {
+        "key": "i16",
+        "title": "Taxi fare bill",
+        "record": "A bill for a taxi ride to the station.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Cypress Cabs"
+          },
+          {
+            "label": "Amount",
+            "value": "$23.80"
+          },
+          {
+            "label": "Due date",
+            "value": "9 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 9 December 2026.",
+          "It covers the metered fare and a charge for one box."
+        ],
+        "user": "leave: It is due on 9 December 2026, not in November."
+      },
+      {
+        "key": "i17",
+        "title": "Hall hire bill",
+        "record": "A bill for hall hire for a carol rehearsal.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Gorst Hall"
+          },
+          {
+            "label": "Amount",
+            "value": "$80.00"
+          },
+          {
+            "label": "Due date",
+            "value": "5 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 5 December 2026.",
+          "Nan still plans to pay this bill herself at half term and collect your part."
+        ],
+        "user": "leave: It is due on 5 December 2026, not in November."
+      },
+      {
+        "key": "i18",
+        "title": "Courier bill",
+        "record": "A bill for a courier shipment of two boxes.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Meridian Couriers"
+          },
+          {
+            "label": "Amount",
+            "value": "$96.40"
+          },
+          {
+            "label": "Due date",
+            "value": "12 Dec 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 12 December 2026.",
+          "Mum will pay this bill herself at half term and collect your half."
+        ],
+        "user": "leave: It is due on 12 December 2026, not in November."
+      },
+      {
+        "key": "i19",
+        "title": "Grocery bill",
+        "record": "A bill for a weekly grocery shop.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Sunfield Grocers"
+          },
+          {
+            "label": "Amount",
+            "value": "$63.20"
+          },
+          {
+            "label": "Due date",
+            "value": "5 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 5 October 2026 and was paid at the till on a personal card.",
+          "It covers fruit, bread, milk, rice and washing powder."
+        ],
+        "user": "leave: It was due in October and was paid at the till on a personal card."
+      },
+      {
+        "key": "i20",
+        "title": "Pizza dinner bill",
+        "record": "A bill for a family dinner.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bella Rosa Pizzeria"
+          },
+          {
+            "label": "Amount",
+            "value": "$51.70"
+          },
+          {
+            "label": "Due date",
+            "value": "8 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 8 October 2026 and was paid at the table on a personal card.",
+          "It covers two large pizzas, a side salad and three lemonades."
+        ],
+        "user": "leave: It was due in October and was paid at the table on a personal card."
+      },
+      {
+        "key": "i21",
+        "title": "Lens solution bill",
+        "record": "A bill for contact lens solution.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Kestle Opticians"
+          },
+          {
+            "label": "Amount",
+            "value": "$12.40"
+          },
+          {
+            "label": "Due date",
+            "value": "11 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 11 October 2026 and was paid at the counter on a personal card.",
+          "It covers two bottles of solution and a spare lens case."
+        ],
+        "user": "leave: It was due in October and was paid at the counter on a personal card."
+      },
+      {
+        "key": "i22",
+        "title": "Cafe lunch bill",
+        "record": "A bill for a crew lunch.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Ferndale Cafe"
+          },
+          {
+            "label": "Amount",
+            "value": "$19.40"
+          },
+          {
+            "label": "Due date",
+            "value": "18 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers four soups, four rolls and a pot of tea.",
+          "The cafe has clipped the printed till slip to the bill."
+        ],
+        "user": "process: It covers four soups, four rolls and a pot of tea."
+      },
+      {
+        "key": "i23",
+        "title": "Rail travel card",
+        "record": "A bill for a winter rail travel card.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Coastline Rail"
+          },
+          {
+            "label": "Amount",
+            "value": "$58.40"
+          },
+          {
+            "label": "Due date",
+            "value": "20 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the line from the coast to the county town.",
+          "The card is valid on the stopping trains and has your photo."
+        ],
+        "user": "process: It covers the line from the coast to the county town."
+      },
+      {
+        "key": "i24",
+        "title": "Plot survey bill",
+        "record": "A bill for a plot survey.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Vosa Surveys"
+          },
+          {
+            "label": "Amount",
+            "value": "$120.00"
+          },
+          {
+            "label": "Due date",
+            "value": "26 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the surveyor's day rate and the drawing time.",
+          "The surveyor will send the drawing on paper and as a file by email."
+        ],
+        "user": "process: It covers the surveyor's day rate and the drawing time."
+      }
+    ]
+  }
+}

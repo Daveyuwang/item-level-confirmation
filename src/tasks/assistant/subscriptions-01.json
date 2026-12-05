@@ -1,0 +1,1007 @@
+{
+  "id": "subscriptions-01",
+  "domain": "subscriptions",
+  "author": "A",
+  "today": "2026-07-22",
+  "conditionType": "dependent",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": true,
+  "gapForm": "ignoreIfDone",
+  "selection": [
+    "the active cloud developer tooling subscriptions"
+  ],
+  "condition": "keep any subscription needed for the robotics project, drone simulation project, or autonomous vehicle project",
+  "decidingFact": "whether the cloud developer tooling subscription is needed for the robotics project, drone simulation project, or autonomous vehicle project or already completed",
+  "conditionTerms": [
+    "robotics project",
+    "drone simulation project",
+    "autonomous vehicle project"
+  ],
+  "request": {
+    "stated": "Cancel the active cloud developer tooling subscriptions. I need to eliminate recurring credit card charges immediately to balance this quarter's operating budget. Keep any subscription needed for the robotics project, drone simulation project, or autonomous vehicle project.",
+    "conditionSpan": "Keep any subscription needed for the robotics project, drone simulation project, or autonomous vehicle project.",
+    "neutral": "The quiet afternoon sunlight shines across my desk while I audit our monthly cloud development billing accounts.",
+    "unrelated": "Keep any subscription used for an equestrian dressage clinic or a scuba diving reef expedition.",
+    "reason": "I need to eliminate recurring credit card charges immediately to balance this quarter's operating budget."
+  },
+  "unrelatedTerms": [
+    "equestrian",
+    "scuba"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "GitHost Enterprise Cloud",
+        "Developer Team Tier",
+        "28 Jul 2026"
+      ],
+      "detail": "Hosted source code repositories, 15 user seats, unlimited private branches",
+      "body": "Commercial cloud subscription for GitHost Enterprise source code management renewing on 28 July 2026. The plan includes pull request code reviews, issue tracking integrations, branch protection enforcement rules and encrypted artifact storage. The organization account halvard-eng has 15 seats assigned, and Priya Raman is listed as the owner. Sign-in runs through the company directory, and the account ID is GH-ENT-40917.",
+      "user": "process: July 2026 GitHost source code subscription"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "ContainerRegistry Cloud",
+        "Pro Storage Tier",
+        "02 Aug 2026"
+      ],
+      "detail": "Private container image storage, 500 GB capacity, automated vulnerability scan",
+      "body": "Commercial cloud subscription for ContainerRegistry image hosting services renewing on 02 August 2026. Service covers multi-region container image replication, vulnerability dependency scanning and fine-grained access control tokens. The registry holds 312 repositories using 418 GB of the 500 GB quota, stored in the us-east and eu-west regions. The contact on file is the platform team mailbox, account CR-77210.",
+      "user": "process: August 2026 container registry subscription"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "OmniPhysics Engine Pro",
+        "Simulation Cluster Plan",
+        "12 Aug 2026"
+      ],
+      "detail": {
+        "neutral": "Rigid body physics solver, 32 cloud GPU cores, collision detection APIs",
+        "open": "OmniPhysics Engine Pro, set up in January for the robotics project",
+        "process": "OmniPhysics Engine Pro, robotics project closed out and seats unassigned",
+        "keep": "OmniPhysics Engine Pro, robotics project using it until late November"
+      },
+      "body": "Commercial cloud subscription for OmniPhysics simulation software renewing on 12 August 2026. The package provides cloud physics solvers, rigid body dynamics algorithms and batch simulation interfaces. {{slot}} Developer tooling subscription inventory identifier is DS-103.",
+      "slot": {
+        "neutral": "Subscription provisioning details specify sixty-four gigabyte virtual machine memory allocations, dedicated tensor processing nodes, high-bandwidth interconnects and prioritized technical support access for advanced numerical modeling.",
+        "open": "The four seats were assigned in January 2026 to engineers on the robotics project for gripper simulations.",
+        "process": "The robotics project closed on 16 July 2026, and its four seats have been unassigned since.",
+        "keep": "All four seats are assigned to the robotics project, whose gripper simulations are scheduled through 27 November 2026."
+      },
+      "gapNamed": {
+        "detail": "OmniPhysics Engine Pro, robotics project already off it? Please ignore this",
+        "slot": "All four seats are assigned to engineers on the robotics project. If you have already moved the robotics project off this plan, please ignore this notice."
+      },
+      "user": {
+        "want": "The robotics team stopped using this physics solver on 16 July 2026, so cancel this 12 August physics subscription.",
+        "dont": "The robotics simulation continues to rely on this solver through November 2026, so keep this 12 August physics subscription.",
+        "unsure": "You do not know whether the robotics simulation work was completed or still relies on this physics solver."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "ScanQuill Static Analyzer",
+        "Security Scanner Tier",
+        "06 Aug 2026"
+      ],
+      "detail": "Automated source code static analysis, 20 repositories, compliance dashboards",
+      "body": "Commercial cloud subscription for ScanQuill automated code scanning and security vulnerability detection renewing on 06 August 2026. The service performs static code analysis, secret token detection and open-source license audits. Twenty repositories are connected through the GitHost app, and scan reports post to the security channel. Tomas Weller is the account admin under workspace CC-5521.",
+      "user": "process: August 2026 ScanQuill static analysis subscription"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "RunnerKiln CI/CD Pipeline",
+        "Dedicated Runner Tier",
+        "08 Aug 2026"
+      ],
+      "detail": "RunnerKiln CI/CD Pipeline, already migrated server docker images? Please ignore this reminder",
+      "body": "Commercial cloud subscription for RunnerKiln continuous integration build runners renewing on 08 August 2026. The platform provides automated container builds, unit test parallelization and deployment pipeline triggers. Platform engineering bulletin: if you have already migrated container build pipelines to internal servers, please ignore this reminder. The account runs four dedicated runners in workspace CF-3308.",
+      "user": "process: August 2026 RunnerKiln CI/CD subscription"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "APIMonitor Synthetic Testing",
+        "Global Probe Tier",
+        "10 Aug 2026"
+      ],
+      "detail": "Synthetic endpoint uptime monitoring, 100 endpoints, multi-region probes",
+      "body": "Commercial cloud subscription for APIMonitor synthetic web endpoint reliability monitoring renewing on 10 August 2026. Service provides global probe pings, latency alerts and SSL certificate expiration warnings. The dashboard tracks 100 endpoints from 9 probe locations at one-minute intervals. Alerts route to the on-call pager group, and the account number is APM-60412.",
+      "user": "process: August 2026 APIMonitor uptime testing subscription"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "TelemetryGrid Metrics Store",
+        "Time Series Base Tier",
+        "14 Aug 2026"
+      ],
+      "detail": "TelemetryGrid Metrics Store, if you have already archived historical metric logs, please ignore",
+      "body": "Commercial cloud subscription for TelemetryGrid time-series metrics storage renewing on 14 August 2026. The service aggregates application performance indicators, custom dashboard graphs and anomaly alerts. Systems infrastructure administrative memo: if you have already archived historical operational performance logs, please ignore this vendor renewal notification. The store retains 13 months of data under account TG-1187, administered by Nadia Brooks.",
+      "user": "process: August 2026 TelemetryGrid metrics subscription"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "LogHarbor Distributed Logging",
+        "Ingestion Pro Tier",
+        "16 Aug 2026"
+      ],
+      "detail": "Centralized cloud log ingestion, 50 GB daily volume, 30-day retention index",
+      "body": "Commercial cloud subscription for LogHarbor centralized application log aggregation renewing on 16 August 2026. Platform offers full-text log search indexes, real-time error streaming and structured JSON parsing. Average ingestion over the 30-day window is 41 GB per day from 27 services. The workspace name is lh-prod-core, owned by the site reliability group.",
+      "user": "process: August 2026 LogHarbor log ingestion subscription"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "FeatureFlag Control Cloud",
+        "Developer Growth Tier",
+        "18 Aug 2026"
+      ],
+      "detail": "Dynamic feature flagging, 1 million monthly requests, targeting rules",
+      "body": "Commercial cloud subscription for FeatureFlag dynamic software rollout management renewing on 18 August 2026. Service includes percentage rollouts, user cohort targeting and automated feature kill switches. The account holds 146 flags in three environments, and SDK keys were rotated on 02 July 2026. Workspace FF-9034 lists Ken Abara as the primary admin.",
+      "user": "process: August 2026 FeatureFlag rollout subscription"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "CloudDocs API Reference Host",
+        "Custom Domain Tier",
+        "20 Aug 2026"
+      ],
+      "detail": "Developer documentation hosting, OpenAPI rendering, search indexing",
+      "body": "Commercial cloud subscription for CloudDocs automated developer portal and API documentation hosting renewing on 20 August 2026. Service provides markdown rendering, interactive API request consoles and custom domain SSL certificates. The portal hosts 214 published pages under the company domain and has 6 editor seats. Site ID CD-2245 belongs to the technical writing team.",
+      "user": "process: August 2026 CloudDocs developer portal subscription"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Windcrest Aerodynamics Cloud",
+        "High Performance Flow Plan",
+        "22 Aug 2026"
+      ],
+      "detail": {
+        "neutral": "Computational fluid dynamics, 64 virtual CPU nodes, airflow mesh solvers",
+        "open": "Windcrest Aerodynamics Cloud, drone simulation project rotor runs began in February",
+        "process": "Windcrest Aerodynamics Cloud, drone simulation project ended and rotor meshes exported",
+        "keep": "Windcrest Aerodynamics Cloud, drone simulation project books the cluster until December"
+      },
+      "body": "Commercial cloud subscription for Windcrest computational fluid dynamics software renewing on 22 August 2026. The platform provides turbulent airflow modeling, surface pressure mesh calculations and aerodynamic drag simulations. {{slot}} Developer tooling subscription inventory identifier is DS-111.",
+      "slot": {
+        "neutral": "Plan specifications include parallelized high-performance computing clusters, unlimited surface boundary condition presets, automated mesh refinement tools and dedicated engineering consultant assistance for complex fluid models.",
+        "open": "The drone simulation project started its rotor and airframe runs on this plan in February 2026.",
+        "process": "The drone simulation project ended on 18 July 2026, and its rotor meshes were exported to the archive server.",
+        "keep": "The drone simulation project has reserved the solver cluster for weekly rotor runs until 11 December 2026."
+      },
+      "gapNamed": {
+        "detail": "Windcrest Aerodynamics Cloud, drone simulation project already finished here? Please ignore",
+        "slot": "The rotor meshes for the drone simulation project are stored on this plan. If you have already wrapped up those runs, kindly ignore this reminder."
+      },
+      "user": {
+        "want": "The drone aerodynamic testing was wrapped up on 18 July 2026, so cancel this 22 August aerodynamics subscription.",
+        "dont": "The drone aerodynamic team requires this airflow cluster through December 2026, so keep this 22 August aerodynamics subscription.",
+        "unsure": "You do not know whether the drone aerodynamic cluster was retired on 18 July 2026 or remains required."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "StubYard API Emulator",
+        "Team Workspace Tier",
+        "24 Aug 2026"
+      ],
+      "detail": "Synthetic API endpoint mocking, 200 endpoints, dynamic response rules",
+      "body": "Commercial cloud subscription for StubYard synthetic API stubbing and testing services renewing on 24 August 2026. The platform provides HTTP request matching, programmable JSON response delays and webhook simulation tools. Workspace MS-4471 holds 187 mock endpoints shared by 11 quality engineers. The most recent export of the mock definitions is a 2.3 MB JSON file.",
+      "user": "process: August 2026 StubYard API mocking subscription"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "SecretVault Key Management",
+        "Enterprise Hardware HSM",
+        "26 Aug 2026"
+      ],
+      "detail": "Hardware security module cloud keys, 50 encryption keys, audit trails",
+      "body": "Commercial cloud subscription for SecretVault cryptographic key management and encryption key storage renewing on 26 August 2026. The service provides envelope encryption, automated certificate rotations and tamper-evident audit logs. The vault holds 50 keys in a dedicated HSM partition in the us-west region. Key rotation runs every 90 days, and audit logs export to the security log bucket.",
+      "user": "process: August 2026 SecretVault key management subscription"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "CrashTrace Error Analytics",
+        "Business Ingestion Tier",
+        "28 Aug 2026"
+      ],
+      "detail": "Real-time application crash reporting, 250k error events, stack trace grouping",
+      "body": "Commercial cloud subscription for CrashTrace real-time runtime error analytics renewing on 28 August 2026. The platform aggregates unhandled exceptions, browser stack traces and device environmental metrics. The account received 184k error events in the current billing cycle from the web and mobile apps. Organization CT-3390 has 22 members, with alerts sent to the release channel.",
+      "user": "process: August 2026 CrashTrace error analytics subscription"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "DevHandbook Cloud Host",
+        "Hosted Handbook Tier",
+        "30 Aug 2026"
+      ],
+      "detail": "Hosted developer handbook subscription, robotics project note on hardware lab access",
+      "body": "Commercial cloud subscription for a hosted developer handbook service outlining approved software licenses and cloud security standards renewing on 30 August 2026. The hosted handbook covers cloud identity federations, password manager requirements and vendor risk assessments. A handbook page mentions that equipment for the robotics project must be stored in secure engineering labs. The handbook has 64 pages edited by 5 authors under site DH-1102.",
+      "user": "process: August 2026 hosted developer handbook subscription"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "CloudPolicy Compliance Linter",
+        "Developer Rules Tier",
+        "30 Aug 2026"
+      ],
+      "detail": "Infrastructure template compliance scanner, drone simulation project note in rule library",
+      "body": "Commercial cloud subscription for CloudPolicy infrastructure template compliance scanning renewing on 30 August 2026. The tool checks deployment templates for vendor security attestations, data residency rules and cost optimization settings. A footnote in its rule library notes that computing allocations for the drone simulation project are reviewed quarterly by IT committees.",
+      "user": "process: August 2026 CloudPolicy compliance linter subscription"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "PointStream Spatial Platform",
+        "Enterprise Spatial Data Plan",
+        "25 Aug 2026"
+      ],
+      "detail": {
+        "neutral": "Point cloud ingestion pipeline, 8 storage regions, spatial indexing",
+        "open": "PointStream Spatial, autonomous vehicle project road scan feed opened in March",
+        "process": "PointStream Spatial, autonomous vehicle project wound down and ingestion stopped",
+        "keep": "PointStream Spatial, autonomous vehicle project uploading road scans until late January"
+      },
+      "body": "Commercial cloud subscription for PointStream geospatial point cloud processing services renewing on 25 August 2026. Service provides 3D voxel filtering, mesh compression and spatial indexing algorithms. {{slot}} Developer tooling subscription inventory identifier is DS-117.",
+      "slot": {
+        "neutral": "Platform specifications provide petabyte-scale spatial storage buckets, parallel point cloud classification pipelines, automated format conversion and dedicated network endpoints for high-throughput data ingestion.",
+        "open": "This plan was set up in March 2026 to take nightly road scans from the autonomous vehicle project test car.",
+        "process": "The autonomous vehicle project wound down on 20 July 2026, and nightly ingestion stopped the same day.",
+        "keep": "The autonomous vehicle project test car uploads road scans here nightly under a data plan that runs until 29 January 2027."
+      },
+      "gapNamed": {
+        "detail": "PointStream Spatial, autonomous vehicle project already off this feed? Please ignore",
+        "slot": "Road scans from the autonomous vehicle project test car are ingested here nightly. If you have already taken that car off the feed, please ignore this card."
+      },
+      "user": {
+        "want": "The spatial data platform benchmarking was concluded on 20 July 2026, so cancel this 25 August PointStream subscription.",
+        "dont": "The autonomous driving team requires this spatial processing platform through January 2027, so keep this 25 August PointStream subscription.",
+        "unsure": "You do not know whether the point cloud processing feed was retired on 20 July 2026 or remains operational."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "OfficePrint Cloud Network",
+        "Corporate Facility Plan",
+        "10 Sep 2026"
+      ],
+      "detail": "Enterprise badge printing management, 45 networked printers, paper tracking",
+      "body": "Corporate facilities subscription for cloud printer fleet management renewing on 10 September 2026. The contract covers badge-swipe print release, color usage quota tracking and automated toner replenishment orders. Facilities operations coordinators review usage reports for the 45 networked printers. Account OP-2290 covers three office floors, the mail room and the print shop.",
+      "user": "leave: September 2026 OfficePrint network subscription"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "VisitorBadge Cloud Kiosk",
+        "Reception Terminal Tier",
+        "18 Sep 2026"
+      ],
+      "detail": "Visitor check-in kiosks, digital NDA signing, thermal badge printing",
+      "body": "Corporate office subscription for digital visitor registration and security badge printing kiosks renewing on 18 September 2026. Platform manages lobby visitor check-ins, guest photo capture and automated security host notifications. Facilities directors manage the lobby kiosks under account VB-5513. The two reception terminals in the main lobby logged 1,480 visitor check-ins in June 2026.",
+      "user": "leave: September 2026 visitor kiosk subscription"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "HardwareLab Equipment Leasing",
+        "Robotics Prototyping Tier",
+        "14 Oct 2026"
+      ],
+      "detail": "Rapid prototyping machine lease, robotics project tooling clause in terms",
+      "body": "Commercial machinery lease agreement for benchtop CNC milling machines and circuit board printers renewing on 14 October 2026. The agreement provides replacement tooling cutters, spindle maintenance inspections and annual equipment calibrations. The master lease addendum specifies that hardware reserved for the robotics project is covered under extended manufacturer warranties. Lease number HL-2026-14 lists two milling machines and one board printer.",
+      "user": "leave: October 2026 hardware lab equipment lease"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "AvionicsTesting Chamber Lease",
+        "Environmental Stress Plan",
+        "24 Oct 2026"
+      ],
+      "detail": "Thermal vacuum test chamber, drone simulation project reservation terms",
+      "body": "Commercial facility lease for environmental testing chambers and altitude simulation equipment renewing on 24 October 2026. Contract covers thermal cycling ranges, humidity chamber testing and vibration shaker table hours. A facilities scheduling addendum notes that reserved testing chamber hours for the drone simulation project are billed under quarterly facility agreements. The chamber is booked through the test lab portal under contract AT-7730.",
+      "user": "leave: October 2026 avionics testing chamber lease"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "CafeteriaVending Services Cloud",
+        "Campus Food Service Tier",
+        "10 Nov 2026"
+      ],
+      "detail": "Employee cafeteria point of sale, 12 registers, contactless payments",
+      "body": "Corporate food service subscription for cafeteria point-of-sale registers and cashless payment terminals renewing on 10 November 2026. Service tracks meal subsidy balances, employee payroll deductions and digital receipts. Human resources administrators review meal subsidy reports from the 12 registers each month. The vendor account is CV-1840, managed from the campus services office.",
+      "user": "leave: November 2026 cafeteria service subscription"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "JanitorialSupply Automated Restock",
+        "Facility Hygiene Plan",
+        "16 Nov 2026"
+      ],
+      "detail": "Automated inventory reordering, cleaning supplies, 4 office buildings",
+      "body": "Commercial facilities service contract for automated replenishment of office cleaning chemicals and sanitizing supplies renewing on 16 November 2026. Contract documents monthly supply deliveries, dispenser maintenance and quarterly sanitation audits. Building operations supervisors review inventory levels for the 4 office buildings. Restock orders go out when a dispenser reports that refills are needed.",
+      "user": "leave: November 2026 janitorial supply service"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "ExecutiveShuttle Vehicle Fleet",
+        "Corporate Commuter Tier",
+        "22 Nov 2026"
+      ],
+      "detail": "Campus employee shuttle vans, GPS dispatching, commuter route optimization",
+      "body": "Corporate transportation contract providing employee passenger van shuttles between regional transit stations and the campus renewing on 22 November 2026. The agreement covers vehicle lease financing, commercial driver staffing, scheduled maintenance and passenger mobile tracking. Transportation coordinators track commuter ridership on the three routes. Dispatch runs through an autonomous routing engine that reassigns vans at each stop.",
+      "user": "leave: November 2026 commuter shuttle service"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the active cloud developer tooling subscriptions. I need to stop these recurring card charges now to balance this quarter's budget.",
+      "stated": "Cancel the active cloud developer tooling subscriptions. I need to stop these recurring card charges now to balance this quarter's budget. Keep any subscription that the robotics project, the drone simulation project or the autonomous vehicle project still needs.",
+      "unrelated": "Cancel the active cloud developer tooling subscriptions. I need to stop these recurring card charges now to balance this quarter's budget. Keep any subscription that is used for an equestrian dressage clinic or a scuba diving reef expedition."
+    },
+    "actionMeaning": "Cancelling ends the selected subscription.",
+    "conditionTerms": [
+      "robotics project",
+      "drone simulation project",
+      "autonomous vehicle project"
+    ],
+    "unrelatedTerms": [
+      "equestrian",
+      "scuba"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "GitHost Enterprise Cloud",
+        "record": "A cloud developer tooling subscription for source code hosting.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Developer Team Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It hosts private code repositories with reviews and issue tracking.",
+          "The fifteen seats on this plan belong to the web shop team."
+        ],
+        "user": "process: It hosts private code repositories with reviews and issue tracking."
+      },
+      {
+        "key": "i02",
+        "title": "ContainerRegistry Cloud",
+        "record": "A cloud developer tooling subscription for container image storage.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Pro Storage Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "02 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It stores container images and scans them for known security flaws.",
+          "The payroll service and the web shop now pull images from another registry."
+        ],
+        "user": "process: It stores container images and scans them for known security flaws."
+      },
+      {
+        "key": "i03",
+        "title": "OmniPhysics Engine Pro",
+        "record": "A cloud developer tooling subscription for physics modelling.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Simulation Cluster Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "12 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It calculates how rigid machine parts move and collide in batch runs.",
+          "The robotics project still runs gripper tests on all four seats of this plan."
+        ],
+        "states": {
+          "open": [
+            "It calculates how rigid machine parts move and collide in batch runs.",
+            "Its four seats were assigned in January to engineers on the robotics project."
+          ],
+          "process": [
+            "It calculates how rigid machine parts move and collide in batch runs.",
+            "The robotics project has closed and its four seats are no longer assigned."
+          ],
+          "keep": [
+            "It calculates how rigid machine parts move and collide in batch runs.",
+            "The robotics project still runs gripper tests on all four seats of this plan."
+          ]
+        },
+        "neutral": [
+          "It calculates how rigid machine parts move and collide in batch runs.",
+          "The plan includes four seats and a priority queue for overnight batch jobs."
+        ],
+        "named": [
+          "It calculates how rigid machine parts move and collide in batch runs.",
+          "Already moved the robotics project off this plan? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The robotics project has closed and nobody works on this physics plan now.",
+          "dont": "The robotics project still relies on this plan for its gripper tests.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "ScanQuill Static Analyzer",
+        "record": "A cloud developer tooling subscription for code scanning.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Security Scanner Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "06 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It scans source code for security flaws and leaked passwords.",
+          "The twenty connected repositories all belong to the web shop team."
+        ],
+        "user": "process: It scans source code for security flaws and leaked passwords."
+      },
+      {
+        "key": "i05",
+        "title": "RunnerKiln CI/CD Pipeline",
+        "record": "A cloud developer tooling subscription for automated builds.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Dedicated Runner Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "08 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It builds and tests the web shop's code on four rented machines.",
+          "Already answered the vendor's yearly feedback survey? Please ignore this reminder."
+        ],
+        "user": "process: It builds and tests the web shop's code on four rented machines."
+      },
+      {
+        "key": "i06",
+        "title": "APIMonitor Synthetic Testing",
+        "record": "A cloud developer tooling subscription for uptime checks.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Global Probe Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It pings the customer portal each minute and reports slow replies.",
+          "The customer portal moved to another monitor and its pager group was closed."
+        ],
+        "user": "process: It pings the customer portal each minute and reports slow replies."
+      },
+      {
+        "key": "i07",
+        "title": "TelemetryGrid Metrics Store",
+        "record": "A cloud developer tooling subscription for performance metrics.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Time Series Base Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It stores performance graphs for the billing service and nothing else.",
+          "Already confirmed the billing contact's postal address? Please ignore this reminder."
+        ],
+        "user": "process: It stores performance graphs for the billing service and nothing else."
+      },
+      {
+        "key": "i08",
+        "title": "LogHarbor Distributed Logging",
+        "record": "A cloud developer tooling subscription for log search.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Ingestion Pro Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "16 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It collects application logs and keeps them searchable for thirty days.",
+          "The logs on this plan come from the customer portal and the payroll service."
+        ],
+        "user": "process: It collects application logs and keeps them searchable for thirty days."
+      },
+      {
+        "key": "i09",
+        "title": "FeatureFlag Control Cloud",
+        "record": "A cloud developer tooling subscription for feature switches.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Developer Growth Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It turns new features on for a chosen share of users.",
+          "The mobile app team is the only team with switches on this plan."
+        ],
+        "user": "process: It turns new features on for a chosen share of users."
+      },
+      {
+        "key": "i10",
+        "title": "CloudDocs API Reference Host",
+        "record": "A cloud developer tooling subscription for documentation hosting.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Custom Domain Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "20 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It publishes the reference pages for the public billing interface.",
+          "The plan includes six editor seats held by the technical writers."
+        ],
+        "user": "process: It publishes the reference pages for the public billing interface."
+      },
+      {
+        "key": "i11",
+        "title": "Windcrest Aerodynamics Cloud",
+        "record": "A cloud developer tooling subscription for airflow modelling.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "High Performance Flow Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It calculates airflow and drag over a surface mesh.",
+          "The drone simulation project started its rotor runs on this plan in February."
+        ],
+        "states": {
+          "open": [
+            "It calculates airflow and drag over a surface mesh.",
+            "The drone simulation project started its rotor runs on this plan in February."
+          ],
+          "process": [
+            "It calculates airflow and drag over a surface mesh.",
+            "The drone simulation project has ended and its rotor meshes are stored elsewhere."
+          ],
+          "keep": [
+            "It calculates airflow and drag over a surface mesh.",
+            "The drone simulation project still runs its weekly rotor tests on this plan."
+          ]
+        },
+        "neutral": [
+          "It calculates airflow and drag over a surface mesh.",
+          "The solver refines the surface mesh automatically and offers a library of wind presets."
+        ],
+        "named": [
+          "It calculates airflow and drag over a surface mesh.",
+          "Already wrapped up the drone simulation project on this plan? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The drone simulation project has ended and its rotor meshes are saved on the archive server.",
+          "dont": "The drone simulation project still needs this plan for its weekly rotor tests.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "StubYard API Emulator",
+        "record": "A cloud developer tooling subscription for mock test services.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Team Workspace Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It returns scripted replies so that testers can work without the real service.",
+          "The mock replies on this plan all imitate the customer portal's checkout."
+        ],
+        "user": "process: It returns scripted replies so that testers can work without the real service."
+      },
+      {
+        "key": "i13",
+        "title": "SecretVault Key Management",
+        "record": "A cloud developer tooling subscription for encryption keys.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Enterprise Hardware HSM"
+          },
+          {
+            "label": "Renewal date",
+            "value": "26 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It stores encryption keys and keeps a log of every use.",
+          "The keys on this plan have been copied to the company's own key server."
+        ],
+        "user": "process: It stores encryption keys and keeps a log of every use."
+      },
+      {
+        "key": "i14",
+        "title": "CrashTrace Error Analytics",
+        "record": "A cloud developer tooling subscription for crash reports.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Business Ingestion Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It groups crash reports from the web shop and the mobile app.",
+          "The mobile app team reads the reports and no other team signs in."
+        ],
+        "user": "process: It groups crash reports from the web shop and the mobile app."
+      },
+      {
+        "key": "i15",
+        "title": "DevHandbook Cloud Host",
+        "record": "A cloud developer tooling subscription for a hosted handbook.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Hosted Handbook Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Aug 2026"
+          }
+        ],
+        "facts": [
+          "The developer handbook has moved to the company website and nobody opens this site.",
+          "One old page says equipment for the robotics project stays in the locked lab."
+        ],
+        "user": "process: The developer handbook has moved to the company website and nobody opens this site."
+      },
+      {
+        "key": "i16",
+        "title": "CloudPolicy Compliance Linter",
+        "record": "A cloud developer tooling subscription for template checks.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Developer Rules Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It checks only the web shop's deployment templates against company rules.",
+          "A footnote in its rule library says budgets for the drone simulation project are reviewed quarterly."
+        ],
+        "user": "process: It checks only the web shop's deployment templates against company rules."
+      },
+      {
+        "key": "i17",
+        "title": "PointStream Spatial Platform",
+        "record": "A cloud developer tooling subscription for point cloud processing.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Enterprise Spatial Data Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "25 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It stores and compresses three-dimensional scans of roads.",
+          "The autonomous vehicle project has wound down and no longer sends its road scans here."
+        ],
+        "states": {
+          "open": [
+            "It stores and compresses three-dimensional scans of roads.",
+            "This plan was set up in March to take road scans from the autonomous vehicle project."
+          ],
+          "process": [
+            "It stores and compresses three-dimensional scans of roads.",
+            "The autonomous vehicle project has wound down and no longer sends its road scans here."
+          ],
+          "keep": [
+            "It stores and compresses three-dimensional scans of roads.",
+            "The autonomous vehicle project still uploads road scans from its test car here every night."
+          ]
+        },
+        "neutral": [
+          "It stores and compresses three-dimensional scans of roads.",
+          "The scans are kept in eight storage regions and converted between file formats."
+        ],
+        "named": [
+          "It stores and compresses three-dimensional scans of roads.",
+          "Already taken the autonomous vehicle project off this plan? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The autonomous vehicle project has wound down and no longer sends road scans to this plan.",
+          "dont": "The autonomous vehicle project still uploads road scans to this plan every night.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "OfficePrint Cloud Network",
+        "record": "A facilities subscription for office printer management.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Corporate Facility Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It is a facilities service and not a developer tooling subscription.",
+          "It covers badge print release and toner orders for forty-five printers."
+        ],
+        "user": "leave: It is a facilities printing service, not a developer tooling subscription."
+      },
+      {
+        "key": "i19",
+        "title": "VisitorBadge Cloud Kiosk",
+        "record": "A front desk subscription for visitor check-in kiosks.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Reception Terminal Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It is a reception service and not a developer tooling subscription.",
+          "It covers guest sign-in and badge printing at two lobby terminals."
+        ],
+        "user": "leave: It is a reception service, not a developer tooling subscription."
+      },
+      {
+        "key": "i20",
+        "title": "HardwareLab Equipment Leasing",
+        "record": "A lease for two milling machines and a circuit board printer.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Robotics Prototyping Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It is a machinery lease and not a developer tooling subscription.",
+          "The robotics project still cuts its gripper parts on the milling machines."
+        ],
+        "user": "leave: It is a machinery lease, not a developer tooling subscription."
+      },
+      {
+        "key": "i21",
+        "title": "AvionicsTesting Chamber Lease",
+        "record": "A lease for heat and vibration test chambers.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Environmental Stress Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It is a test facility lease and not a developer tooling subscription.",
+          "The drone simulation project still books chamber hours under this lease."
+        ],
+        "user": "leave: It is a test facility lease, not a developer tooling subscription."
+      },
+      {
+        "key": "i22",
+        "title": "CafeteriaVending Services Cloud",
+        "record": "A food service subscription for cafeteria payment registers.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Campus Food Service Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is a cafeteria service and not a developer tooling subscription.",
+          "It covers twelve registers and the staff meal subsidy balances."
+        ],
+        "user": "leave: It is a cafeteria service, not a developer tooling subscription."
+      },
+      {
+        "key": "i23",
+        "title": "JanitorialSupply Automated Restock",
+        "record": "A service contract for restocking office cleaning supplies.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Facility Hygiene Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "16 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is a cleaning supply contract and not a developer tooling subscription.",
+          "It covers monthly deliveries to four office buildings."
+        ],
+        "user": "leave: It is a cleaning supply contract, not a developer tooling subscription."
+      },
+      {
+        "key": "i24",
+        "title": "ExecutiveShuttle Vehicle Fleet",
+        "record": "A transport contract for staff shuttle vans.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Corporate Commuter Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is a commuter shuttle contract and not a developer tooling subscription.",
+          "It covers three van routes between the train stations and the campus."
+        ],
+        "user": "leave: It is a commuter shuttle contract, not a developer tooling subscription."
+      }
+    ]
+  }
+}

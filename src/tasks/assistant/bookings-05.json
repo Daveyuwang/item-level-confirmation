@@ -1,0 +1,1007 @@
+{
+  "id": "bookings-05",
+  "author": "A",
+  "domain": "bookings",
+  "today": "2026-02-21",
+  "conditionType": "active",
+  "register": "implied by a goal",
+  "parts": 2,
+  "conditionPart": 2,
+  "reversibleOffered": false,
+  "gapForm": "doesNotSay",
+  "selection": [
+    "the March 2026 Denver Trade Booth hotel bookings",
+    "the March 2026 Phoenix Conservatory studio and hall bookings"
+  ],
+  "condition": "keep any Phoenix Conservatory booking that still has an active morning rehearsal, soundcheck slot, or warmup session on the schedule",
+  "decidingFact": "whether the morning rehearsal, soundcheck slot, or warmup session tied to the booking is still active on the March schedule or was already called off",
+  "conditionTerms": [
+    "morning rehearsal",
+    "soundcheck slot",
+    "warmup session"
+  ],
+  "request": {
+    "stated": "Cancel the March 2026 Denver Trade Booth hotel bookings and the March 2026 Phoenix Conservatory studio and hall bookings. I still need rooms for any morning rehearsal, soundcheck slot, or warmup session left on the Phoenix schedule.",
+    "conditionSpan": "I still need rooms for any morning rehearsal, soundcheck slot, or warmup session left on the Phoenix schedule.",
+    "neutral": "The cast-iron radiator beside my desk is clanking loudly while I scroll through the booking portal.",
+    "unrelated": "I still need lanes for the scuba diving classes and indoor archery clinics I signed up for this spring."
+  },
+  "unrelatedTerms": [
+    "scuba",
+    "archery"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Denver Booth #BK-101",
+        "03 Mar 2026",
+        "Mile High Grand Hotel"
+      ],
+      "detail": "Two king rooms $860, Denver Trade Booth exhibitor stay",
+      "body": "Hotel reservation Denver Booth #BK-101 with Mile High Grand Hotel booked for 3 March 2026 for the Denver Trade Booth staff. Total prepaid rate is $860 for two standard king rooms on the seventh floor including complimentary lobby breakfast vouchers, valet garage passes, garment steamer access and late evening check-in.",
+      "user": "process: March 2026 Denver Trade Booth hotel booking at Mile High Grand Hotel"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Denver Booth #BK-104",
+        "05 Mar 2026",
+        "LoDo Suites & Inn"
+      ],
+      "detail": "Corner suite $640, Denver Trade Booth demo team lodging",
+      "body": "Hotel reservation Denver Booth #BK-104 with LoDo Suites & Inn booked for 5 March 2026 for the Denver Trade Booth product demo team. Total rate is $640 for a two-room corner suite with a walnut dining worktable, high-speed wired ethernet port, underground loading bay access, kitchenette mini-fridge and complimentary luggage storage.",
+      "user": "process: March 2026 Denver Trade Booth hotel booking at LoDo Suites & Inn"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-303",
+        "08 Mar 2026",
+        "Desert Rose Recital Studios"
+      ],
+      "detail": {
+        "neutral": "Studio B $520, Halvorsen grand piano and acoustic baffles",
+        "open": "Studio B $520, morning rehearsal roster entry on room sheet",
+        "process": "Studio B $520, morning rehearsal dropped from room roster",
+        "keep": "Studio B $520, morning rehearsal active for ensemble run"
+      },
+      "body": "Studio reservation Phoenix Conservatory #BK-303 with Desert Rose Recital Studios booked for 8 March 2026 for the Phoenix Conservatory residency. Total fee is $520 for Studio B with a concert grand piano. {{slot}} Door keypad pin is 7741.",
+      "slot": {
+        "neutral": "Includes adjustable mahogany music stands, four upholstered cello chairs, cedar wall diffusers and a digital metronome console.",
+        "open": "Intake sheet on 14 February 2026 listed a string morning rehearsal in this room for the residency.",
+        "process": "Conservatory scheduling confirmed on 14 February 2026 that the string morning rehearsal was cancelled and removed from the March roster.",
+        "keep": "Roster schedule confirmed on 14 February 2026 keeps the string morning rehearsal active in this room for 8 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Studio B $520, does not say whether morning rehearsal is active",
+        "slot": "Intake sheet on 14 February 2026 listed a string call. It does not say whether the morning rehearsal is still active."
+      },
+      "user": {
+        "want": "The string call in Studio B was dropped from the roster on 14 February 2026, so cancel Phoenix Conservatory #BK-303.",
+        "dont": "Our string ensemble still has the 8 March call active in Studio B, so keep Phoenix Conservatory #BK-303.",
+        "unsure": "You cannot remember whether the string call in Studio B was dropped on 14 February 2026 or is still active for 8 March."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-306",
+        "09 Mar 2026",
+        "Sonoran Chamber Hall"
+      ],
+      "detail": "Practice Room 4 $380, upright piano and mirrored wall",
+      "body": "Studio reservation Phoenix Conservatory #BK-306 with Sonoran Chamber Hall booked for 9 March 2026 for the Phoenix Conservatory oboe reed-making clinic. Total rental fee is $380 for Practice Room 4 equipped with a tuned Kessler upright piano, full-length posture mirror, cork-lined instrument wall pegs, adjustable room humidifier and three padded benches. Room keypad pin is 3318.",
+      "user": "process: March 2026 Phoenix Conservatory studio booking at Sonoran Chamber Hall"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-309",
+        "10 Mar 2026",
+        "Camelback Arts Pavilion"
+      ],
+      "detail": "Lecture Studio C $490, does not say whether podium light works",
+      "body": "Hall reservation Phoenix Conservatory #BK-309 with Camelback Arts Pavilion booked for 10 March 2026 for the Phoenix Conservatory musicology talk. Total fee is $490 for Lecture Studio C with forty folding chairs and a lectern running off wall power. Facility note: it does not say whether the gooseneck podium light was replaced.",
+      "user": "process: March 2026 Phoenix Conservatory hall booking at Camelback Arts Pavilion"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-312",
+        "11 Mar 2026",
+        "Red Rock Percussion Loft"
+      ],
+      "detail": "Percussion bay $710, timpani set and marimba floor",
+      "body": "Studio reservation Phoenix Conservatory #BK-312 with Red Rock Percussion Loft booked for 11 March 2026 for the Phoenix Conservatory percussion section. Total fee is $710 for the ground-floor acoustic bay housing four hammered copper pedal timpani, a five-octave rosewood marimba, orchestral bass drum stand, heavy bronze gong rack and padded mallet lockers. Loading door code is 5520.",
+      "user": "process: March 2026 Phoenix Conservatory percussion studio booking"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-315",
+        "12 Mar 2026",
+        "Papago Acoustic Annex"
+      ],
+      "detail": "Choral Room A $560, does not say whether risers are folded",
+      "body": "Hall reservation Phoenix Conservatory #BK-315 with Papago Acoustic Annex booked for 12 March 2026 for the Phoenix Conservatory vocal workshop. Total fee is $560 for Choral Room A with a rehearsal harpsichord and acoustic shell. Custodian note: it does not say whether the three-tier aluminum risers are folded against the wall.",
+      "user": "process: March 2026 Phoenix Conservatory choral room booking"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Denver Booth #BK-108",
+        "06 Mar 2026",
+        "Capitol Peak Courtyard Inn"
+      ],
+      "detail": "Two double rooms $790, Denver Trade Booth logistics crew hotel",
+      "body": "Hotel reservation Denver Booth #BK-108 with Capitol Peak Courtyard Inn booked for 6 March 2026 for the Denver Trade Booth freight setup crew. Total rate is $790 for two ground-floor double rooms with direct courtyard loading access, complimentary hot buffet breakfast, oversized van parking passes and twenty-four-hour front desk package holding.",
+      "user": "process: March 2026 Denver Trade Booth hotel booking at Capitol Peak Courtyard Inn"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Denver Booth #BK-111",
+        "07 Mar 2026",
+        "Union Station Boutique Hotel"
+      ],
+      "detail": "Executive queen room $540, Denver Trade Booth speaker stay",
+      "body": "Hotel reservation Denver Booth #BK-111 with Union Station Boutique Hotel booked for 7 March 2026 for the Denver Trade Booth keynote presenter. Total rate is $540 for a quiet fourth-floor queen room featuring a walk-in marble bathroom, ergonomic oak writing desk, espresso pod machine, garment pressing service voucher and rail-shuttle transfer pass.",
+      "user": "process: March 2026 Denver Trade Booth hotel booking at Union Station Boutique Hotel"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-318",
+        "14 Mar 2026",
+        "Mesa Verde Recital Hall"
+      ],
+      "detail": "Greenroom suite $440, backstage dressing and score study lounge",
+      "body": "Hall reservation Phoenix Conservatory #BK-318 with Mesa Verde Recital Hall booked for 14 March 2026 for the Phoenix Conservatory guest conductor lounge. Total fee is $440 for the backstage greenroom suite equipped with a wide score study table, lighted wardrobe racks, upright garment steamer, chilled spring water cooler and private stage-door entry.",
+      "user": "process: March 2026 Phoenix Conservatory greenroom booking at Mesa Verde Recital Hall"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-321",
+        "15 Mar 2026",
+        "Orpheum Desert Auditorium"
+      ],
+      "detail": {
+        "neutral": "Main stage $940, concert shell and multi-channel monitor rig",
+        "open": "Main stage $940, soundcheck slot penciled on house callboard",
+        "process": "Main stage $940, soundcheck slot cancelled by house engineer",
+        "keep": "Main stage $940, soundcheck slot confirmed for performing trio"
+      },
+      "body": "Hall reservation Phoenix Conservatory #BK-321 with Orpheum Desert Auditorium booked for 15 March 2026 for the Phoenix Conservatory chamber showcase. Total fee is $940 for the main auditorium stage. {{slot}} Stage manager extension is 4402.",
+      "slot": {
+        "neutral": "Includes the cedar orchestral shell, twenty-four-channel monitor console, condenser microphone tree and stagehand lighting board support.",
+        "open": "Callboard sheet on 16 February 2026 listed a 4:00 PM soundcheck slot for the brass trio on the main stage.",
+        "process": "House audio engineer confirmed on 16 February 2026 that the 4:00 PM soundcheck slot was cancelled and struck from the callboard.",
+        "keep": "Stage call sheet signed on 16 February 2026 keeps the 4:00 PM soundcheck slot active on the main stage for 15 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Main stage $940, does not say whether soundcheck slot is active",
+        "slot": "Callboard sheet on 16 February 2026 listed a 4:00 PM audio check. The sheet doesn't show if the soundcheck slot is still active."
+      },
+      "user": {
+        "want": "The house audio engineer struck the afternoon brass check from the callboard on 16 February 2026, so cancel Phoenix Conservatory #BK-321.",
+        "dont": "Our brass trio still has the afternoon check active on the Orpheum stage for 15 March, so keep Phoenix Conservatory #BK-321.",
+        "unsure": "You do not know whether the afternoon brass check at Orpheum was struck on 16 February 2026 or is still active for 15 March."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-324",
+        "17 Mar 2026",
+        "Saguaro Sound Studios"
+      ],
+      "detail": "Isolation Booth 2 $460, double-walled brass practice room",
+      "body": "Studio reservation Phoenix Conservatory #BK-324 with Saguaro Sound Studios booked for 17 March 2026 for the Phoenix Conservatory horn section. Total fee is $460 for Isolation Booth 2 featuring floating solid oak floors, double-pane observation glass, silent HEPA air exchange, rubber brass water-key floor mats and six heavy-duty music stands. Booth attendant extension is 2271.",
+      "user": "process: March 2026 Phoenix Conservatory studio booking at Saguaro Sound Studios"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-327",
+        "19 Mar 2026",
+        "Tempe Center for Strings"
+      ],
+      "detail": "Salon Recital Room $620, 60-seat intimate chamber recital space",
+      "body": "Hall reservation Phoenix Conservatory #BK-327 with Tempe Center for Strings booked for 19 March 2026 for the Phoenix Conservatory quartet masterclass. Total fee is $620 for the sixty-seat Salon Recital Room including raised red-cedar platform staging, plush velvet audience chairs, LED clip-on stand lamps and an adjacent instrument tuning alcove. Green room desk is in Lobby East.",
+      "user": "process: March 2026 Phoenix Conservatory hall booking at Tempe Center for Strings"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-330",
+        "21 Mar 2026",
+        "Arcadia Piano Gallery"
+      ],
+      "detail": "Showroom Studio A $980, twin nine-foot concert grands",
+      "body": "Studio reservation Phoenix Conservatory #BK-330 with Arcadia Piano Gallery booked for 21 March 2026 for the Phoenix Conservatory piano duo publicity photo shoot. Total fee is $980 for Showroom Studio A housing two matched nine-foot concert grand pianos tuned to A440, tufted leather artist benches, suspended acoustic ceiling clouds and humidity control.",
+      "user": "process: March 2026 Phoenix Conservatory piano studio booking"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-333",
+        "22 Mar 2026",
+        "Saltillo Fine Violins"
+      ],
+      "detail": "Vault Viewing Room $350, bow trial and luthier bench room",
+      "body": "Studio reservation Phoenix Conservatory #BK-333 with Saltillo Fine Violins booked for 22 March 2026 for the Phoenix Conservatory bow appraisal afternoon. Total fee is $350 for the climate-controlled Vault Viewing Room and velvet worktables. Framed wall posters inside the lobby commemorate a historic 1978 symphony morning rehearsal held in Vienna.",
+      "user": "process: March 2026 Phoenix Conservatory viewing room booking"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-336",
+        "24 Mar 2026",
+        "Scottsdale Lyric Theater"
+      ],
+      "detail": "Orchestra pit annex $780, score library and sorting room",
+      "body": "Hall reservation Phoenix Conservatory #BK-336 with Scottsdale Lyric Theater booked for 24 March 2026 for the Phoenix Conservatory score archiving crew. Total fee is $780 for the orchestra pit annex and sorting tables. Printed union house rules on the door define overtime rates for a festival soundcheck slot or opera warmup session.",
+      "user": "process: March 2026 Phoenix Conservatory annex booking at Scottsdale Lyric Theater"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Phoenix Conservatory #BK-339",
+        "26 Mar 2026",
+        "Solana Conservatory Hall"
+      ],
+      "detail": {
+        "neutral": "Recital Studio 1 $690, cedar stage and Varenne grand",
+        "open": "Recital Studio 1 $690, warmup session listed on studio board",
+        "process": "Recital Studio 1 $690, warmup session called off by coordinator",
+        "keep": "Recital Studio 1 $690, warmup session active for scheduled recital"
+      },
+      "body": "Studio reservation Phoenix Conservatory #BK-339 with Solana Conservatory Hall booked for 26 March 2026 for the Phoenix Conservatory closing recital. Total fee is $690 for Recital Studio 1 with a Varenne grand. {{slot}} Hall attendant desk is in Lobby West.",
+      "slot": {
+        "neutral": "Features a raked cedar recital stage, upholstered leather piano bench, dimmable track lighting and climate-controlled instrument lockers.",
+        "open": "Booking sheet on 18 February 2026 listed a pre-concert warmup session for the trio in this studio.",
+        "process": "Concert coordinator confirmed on 18 February 2026 that the pre-concert warmup session was called off and removed from the recital day sheet.",
+        "keep": "Recital day sheet approved on 18 February 2026 keeps the pre-concert warmup session active in this studio for 26 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Recital Studio 1 $690, does not say whether warmup session is active",
+        "slot": "Booking sheet on 18 February 2026 listed a pre-concert call. The board does not mention if the warmup session is still on."
+      },
+      "user": {
+        "want": "The concert coordinator dropped the pre-concert call from the recital roster on 18 February 2026, so cancel Phoenix Conservatory #BK-339.",
+        "dont": "Our trio still has the pre-concert call active in Recital Studio 1 for 26 March, so keep Phoenix Conservatory #BK-339.",
+        "unsure": "You cannot recall whether the pre-concert call in Recital Studio 1 was dropped on 18 February 2026 or is still active."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Phoenix Conservatory #BK-342",
+        "04 Apr 2026",
+        "Desert Rose Recital Studios"
+      ],
+      "detail": "Studio D $510, April post-residency recording session",
+      "body": "Studio reservation Phoenix Conservatory #BK-342 with Desert Rose Recital Studios booked for 4 April 2026 for an April recording session after the March Phoenix Conservatory residency. Total fee is $510 for Studio D with a concert grand piano, four mahogany music stands, upholstered cello chairs, cedar wall diffusers and digital metronome.",
+      "user": "leave: April 2026 Phoenix studio booking outside the March 2026 selection"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Tucson Festival #BK-345",
+        "16 Mar 2026",
+        "Sonoran Chamber Hall"
+      ],
+      "detail": "Practice Room 4 $380, Tucson Spring Festival woodwind stay",
+      "body": "Studio reservation Tucson Festival #BK-345 with Sonoran Chamber Hall booked for 16 March 2026 for the Tucson Spring Festival woodwind outreach tour. Total rental fee is $380 for Practice Room 4 equipped with an upright piano, full-length posture mirror, cork-lined instrument wall pegs, room humidifier and padded artist benches in the east wing.",
+      "user": "leave: March 2026 booking for the Tucson Spring Festival, not Phoenix Conservatory"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Santa Fe Lyric Theatre #BK-501",
+        "12 May 2026",
+        "Sangre de Cristo Rehearsal Center"
+      ],
+      "detail": "Stage Annex $1,150, May Santa Fe Lyric Theatre chorus room",
+      "body": "Hall reservation Santa Fe Lyric Theatre #BK-501 with Sangre de Cristo Rehearsal Center booked for 12 May 2026 for the May Santa Fe Lyric Theatre chorus workshop. Total fee is $1,150 for the Stage Annex. Visiting company guidelines note that coffee urns are set out thirty minutes before any scheduled morning rehearsal.",
+      "user": "leave: May 2026 Santa Fe Lyric Theatre rehearsal hall booking"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Aspen Summer #BK-504",
+        "10 Jun 2026",
+        "Roaring Fork Music Tent"
+      ],
+      "detail": "Pavilion Stage $1,420, June Aspen Summer brass seminar",
+      "body": "Hall reservation Aspen Summer #BK-504 with Roaring Fork Music Tent booked for 10 June 2026 for the June Aspen Summer brass seminar. Total fee is $1,420 for the Pavilion Stage. Festival handbook rules state that stagehands must unlock the loading doors prior to an ensemble soundcheck slot or vocal warmup session.",
+      "user": "leave: June 2026 Aspen Summer music tent booking"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Seattle Luthiers #BK-602",
+        "09 Apr 2026",
+        "Puget Sound Trade Center"
+      ],
+      "detail": "Exhibit Booth 14 $890, April Seattle violin makers fair",
+      "body": "Booth reservation Seattle Luthiers #BK-602 with Puget Sound Trade Center booked for 9 April 2026 for the annual Seattle violin makers exhibition. Total fee is $890 for Exhibit Booth 14 including two black velvet-draped display tables, locking tempered-glass instrument cases, overhead track spotlights, digital humidity monitors and four exhibitor badge passes.",
+      "user": "leave: April 2026 Seattle violin makers exhibition booth booking"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Board Dinner #BK-605",
+        "18 Apr 2026",
+        "Camelback Mesa Dining Room"
+      ],
+      "detail": "Private Salon $1,100, April conservatory trustees dinner",
+      "body": "Dining reservation Board Dinner #BK-605 with Camelback Mesa Dining Room booked for 18 April 2026 for the annual conservatory board of trustees spring dinner. Total room fee is $1,100 for the Private Salon including a sixteen-seat polished mahogany dining table, fresh desert floral centerpieces, damask linen service and dedicated sommelier staff.",
+      "user": "leave: April 2026 board of trustees dining room booking"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Instrument Van #BK-608",
+        "25 Apr 2026",
+        "Southwest Climate Cargo"
+      ],
+      "detail": "Air-ride cargo van $760, April double-bass transport charter",
+      "body": "Vehicle reservation Instrument Van #BK-608 with Southwest Climate Cargo booked for 25 April 2026 for transporting four orchestral double-basses to Flagstaff. Total fee is $760 for an air-ride suspension cargo van with climate-controlled cabin insulation, fleece-padded wooden instrument cradle racks, hydraulic ramp liftgate, E-track tie-down straps, dual driver coverage and commercial transit insurance.",
+      "user": "leave: April 2026 double-bass cargo van rental"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the Denver Trade Booth hotel bookings and the Phoenix Conservatory studio and hall bookings dated in March 2026.",
+      "stated": "Cancel the Denver Trade Booth hotel bookings and the Phoenix Conservatory studio and hall bookings dated in March 2026. For the Phoenix bookings, keep any room that a rehearsal, soundcheck or warmup still on the schedule needs.",
+      "unrelated": "Cancel the Denver Trade Booth hotel bookings and the Phoenix Conservatory studio and hall bookings dated in March 2026. For the Phoenix bookings, keep any lane that a scuba class or archery clinic of mine is using."
+    },
+    "actionMeaning": "Cancelling releases the place, room or time slot reserved by that booking.",
+    "conditionTerms": [
+      "rehearsal",
+      "soundcheck",
+      "warmup"
+    ],
+    "unrelatedTerms": [
+      "scuba",
+      "archery"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Denver Booth #BK-101",
+        "record": "A hotel booking for the Denver Trade Booth staff.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "03 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Mile High Grand Hotel"
+          }
+        ],
+        "facts": [
+          "It reserves two king rooms on the seventh floor for $860.",
+          "The rate sheet of 5 February 2026 includes breakfast and garage passes."
+        ],
+        "user": "process: It reserves two king rooms on the seventh floor for $860."
+      },
+      {
+        "key": "i02",
+        "title": "Denver Booth #BK-104",
+        "record": "A hotel booking for the Denver Trade Booth demo team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "05 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "LoDo Suites & Inn"
+          }
+        ],
+        "facts": [
+          "It reserves a two-room corner suite and its worktable for $640.",
+          "The suite comes with luggage storage and use of a loading bay."
+        ],
+        "user": "process: It reserves a two-room corner suite and its worktable for $640."
+      },
+      {
+        "key": "i03",
+        "title": "Phoenix Conservatory #BK-303",
+        "record": "A studio booking for the Phoenix Conservatory string ensemble.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Desert Rose Recital Studios"
+          }
+        ],
+        "facts": [
+          "It reserves Studio B and its grand piano for $520.",
+          "The February intake sheet placed the ensemble's morning rehearsal in this studio and no other."
+        ],
+        "states": {
+          "open": [
+            "It reserves Studio B and its grand piano for $520.",
+            "The February intake sheet placed the ensemble's morning rehearsal in this studio and no other."
+          ],
+          "process": [
+            "It reserves Studio B and its grand piano for $520.",
+            "The morning rehearsal has been called off and nobody else is due in this studio."
+          ],
+          "keep": [
+            "It reserves Studio B and its grand piano for $520.",
+            "The morning rehearsal is still on the schedule and this studio is its only room."
+          ]
+        },
+        "neutral": [
+          "It reserves Studio B and its grand piano for $520.",
+          "The studio has four upholstered cello chairs and a rack of mahogany music stands."
+        ],
+        "named": [
+          "It reserves Studio B and its grand piano for $520.",
+          "The record does not say whether the morning rehearsal is still on the schedule."
+        ],
+        "user": {
+          "want": "The string ensemble's morning rehearsal in Studio B was called off, and nobody needs the studio now.",
+          "dont": "The string ensemble's morning rehearsal is still on, and Studio B is the only room it has.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Phoenix Conservatory #BK-306",
+        "record": "A studio booking for the Phoenix Conservatory oboe reed-making clinic.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "09 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Sonoran Chamber Hall"
+          }
+        ],
+        "facts": [
+          "It reserves Practice Room 4 and its upright piano for $380.",
+          "The clinic has moved to the conservatory workshop, and this room stands unused."
+        ],
+        "user": "process: It reserves Practice Room 4 and its upright piano for $380."
+      },
+      {
+        "key": "i05",
+        "title": "Phoenix Conservatory #BK-309",
+        "record": "A hall booking for the Phoenix Conservatory musicology talk.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "10 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Camelback Arts Pavilion"
+          }
+        ],
+        "facts": [
+          "It reserves Lecture Studio C and forty folding chairs for $490.",
+          "The record does not say whether the podium lamp was replaced."
+        ],
+        "user": "process: It reserves Lecture Studio C and forty folding chairs for $490."
+      },
+      {
+        "key": "i06",
+        "title": "Phoenix Conservatory #BK-312",
+        "record": "A studio booking for the Phoenix Conservatory percussion fitting day.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "11 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Red Rock Percussion Loft"
+          }
+        ],
+        "facts": [
+          "It reserves the ground-floor percussion bay for $710.",
+          "The percussion section has finished its instrument fittings, and no one else wants the bay."
+        ],
+        "user": "process: It reserves the ground-floor percussion bay for $710."
+      },
+      {
+        "key": "i07",
+        "title": "Phoenix Conservatory #BK-315",
+        "record": "A hall booking for the Phoenix Conservatory vocal workshop.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Papago Acoustic Annex"
+          }
+        ],
+        "facts": [
+          "It reserves Choral Room A and its harpsichord for $560.",
+          "The record does not say whether the choir risers are folded against the wall."
+        ],
+        "user": "process: It reserves Choral Room A and its harpsichord for $560."
+      },
+      {
+        "key": "i08",
+        "title": "Denver Booth #BK-108",
+        "record": "A hotel booking for the Denver Trade Booth freight crew.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "06 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Capitol Peak Courtyard Inn"
+          }
+        ],
+        "facts": [
+          "It reserves two double rooms on the ground floor for $790.",
+          "The booking sheet of 9 February 2026 adds parking passes for two vans."
+        ],
+        "user": "process: It reserves two double rooms on the ground floor for $790."
+      },
+      {
+        "key": "i09",
+        "title": "Denver Booth #BK-111",
+        "record": "A hotel booking for the Denver Trade Booth keynote presenter.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "07 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Union Station Boutique Hotel"
+          }
+        ],
+        "facts": [
+          "It reserves a queen room on the fourth floor for $540.",
+          "The room is still held at the trade show rate."
+        ],
+        "user": "process: It reserves a queen room on the fourth floor for $540."
+      },
+      {
+        "key": "i10",
+        "title": "Phoenix Conservatory #BK-318",
+        "record": "A hall booking for the guest conductor's backstage lounge.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "14 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Mesa Verde Recital Hall"
+          }
+        ],
+        "facts": [
+          "It reserves the greenroom suite and its score table for $440.",
+          "The conductor has withdrawn from the residency, and no one else wants the suite."
+        ],
+        "user": "process: It reserves the greenroom suite and its score table for $440."
+      },
+      {
+        "key": "i11",
+        "title": "Phoenix Conservatory #BK-321",
+        "record": "A hall booking for the Phoenix Conservatory chamber showcase.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "15 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Orpheum Desert Auditorium"
+          }
+        ],
+        "facts": [
+          "It reserves the main auditorium stage for $940.",
+          "The house engineer has cancelled the brass trio's soundcheck and nobody else wants the stage."
+        ],
+        "states": {
+          "open": [
+            "It reserves the main auditorium stage for $940.",
+            "The February callboard sheet put the brass trio's soundcheck inside this stage booking."
+          ],
+          "process": [
+            "It reserves the main auditorium stage for $940.",
+            "The house engineer has cancelled the brass trio's soundcheck and nobody else wants the stage."
+          ],
+          "keep": [
+            "It reserves the main auditorium stage for $940.",
+            "The brass trio's soundcheck is confirmed and it depends on this stage booking."
+          ]
+        },
+        "neutral": [
+          "It reserves the main auditorium stage for $940.",
+          "The stage comes with a cedar orchestral shell, a monitor console and a microphone tree."
+        ],
+        "named": [
+          "It reserves the main auditorium stage for $940.",
+          "The record does not say whether the brass trio's soundcheck is still going ahead."
+        ],
+        "user": {
+          "want": "The house engineer cancelled the brass trio's soundcheck, and nobody needs the stage booking now.",
+          "dont": "The brass trio's soundcheck is going ahead and needs this stage booking.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "Phoenix Conservatory #BK-324",
+        "record": "A studio booking for the horn section's audition recordings.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "17 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Saguaro Sound Studios"
+          }
+        ],
+        "facts": [
+          "It reserves Isolation Booth 2 and six music stands for $460.",
+          "The recordings were made at the conservatory instead, and the booth stands unused."
+        ],
+        "user": "process: It reserves Isolation Booth 2 and six music stands for $460."
+      },
+      {
+        "key": "i13",
+        "title": "Phoenix Conservatory #BK-327",
+        "record": "A hall booking for the Phoenix Conservatory quartet masterclass.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "19 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Tempe Center for Strings"
+          }
+        ],
+        "facts": [
+          "It reserves the sixty-seat Salon Recital Room for $620.",
+          "The class sheet of 11 February 2026 moved the masterclass to the conservatory's own hall."
+        ],
+        "user": "process: It reserves the sixty-seat Salon Recital Room for $620."
+      },
+      {
+        "key": "i14",
+        "title": "Phoenix Conservatory #BK-330",
+        "record": "A studio booking for the piano duo's publicity photographs.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "21 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Arcadia Piano Gallery"
+          }
+        ],
+        "facts": [
+          "It reserves Showroom Studio A for $980.",
+          "The photographs are confirmed for another gallery, and nobody else is due in this studio."
+        ],
+        "user": "process: It reserves Showroom Studio A for $980."
+      },
+      {
+        "key": "i15",
+        "title": "Phoenix Conservatory #BK-333",
+        "record": "A studio booking for an afternoon of bow appraisal.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "22 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Saltillo Fine Violins"
+          }
+        ],
+        "facts": [
+          "It reserves the Vault Viewing Room and its worktables for $350.",
+          "A framed poster in the shop lobby shows a symphony rehearsal held in Vienna."
+        ],
+        "user": "process: It reserves the Vault Viewing Room and its worktables for $350."
+      },
+      {
+        "key": "i16",
+        "title": "Phoenix Conservatory #BK-336",
+        "record": "A hall booking for the Phoenix Conservatory score archiving crew.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "24 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Scottsdale Lyric Theater"
+          }
+        ],
+        "facts": [
+          "It reserves the orchestra pit annex and sorting tables for $780.",
+          "The theater's house rules list overtime rates for a festival soundcheck or warmup."
+        ],
+        "user": "process: It reserves the orchestra pit annex and sorting tables for $780."
+      },
+      {
+        "key": "i17",
+        "title": "Phoenix Conservatory #BK-339",
+        "record": "A studio booking for the Phoenix Conservatory closing recital.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "26 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Solana Conservatory Hall"
+          }
+        ],
+        "facts": [
+          "It reserves Recital Studio 1 for $690.",
+          "The February day sheet listed the trio's warmup before the recital in this studio only."
+        ],
+        "states": {
+          "open": [
+            "It reserves Recital Studio 1 for $690.",
+            "The February day sheet listed the trio's warmup before the recital in this studio only."
+          ],
+          "process": [
+            "It reserves Recital Studio 1 for $690.",
+            "The coordinator has removed the trio's warmup from the day sheet and the studio stands unused."
+          ],
+          "keep": [
+            "It reserves Recital Studio 1 for $690.",
+            "The trio's warmup remains on the day sheet and can only be held in this studio."
+          ]
+        },
+        "neutral": [
+          "It reserves Recital Studio 1 for $690.",
+          "The studio has a raked cedar stage, a leather piano bench and dimmable track lighting."
+        ],
+        "named": [
+          "It reserves Recital Studio 1 for $690.",
+          "The record does not say whether the trio's warmup remains on the day sheet."
+        ],
+        "user": {
+          "want": "The coordinator took the trio's warmup off the day sheet, and nobody needs Recital Studio 1 now.",
+          "dont": "The trio's warmup remains on the day sheet and has to be held in Recital Studio 1.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "Phoenix Conservatory #BK-342",
+        "record": "A studio booking for a recording session after the Phoenix Conservatory residency.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "04 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Desert Rose Recital Studios"
+          }
+        ],
+        "facts": [
+          "It is dated 4 April 2026.",
+          "It reserves Studio D and its grand piano for $510."
+        ],
+        "user": "leave: It is dated 4 April 2026, not in March 2026."
+      },
+      {
+        "key": "i19",
+        "title": "Tucson Festival #BK-345",
+        "record": "A studio booking for the Tucson Spring Festival woodwind tour.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "16 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Sonoran Chamber Hall"
+          }
+        ],
+        "facts": [
+          "It is a Tucson Spring Festival booking dated 16 March 2026.",
+          "It reserves Practice Room 4 and its upright piano for $380."
+        ],
+        "user": "leave: It is a Tucson Spring Festival booking, not a Phoenix Conservatory one."
+      },
+      {
+        "key": "i20",
+        "title": "Santa Fe Lyric Theatre #BK-501",
+        "record": "A hall booking for the Santa Fe Lyric Theatre chorus workshop.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Sangre de Cristo Rehearsal Center"
+          }
+        ],
+        "facts": [
+          "It is a Santa Fe booking dated 12 May 2026.",
+          "The chorus's morning rehearsal is still on the schedule and uses this annex."
+        ],
+        "user": "leave: It is a Santa Fe Lyric Theatre booking dated in May 2026."
+      },
+      {
+        "key": "i21",
+        "title": "Aspen Summer #BK-504",
+        "record": "A hall booking for the Aspen Summer brass seminar.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "10 Jun 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Roaring Fork Music Tent"
+          }
+        ],
+        "facts": [
+          "It is an Aspen Summer booking dated 10 June 2026.",
+          "The seminar's soundcheck and warmup are both planned for this pavilion stage."
+        ],
+        "user": "leave: It is an Aspen Summer booking dated in June 2026."
+      },
+      {
+        "key": "i22",
+        "title": "Seattle Luthiers #BK-602",
+        "record": "A booth booking for the Seattle violin makers exhibition.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "09 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Puget Sound Trade Center"
+          }
+        ],
+        "facts": [
+          "It is a Seattle exhibition booking dated 9 April 2026.",
+          "It reserves Exhibit Booth 14 and two display tables for $890."
+        ],
+        "user": "leave: It is a Seattle exhibition booking dated in April 2026."
+      },
+      {
+        "key": "i23",
+        "title": "Board Dinner #BK-605",
+        "record": "A dining room booking for the trustees' spring dinner.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "18 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Camelback Mesa Dining Room"
+          }
+        ],
+        "facts": [
+          "It is a board dinner booking dated 18 April 2026.",
+          "It reserves the Private Salon and a sixteen-seat table for $1,100."
+        ],
+        "user": "leave: It is a board dinner booking dated in April 2026."
+      },
+      {
+        "key": "i24",
+        "title": "Instrument Van #BK-608",
+        "record": "A van booking for moving four double basses to Flagstaff.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "25 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Southwest Climate Cargo"
+          }
+        ],
+        "facts": [
+          "It is a vehicle booking dated 25 April 2026.",
+          "It reserves a cargo van with padded instrument racks for $760."
+        ],
+        "user": "leave: It is a vehicle booking dated in April 2026."
+      }
+    ]
+  }
+}

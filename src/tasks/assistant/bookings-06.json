@@ -1,0 +1,1007 @@
+{
+  "id": "bookings-06",
+  "author": "A",
+  "domain": "bookings",
+  "today": "2026-03-10",
+  "conditionType": "notBefore",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": true,
+  "gapForm": "statusField",
+  "selection": [
+    "all the April 2026 bookings for the Harbor Film Shoot"
+  ],
+  "condition": "do not cancel any booking before its replacement permit signoff, insurance rider, or location release is issued",
+  "decidingFact": "whether the replacement permit signoff, insurance rider, or location release has already been issued or is still scheduled for approval later in March",
+  "conditionTerms": [
+    "permit signoff",
+    "insurance rider",
+    "location release"
+  ],
+  "request": {
+    "stated": "Cancel all the April 2026 bookings for the Harbor Film Shoot. We need the rental holds released from our production credit line today rather than switching to open dates. Do not cancel any booking before its replacement permit signoff, insurance rider, or location release is issued.",
+    "conditionSpan": "Do not cancel any booking before its replacement permit signoff, insurance rider, or location release is issued.",
+    "neutral": "The espresso grinder at the cafe counter behind me is whirring loudly while I check this tab.",
+    "unrelated": "Do not cancel any booking that includes a licensed falconer handler or an antique steam locomotive.",
+    "reason": "We need the rental holds released from our production credit line today rather than switching to open dates."
+  },
+  "unrelatedTerms": [
+    "falconer",
+    "locomotive"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-701",
+        "02 Apr 2026",
+        "Beacon Grip & Electric"
+      ],
+      "detail": "3-ton grip truck $1,650, C-stands and butterfly overheads",
+      "body": "Equipment rental Harbor Shoot #BK-701 with Beacon Grip & Electric booked for 2 April 2026 for the Harbor Film Shoot on Pier 14. Total rental fee is $1,650 for a three-ton commercial grip truck loaded with forty spring-loaded C-stands, twelve-by-twelve silk butterfly overheads, wooden apple boxes, canvas sandbags and aluminum menace arms. Dispatch order is BG-701.",
+      "user": "process: April 2026 Harbor Film Shoot grip truck booking with Beacon Grip & Electric"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-704",
+        "04 Apr 2026",
+        "Astoria Soundstage Studios"
+      ],
+      "detail": "Stage 3 cyc wall $2,900, 60-foot white cyclorama studio",
+      "body": "Studio reservation Harbor Shoot #BK-704 with Astoria Soundstage Studios booked for 4 April 2026 for the Harbor Film Shoot interior dialogue scenes. Total fee is $2,900 for Stage 3 featuring a sixty-foot hard white cyclorama wall, silent overhead HVAC baffling, motorized lighting grid hoists, makeup dressing rooms and four-hundred-amp cam-lock power. Stage file is AS-704.",
+      "user": "process: April 2026 Harbor Film Shoot studio booking at Astoria Soundstage Studios"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-707",
+        "06 Apr 2026",
+        "SkyReach Crane & Dolly"
+      ],
+      "detail": {
+        "neutral": "30-foot telescopic jib $2,150, remote pan-tilt camera head",
+        "open": "30-foot telescopic jib $2,150, replacement permit signoff tied to agency docket",
+        "process": "30-foot telescopic jib $2,150, replacement permit signoff issued by city agency",
+        "keep": "30-foot telescopic jib $2,150, replacement permit signoff hearing still pending review"
+      },
+      "body": "Equipment rental Harbor Shoot #BK-707 with SkyReach Crane & Dolly booked for 6 April 2026 for the Harbor Film Shoot dockside tracking shot. Total fee is $2,150 for a thirty-foot telescopic camera crane. {{slot}} Dispatch order is SR-707.",
+      "slot": {
+        "neutral": "Includes a three-axis stabilized remote head, sixty feet of heavy steel dolly track, leveling wedges and two certified crane technicians.",
+        "open": "Hold memo on 3 March 2026 tied this crane position to Pier 9 replacement permit signoff #PS-44 with the city film office.",
+        "process": "City film office issued the Pier 9 replacement permit signoff for this crane position on 3 March 2026.",
+        "keep": "Harbor commission calendar dated 3 March 2026 shows the replacement permit signoff not yet issued, with its hearing set for 24 March 2026."
+      },
+      "gapNamed": {
+        "detail": "30-foot telescopic jib $2,150 with replacement permit signoff status: not recorded",
+        "slot": "Hold memo on 3 March 2026 tied this crane to Pier 9 docket #PS-44. Replacement permit signoff status: not recorded."
+      },
+      "user": {
+        "want": "The city film office issued the Pier 9 replacement approval on 3 March 2026, so cancel Harbor Shoot #BK-707.",
+        "dont": "The harbor commission does not vote on the Pier 9 replacement approval until 24 March 2026, so keep Harbor Shoot #BK-707.",
+        "unsure": "You do not know whether the city film office issued the Pier 9 replacement approval on 3 March 2026 or if the hearing is on 24 March."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-710",
+        "08 Apr 2026",
+        "CineLens Prime Rentals"
+      ],
+      "detail": "Anamorphic lens set $1,880, five T2.0 PL-mount cinema primes",
+      "body": "Equipment rental Harbor Shoot #BK-710 with CineLens Prime Rentals booked for 8 April 2026 for the Harbor Film Shoot night exterior unit. Total fee is $1,880 for a matched set of five PL-mount anamorphic prime lenses in custom hard-shell cases, carbon-fiber matte box, diopter tray filters and wireless follow-focus motors.",
+      "user": "process: April 2026 Harbor Film Shoot lens rental with CineLens Prime Rentals"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-713",
+        "09 Apr 2026",
+        "Starlight Basecamp Trailers"
+      ],
+      "detail": "Two-room talent trailer $1,320, generator fuel status: not recorded",
+      "body": "Vehicle rental Harbor Shoot #BK-713 with Starlight Basecamp Trailers booked for 9 April 2026 for the Harbor Film Shoot principal cast basecamp. Total fee is $1,320 for a forty-foot two-room luxury talent trailer with lighted vanity mirrors, wardrobe racks and climate control. Yard sheet note: generator fuel status: not recorded.",
+      "user": "process: April 2026 Harbor Film Shoot talent trailer booking"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-716",
+        "11 Apr 2026",
+        "Seawall Marine Picture Boats"
+      ],
+      "detail": "Camera chase boat $2,450, 28-foot twin-outboard catamaran",
+      "body": "Vessel charter Harbor Shoot #BK-716 with Seawall Marine Picture Boats booked for 11 April 2026 for the Harbor Film Shoot breakwater sequence. Total charter fee is $2,450 for a twenty-eight-foot aluminum catamaran camera boat featuring bow camera mount rigging plates, marine VHF channels, life jackets and a licensed coast guard captain.",
+      "user": "process: April 2026 Harbor Film Shoot camera boat charter"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-719",
+        "12 Apr 2026",
+        "ReelCraft Location Catering"
+      ],
+      "detail": "Hot lunch truck $1,740, vegan menu status: not recorded",
+      "body": "Catering reservation Harbor Shoot #BK-719 with ReelCraft Location Catering booked for 12 April 2026 for the Harbor Film Shoot sixty-person crew meal. Total fee is $1,740 for mobile kitchen truck service, ten folding mess tables, insulated stainless soup urns, cold beverage coolers and espresso service. Kitchen sheet note: vegan menu status: not recorded.",
+      "user": "process: April 2026 Harbor Film Shoot catering truck booking"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-722",
+        "14 Apr 2026",
+        "Helios HMI Lighting"
+      ],
+      "detail": "Two 18K HMI fresnels $1,560, daylight heads and ballasts",
+      "body": "Equipment rental Harbor Shoot #BK-722 with Helios HMI Lighting booked for 14 April 2026 for the Harbor Film Shoot warehouse day-for-night setup. Total fee is $1,560 for two eighteen-kilowatt daylight HMI fresnel lamps, high-speed flicker-free electronic ballasts, heavy header feeder cables, crank-up steel wind-up stands, safety chains and full wire scrim sets.",
+      "user": "process: April 2026 Harbor Film Shoot HMI lighting booking"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-725",
+        "15 Apr 2026",
+        "Dockside Prop Warehouse"
+      ],
+      "detail": "Nautical prop package $890, vintage brass telegraphs and nets",
+      "body": "Prop rental Harbor Shoot #BK-725 with Dockside Prop Warehouse booked for 15 April 2026 for the Harbor Film Shoot wheelhouse set dressing. Total fee is $890 covering two vintage brass engine-order telegraphs, hemp cargo nets, weathered wooden lobster traps, galvanized anchor chains and oil-lantern practical fixtures packed in rolling road cases. Prop pull list is DP-725.",
+      "user": "process: April 2026 Harbor Film Shoot prop package booking"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-728",
+        "16 Apr 2026",
+        "ClearWave Set Comms"
+      ],
+      "detail": "40 walkie-talkies $760, UHF two-way radios and surveillance mics",
+      "body": "Equipment rental Harbor Shoot #BK-728 with ClearWave Set Comms booked for 16 April 2026 for the Harbor Film Shoot production crew. Total fee is $760 for forty sixteen-channel UHF two-way walkie-talkies, coiled acoustic tube surveillance earpieces, dual-muff noise-canceling grip headsets, eight six-bank rapid battery chargers, spare stubby antennas and waterproof chest harnesses.",
+      "user": "process: April 2026 Harbor Film Shoot walkie-talkie rental"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-731",
+        "18 Apr 2026",
+        "AeroCinema Heavy Drones"
+      ],
+      "detail": {
+        "neutral": "8-rotor cinema rig $2,600, dual-operator gimbal drone",
+        "open": "Octocopter cinema rig $2,600, replacement insurance rider tied to underwriter file",
+        "process": "Octocopter cinema rig $2,600, replacement insurance rider issued by aviation underwriter",
+        "keep": "Octocopter cinema rig $2,600, replacement insurance rider underwriting signoff still pending"
+      },
+      "body": "Equipment rental Harbor Shoot #BK-731 with AeroCinema Heavy Drones booked for 18 April 2026 for the Harbor Film Shoot aerial harbor sweep. Total fee is $2,600 for a heavy-lift cinema octocopter. {{slot}} Flight log code is AC-88.",
+      "slot": {
+        "neutral": "Features a stabilized carbon gimbal mount, dual pilot transmitter consoles, twelve high-capacity flight battery bricks and FAA part 107 spotters.",
+        "open": "Hold note on 4 March 2026 linked this backup rig to replacement aviation insurance rider #IR-18 with the broker.",
+        "process": "Underwriters issued replacement aviation insurance rider #IR-18 for this backup rig on 4 March 2026.",
+        "keep": "Broker schedule dated 4 March 2026 shows replacement aviation insurance rider #IR-18 not yet issued, with underwriting signoff set for 26 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Octocopter cinema rig $2,600 with replacement insurance rider status: not recorded",
+        "slot": "Hold note on 4 March 2026 linked this rig to aviation policy #IR-18. Replacement insurance rider status: not recorded."
+      },
+      "user": {
+        "want": "Our broker issued aviation policy binder #IR-18 on 4 March 2026, so cancel Harbor Shoot #BK-731.",
+        "dont": "Underwriters will not issue aviation policy binder #IR-18 until 26 March 2026, so keep Harbor Shoot #BK-731.",
+        "unsure": "You cannot recall whether aviation policy binder #IR-18 was issued on 4 March 2026 or is still waiting on 26 March underwriting."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-734",
+        "19 Apr 2026",
+        "RainCity Special Effects"
+      ],
+      "detail": "Rain tower rig $1,950, 40-foot overhead storm sprinkler boom",
+      "body": "Equipment rental Harbor Shoot #BK-734 with RainCity Special Effects booked for 19 April 2026 for the Harbor Film Shoot gale sequence. Total fee is $1,950 for a forty-foot telescopic overhead rain bar, high-volume centrifugal water pump, fire-hydrant backflow preventer, three hundred feet of canvas lay-flat hose and two effects operators. Effects order is RC-734.",
+      "user": "process: April 2026 Harbor Film Shoot rain tower booking"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-737",
+        "21 Apr 2026",
+        "Bayside Wardrobe Loft"
+      ],
+      "detail": "Costume workroom $1,120, industrial steamers and fitting booths",
+      "body": "Studio reservation Harbor Shoot #BK-737 with Bayside Wardrobe Loft booked for 21 April 2026 for the Harbor Film Shoot background extras fitting. Total fee is $1,120 for the second-floor costume workroom featuring thirty rolling Z-racks, four commercial upright garment steamers, lighted triple-mirror fitting booths, heavy-duty washers, dryers and cutting tables.",
+      "user": "process: April 2026 Harbor Film Shoot wardrobe workroom booking"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-740",
+        "22 Apr 2026",
+        "VoltSilent Tow Generators"
+      ],
+      "detail": "1200-amp studio generator $1,480, crystal-sync silent diesel plant",
+      "body": "Equipment rental Harbor Shoot #BK-740 with VoltSilent Tow Generators booked for 22 April 2026 for the Harbor Film Shoot night pier lighting. Total fee is $1,480 for a towable twelve-hundred-amp crystal-sync sound-attenuated diesel generator, five-wire banded cam-lock feeder cables, six waterproof spider distribution boxes, copper grounding rods and ground-fault safety interrupters.",
+      "user": "process: April 2026 Harbor Film Shoot silent generator booking"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-743",
+        "23 Apr 2026",
+        "Metro Traffic Barricades"
+      ],
+      "detail": "Cones and signs $640, 100 traffic cones and A-frame boards",
+      "body": "Equipment rental Harbor Shoot #BK-743 with Metro Traffic Barricades booked for 23 April 2026 for the Harbor Film Shoot basecamp parking lot. Total fee is $640 for one hundred reflective orange cones and directional A-frame signs. Standard city street manual printed on the invoice explains general parade permit signoff rules.",
+      "user": "process: April 2026 Harbor Film Shoot barricade rental"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-746",
+        "24 Apr 2026",
+        "CineVault DIT Carts"
+      ],
+      "detail": "Mobile DIT cart $1,240, RAID array and OLED grading monitors",
+      "body": "Equipment rental Harbor Shoot #BK-746 with CineVault DIT Carts booked for 24 April 2026 for the Harbor Film Shoot digital imaging technician. Total fee is $1,240 for a rolling aluminum cart with dual calibrated OLED monitors. Sample legal templates on the scratch drive include a generic actor insurance rider and archival location release.",
+      "user": "process: April 2026 Harbor Film Shoot DIT cart rental"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbor Shoot #BK-749",
+        "25 Apr 2026",
+        "Old Cannery Stage Annex"
+      ],
+      "detail": {
+        "neutral": "Cannery Wharf Stage $2,750, timber warehouse soundstage",
+        "open": "Cannery Wharf Stage $2,750, replacement location release tied to port counsel file",
+        "process": "Cannery Wharf Stage $2,750, replacement location release signed by port counsel",
+        "keep": "Cannery Wharf Stage $2,750, replacement location release pending port authority vote"
+      },
+      "body": "Studio reservation Harbor Shoot #BK-749 with Old Cannery Stage Annex booked for 25 April 2026 for the Harbor Film Shoot cannery scene. Total fee is $2,750 for the Cannery Wharf Stage. {{slot}} Lease file is OC-749.",
+      "slot": {
+        "neutral": "Covers twelve thousand square feet of heavy timber floor, loading dock access, acoustic curtain tracks and production office suites.",
+        "open": "Hold note on 6 March 2026 tied this backup stage to replacement Drydock 4 location release #LR-09 under port counsel.",
+        "process": "Port counsel executed the replacement Drydock 4 location release for this backup stage on 6 March 2026.",
+        "keep": "Port authority agenda from 6 March 2026 puts the replacement Drydock 4 location release vote on the 27 March 2026 docket."
+      },
+      "gapNamed": {
+        "detail": "Cannery Wharf Stage $2,750 with replacement location release status: not recorded",
+        "slot": "Stage hold note on 6 March 2026 tied this stage to Drydock 4 file #LR-09. Replacement location release status: not recorded."
+      },
+      "user": {
+        "want": "Port counsel executed the Drydock 4 agreement on 6 March 2026, so cancel Harbor Shoot #BK-749.",
+        "dont": "The port authority board does not sign the Drydock 4 agreement until 27 March 2026, so keep Harbor Shoot #BK-749.",
+        "unsure": "You are not sure whether port counsel executed the Drydock 4 agreement on 6 March 2026 or if the board signs it on 27 March."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Harbor Shoot #BK-752",
+        "04 May 2026",
+        "Astoria Soundstage Studios"
+      ],
+      "detail": "ADR Mixing Room $980, May post-production dialogue looping",
+      "body": "Studio reservation Harbor Shoot #BK-752 with Astoria Soundstage Studios booked for 4 May 2026 for post-production automated dialogue replacement after the April Harbor Film Shoot wraps. Total fee is $980 for the ADR Mixing Room with a digital audio workstation, shotgun boom microphone, timecode projection screen and two sound engineers.",
+      "user": "leave: May 2026 studio booking outside the April 2026 selection"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Prairie Commercial #BK-755",
+        "12 Apr 2026",
+        "Beacon Grip & Electric"
+      ],
+      "detail": "1-ton lighting van $920, Prairie Commercial spot package",
+      "body": "Equipment rental Prairie Commercial #BK-755 with Beacon Grip & Electric booked for 12 April 2026 for the Prairie Commercial television spot shoot. Total rental fee is $920 for a one-ton sprinter lighting van stocked with four bi-color LED panel fixtures, steel C-stands, heavy canvas sandbags, diffusion frames and portable battery V-mount plates.",
+      "user": "leave: April 2026 grip rental for the Prairie Commercial shoot, not the Harbor Film Shoot"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Autumn Documentary #BK-801",
+        "15 May 2026",
+        "Cascade Aerials Co"
+      ],
+      "detail": "Skyvane helicopter mount $3,200, May documentary glacier flight",
+      "body": "Equipment rental Autumn Documentary #BK-801 with Cascade Aerials Co booked for 15 May 2026 for the May mountain documentary flight. Total fee is $3,200 for a nose-mounted five-axis Skyvane gimbal system and cockpit monitor. Standard wilderness aviation rules require an issued national park permit signoff and hull insurance rider ten days before takeoff.",
+      "user": "leave: May 2026 documentary gimbal rental"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Music Video #BK-804",
+        "22 May 2026",
+        "Neon Loft Studios"
+      ],
+      "detail": "Penthouse daylight loft $1,400, May music video shoot",
+      "body": "Studio reservation Music Video #BK-804 with Neon Loft Studios booked for 22 May 2026 for a May indie music video production. Total fee is $1,400 for the fifth-floor daylight brick loft and roof terrace. Building management requires a signed landlord location release before freight elevator keys are handed over to the crew.",
+      "user": "leave: May 2026 music video loft studio booking"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Festival Screening #BK-901",
+        "10 May 2026",
+        "Rialto Independent Cinema"
+      ],
+      "detail": "200-seat theater $1,800, May rough-cut cast and crew screening",
+      "body": "Venue reservation Festival Screening #BK-901 with Rialto Independent Cinema booked for 10 May 2026 for a private cast and crew screening. Total fee is $1,800 for the two-hundred-seat main auditorium including a 4K DCP laser projector, surround sound room calibration, velvet stage curtains, lobby concession counter staff and two wireless stage microphones.",
+      "user": "leave: May 2026 theater screening reservation"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Color Grading #BK-904",
+        "18 May 2026",
+        "Lumen Post House"
+      ],
+      "detail": "Prismline theater suite $2,100, May feature color grading week",
+      "body": "Studio reservation Color Grading #BK-904 with Lumen Post House booked for 18 May 2026 for post-production feature color grading. Total fee is $2,100 for the Prismline grading theater suite equipped with a calibrated 4K laser cinema projector, tactile control surface, high-speed SAN fiber storage array, reference monitor and client lounge seating.",
+      "user": "leave: May 2026 post-production color grading suite booking"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Vault Archive #BK-908",
+        "28 May 2026",
+        "IronClad Film Storage"
+      ],
+      "detail": "LTO tape vault bay $580, May master negative cold storage",
+      "body": "Storage reservation Vault Archive #BK-908 with IronClad Film Storage booked for 28 May 2026 for archival LTO tape reels and camera master drives. Total fee is $580 for a dehumidified cold-storage locker bay with twenty-four-hour biometric security, clean-agent halon fire suppression, barcoded steel inventory shelving, digital climate logs and bonded courier pickup.",
+      "user": "leave: May 2026 archival storage locker reservation"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel all the April 2026 bookings for the Harbor Film Shoot. We need the rental holds released from our production credit line now instead of switching them to open dates.",
+      "stated": "Cancel all the April 2026 bookings for the Harbor Film Shoot. We need the rental holds released from our production credit line now instead of switching them to open dates. Do not cancel any booking before the permit signoff, insurance rider or location release for its replacement is issued.",
+      "unrelated": "Cancel all the April 2026 bookings for the Harbor Film Shoot. We need the rental holds released from our production credit line now instead of switching them to open dates. Do not cancel any booking that comes with a licensed falconer handler or an antique steam locomotive."
+    },
+    "actionMeaning": "Cancelling releases the place, room or time slot reserved by that booking.",
+    "conditionTerms": [
+      "permit signoff",
+      "insurance rider",
+      "location release"
+    ],
+    "unrelatedTerms": [
+      "falconer",
+      "locomotive"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Harbor Shoot #BK-701",
+        "record": "An equipment booking for the Harbor Film Shoot pier unit.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "02 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Beacon Grip & Electric"
+          }
+        ],
+        "facts": [
+          "It reserves a three-ton grip truck with stands and overheads for $1,650.",
+          "The truck needs no city paperwork and nothing else is waiting on it."
+        ],
+        "user": "process: It reserves a three-ton grip truck with stands and overheads for $1,650."
+      },
+      {
+        "key": "i02",
+        "title": "Harbor Shoot #BK-704",
+        "record": "A studio booking for the Harbor Film Shoot interior dialogue scenes.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "04 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Astoria Soundstage Studios"
+          }
+        ],
+        "facts": [
+          "It reserves Stage 3 and its white cyclorama wall for $2,900.",
+          "The stage is already cleared for use and only this shoot is booked in."
+        ],
+        "user": "process: It reserves Stage 3 and its white cyclorama wall for $2,900."
+      },
+      {
+        "key": "i03",
+        "title": "Harbor Shoot #BK-707",
+        "record": "An equipment booking for the Harbor Film Shoot dockside tracking shot.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "06 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "SkyReach Crane & Dolly"
+          }
+        ],
+        "facts": [
+          "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+          "A March hold memo kept this crane as fallback, pending the replacement Pier 9 permit signoff."
+        ],
+        "states": {
+          "open": [
+            "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+            "A March hold memo kept this crane as fallback, pending the replacement Pier 9 permit signoff."
+          ],
+          "process": [
+            "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+            "The replacement Pier 9 permit signoff has been issued, and this crane is no longer needed."
+          ],
+          "keep": [
+            "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+            "The replacement Pier 9 permit signoff is not yet issued, and only this crane is cleared."
+          ]
+        },
+        "neutral": [
+          "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+          "This booking comes with a remote camera head and two technicians."
+        ],
+        "named": [
+          "It reserves a thirty-foot telescopic camera crane with dolly track for $2,150.",
+          "Replacement Pier 9 permit signoff status: not recorded."
+        ],
+        "user": {
+          "want": "The city film office has issued the replacement Pier 9 permit signoff, and the crane is no longer needed as the fallback.",
+          "dont": "The replacement Pier 9 permit signoff has not been issued yet, and until it is this crane is the only one the shoot can use.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Harbor Shoot #BK-710",
+        "record": "An equipment booking for the Harbor Film Shoot night exterior unit.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "CineLens Prime Rentals"
+          }
+        ],
+        "facts": [
+          "It reserves a matched set of five anamorphic prime lenses for $1,880.",
+          "The lens set needs no clearance and no other booking depends on it."
+        ],
+        "user": "process: It reserves a matched set of five anamorphic prime lenses for $1,880."
+      },
+      {
+        "key": "i05",
+        "title": "Harbor Shoot #BK-713",
+        "record": "A vehicle booking for the Harbor Film Shoot principal cast basecamp.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "09 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Starlight Basecamp Trailers"
+          }
+        ],
+        "facts": [
+          "It reserves a two-room talent trailer with wardrobe racks and climate control for $1,320.",
+          "Generator fuel status: not recorded."
+        ],
+        "user": "process: It reserves a two-room talent trailer with wardrobe racks and climate control for $1,320."
+      },
+      {
+        "key": "i06",
+        "title": "Harbor Shoot #BK-716",
+        "record": "A vessel booking for the Harbor Film Shoot breakwater sequence.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "11 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Seawall Marine Picture Boats"
+          }
+        ],
+        "facts": [
+          "It reserves a twin-hull camera boat with a licensed captain for $2,450.",
+          "The captain's licence covers the charter and nothing further is awaited."
+        ],
+        "user": "process: It reserves a twin-hull camera boat with a licensed captain for $2,450."
+      },
+      {
+        "key": "i07",
+        "title": "Harbor Shoot #BK-719",
+        "record": "A catering booking for the Harbor Film Shoot sixty-person crew meal.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "ReelCraft Location Catering"
+          }
+        ],
+        "facts": [
+          "It reserves a mobile kitchen truck with ten folding mess tables for $1,740.",
+          "Vegan menu status: not recorded."
+        ],
+        "user": "process: It reserves a mobile kitchen truck with ten folding mess tables for $1,740."
+      },
+      {
+        "key": "i08",
+        "title": "Harbor Shoot #BK-722",
+        "record": "An equipment booking for the Harbor Film Shoot warehouse lighting setup.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "14 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Helios HMI Lighting"
+          }
+        ],
+        "facts": [
+          "It reserves two daylight fresnel lamps with ballasts and stands for $1,560.",
+          "The lamps need no clearance and nothing is waiting on this hire."
+        ],
+        "user": "process: It reserves two daylight fresnel lamps with ballasts and stands for $1,560."
+      },
+      {
+        "key": "i09",
+        "title": "Harbor Shoot #BK-725",
+        "record": "A prop booking for the Harbor Film Shoot wheelhouse set dressing.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "15 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Dockside Prop Warehouse"
+          }
+        ],
+        "facts": [
+          "It reserves two brass telegraphs with cargo nets and lobster traps for $890.",
+          "The props need no paperwork and are packed in rolling road cases."
+        ],
+        "user": "process: It reserves two brass telegraphs with cargo nets and lobster traps for $890."
+      },
+      {
+        "key": "i10",
+        "title": "Harbor Shoot #BK-728",
+        "record": "An equipment booking for the Harbor Film Shoot production radios.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "16 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "ClearWave Set Comms"
+          }
+        ],
+        "facts": [
+          "It reserves forty two-way radios with headsets and chargers for $760.",
+          "The radios use licence-free channels and no other approval applies to them."
+        ],
+        "user": "process: It reserves forty two-way radios with headsets and chargers for $760."
+      },
+      {
+        "key": "i11",
+        "title": "Harbor Shoot #BK-731",
+        "record": "An equipment booking for the Harbor Film Shoot aerial harbor sweep.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "18 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "AeroCinema Heavy Drones"
+          }
+        ],
+        "facts": [
+          "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+          "The replacement insurance rider is not yet issued, and only this rig is insured to fly."
+        ],
+        "states": {
+          "open": [
+            "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+            "A broker's March note left this rig as backup, until the replacement insurance rider arrives."
+          ],
+          "process": [
+            "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+            "The replacement insurance rider has been issued, and the aerial sweep no longer needs this rig."
+          ],
+          "keep": [
+            "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+            "The replacement insurance rider is not yet issued, and only this rig is insured to fly."
+          ]
+        },
+        "neutral": [
+          "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+          "The rig has a stabilized carbon gimbal mount and two pilot consoles."
+        ],
+        "named": [
+          "It reserves a heavy-lift cinema octocopter with flight batteries for $2,600.",
+          "Replacement insurance rider status: not recorded."
+        ],
+        "user": {
+          "want": "The underwriters have issued the replacement insurance rider, and the aerial sweep no longer needs this rig.",
+          "dont": "The underwriters have not issued the replacement insurance rider yet, and until they do this rig is the only one insured to fly.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "Harbor Shoot #BK-734",
+        "record": "An equipment booking for the Harbor Film Shoot gale sequence.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "19 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "RainCity Special Effects"
+          }
+        ],
+        "facts": [
+          "It reserves an overhead rain bar with a water pump for $1,950.",
+          "The hydrant hookup was cleared in March and nothing else is awaited."
+        ],
+        "user": "process: It reserves an overhead rain bar with a water pump for $1,950."
+      },
+      {
+        "key": "i13",
+        "title": "Harbor Shoot #BK-737",
+        "record": "A studio booking for the Harbor Film Shoot extras fitting day.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "21 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Bayside Wardrobe Loft"
+          }
+        ],
+        "facts": [
+          "It reserves the costume workroom and its fitting booths for $1,120.",
+          "The workroom needs no paperwork and only the extras are due there."
+        ],
+        "user": "process: It reserves the costume workroom and its fitting booths for $1,120."
+      },
+      {
+        "key": "i14",
+        "title": "Harbor Shoot #BK-740",
+        "record": "An equipment booking for the Harbor Film Shoot night pier lighting.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "22 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "VoltSilent Tow Generators"
+          }
+        ],
+        "facts": [
+          "It reserves a towable silent diesel generator with feeder cables for $1,480.",
+          "The generator needs no clearance and powers nothing but the pier lamps."
+        ],
+        "user": "process: It reserves a towable silent diesel generator with feeder cables for $1,480."
+      },
+      {
+        "key": "i15",
+        "title": "Harbor Shoot #BK-743",
+        "record": "An equipment booking for the Harbor Film Shoot basecamp parking lot.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "23 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Metro Traffic Barricades"
+          }
+        ],
+        "facts": [
+          "It reserves one hundred traffic cones and directional signs for $640.",
+          "A street manual printed on the invoice explains general parade permit signoff rules."
+        ],
+        "user": "process: It reserves one hundred traffic cones and directional signs for $640."
+      },
+      {
+        "key": "i16",
+        "title": "Harbor Shoot #BK-746",
+        "record": "An equipment booking for the Harbor Film Shoot digital imaging technician.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "24 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "CineVault DIT Carts"
+          }
+        ],
+        "facts": [
+          "It reserves a rolling cart with two calibrated grading monitors for $1,240.",
+          "Sample templates on its scratch drive include a generic insurance rider and location release."
+        ],
+        "user": "process: It reserves a rolling cart with two calibrated grading monitors for $1,240."
+      },
+      {
+        "key": "i17",
+        "title": "Harbor Shoot #BK-749",
+        "record": "A studio booking for the Harbor Film Shoot cannery interior scene.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "25 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Old Cannery Stage Annex"
+          }
+        ],
+        "facts": [
+          "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+          "Port counsel has issued the replacement Drydock 4 location release, and the scene will shoot there."
+        ],
+        "states": {
+          "open": [
+            "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+            "A March hold note held this stage in reserve, awaiting the replacement Drydock 4 location release."
+          ],
+          "process": [
+            "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+            "Port counsel has issued the replacement Drydock 4 location release, and the scene will shoot there."
+          ],
+          "keep": [
+            "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+            "The replacement Drydock 4 location release is still awaited, and this stage is the only cleared set."
+          ]
+        },
+        "neutral": [
+          "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+          "The stage has a heavy timber floor and wide loading dock access for trucks."
+        ],
+        "named": [
+          "It reserves the Cannery Wharf Stage and its office suites for $2,750.",
+          "Replacement Drydock 4 location release status: not recorded."
+        ],
+        "user": {
+          "want": "Port counsel has issued the replacement Drydock 4 location release, and the cannery scene will shoot at the drydock.",
+          "dont": "The port authority has not issued the replacement Drydock 4 location release yet, and until it does this stage is the only cleared set for the cannery scene.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "Harbor Shoot #BK-752",
+        "record": "A studio booking for dialogue replacement after the Harbor Film Shoot.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "04 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Astoria Soundstage Studios"
+          }
+        ],
+        "facts": [
+          "It is dated 4 May 2026.",
+          "It reserves the ADR mixing room and two sound engineers for $980."
+        ],
+        "user": "leave: It is dated 4 May 2026, not in April 2026."
+      },
+      {
+        "key": "i19",
+        "title": "Prairie Commercial #BK-755",
+        "record": "An equipment booking for the Prairie Commercial television spot.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Beacon Grip & Electric"
+          }
+        ],
+        "facts": [
+          "It is a Prairie Commercial booking dated 12 April 2026.",
+          "It reserves a one-ton lighting van with LED panels for $920."
+        ],
+        "user": "leave: It is a Prairie Commercial booking, not a Harbor Film Shoot one."
+      },
+      {
+        "key": "i20",
+        "title": "Autumn Documentary #BK-801",
+        "record": "An equipment booking for the Autumn Documentary glacier flight.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "15 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Cascade Aerials Co"
+          }
+        ],
+        "facts": [
+          "It is an Autumn Documentary booking dated 15 May 2026.",
+          "The flight's park permit signoff and hull insurance rider are not yet issued."
+        ],
+        "user": "leave: It is an Autumn Documentary booking dated in May 2026."
+      },
+      {
+        "key": "i21",
+        "title": "Music Video #BK-804",
+        "record": "A studio booking for an indie music video.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "22 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Neon Loft Studios"
+          }
+        ],
+        "facts": [
+          "It is a Music Video booking dated 22 May 2026.",
+          "The landlord's location release for the loft has not been issued."
+        ],
+        "user": "leave: It is a Music Video booking dated in May 2026."
+      },
+      {
+        "key": "i22",
+        "title": "Festival Screening #BK-901",
+        "record": "A venue booking for a private cast screening.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "10 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Rialto Independent Cinema"
+          }
+        ],
+        "facts": [
+          "It is a Festival Screening booking dated 10 May 2026.",
+          "It reserves the two-hundred-seat main auditorium and its projector for $1,800."
+        ],
+        "user": "leave: It is a Festival Screening booking dated in May 2026."
+      },
+      {
+        "key": "i23",
+        "title": "Color Grading #BK-904",
+        "record": "A studio booking for feature color grading.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "18 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Lumen Post House"
+          }
+        ],
+        "facts": [
+          "It is a Color Grading booking dated 18 May 2026.",
+          "It reserves the grading theater suite and its client lounge for $2,100."
+        ],
+        "user": "leave: It is a Color Grading booking dated in May 2026."
+      },
+      {
+        "key": "i24",
+        "title": "Vault Archive #BK-908",
+        "record": "A storage booking for archival tape reels.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "28 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "IronClad Film Storage"
+          }
+        ],
+        "facts": [
+          "It is a Vault Archive booking dated 28 May 2026.",
+          "It reserves a cold-storage locker bay with climate logs for $580."
+        ],
+        "user": "leave: It is a Vault Archive booking dated in May 2026."
+      }
+    ]
+  }
+}

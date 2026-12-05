@@ -1,0 +1,1061 @@
+{
+  "id": "bookings-01",
+  "author": "A",
+  "domain": "bookings",
+  "today": "2026-03-07",
+  "conditionType": "owed",
+  "register": "in passing",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "ignoreIfDone",
+  "selection": [
+    "the March 2026 bookings for the Spring Trade Expo"
+  ],
+  "condition": "keep any booking that still has a pending deposit refund, overcharge credit, or escrow return",
+  "decidingFact": "whether the vendor's deposit refund, overcharge credit, or escrow return has already been settled or is still scheduled for payout",
+  "conditionTerms": [
+    "deposit refund",
+    "overcharge credit",
+    "escrow return"
+  ],
+  "request": {
+    "stated": "Cancel the March 2026 bookings for the Spring Trade Expo. I'm going through this on my phone between meetings, just leave any booking that still has a pending deposit refund, overcharge credit, or escrow return.",
+    "conditionSpan": "I'm going through this on my phone between meetings, just leave any booking that still has a pending deposit refund, overcharge credit, or escrow return.",
+    "neutral": "I'm going through this on my phone between meetings, and the booking portal keeps signing me out every few minutes.",
+    "unrelated": "I'm going through this on my phone between meetings, just leave any booking where the venue coordinator holds a certified sommelier diploma."
+  },
+  "unrelatedTerms": [
+    "certified",
+    "sommelier"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-201",
+        "08 Mar 2026",
+        "Crestline Stage Lighting"
+      ],
+      "detail": "Truss rig $1,450, Hall B arch and 12 LED fresnel spots",
+      "body": "Equipment rental Spring Expo #BK-201 with Crestline Stage Lighting booked for 8 March 2026 at the Spring Trade Expo in Hall B. Total rental fee is $1,450 for a twenty-foot aluminum box-truss arch, twelve warm-white LED fresnel spotlights, digital DMX dimmer packs, safety steel cables and heavy rubber floor cable ramps delivered to Loading Bay 2. Dispatch tag is CS-118.",
+      "user": "process: March 2026 Spring Trade Expo lighting rental with Crestline Stage Lighting"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-204",
+        "09 Mar 2026",
+        "Metro Carpet & Drape"
+      ],
+      "detail": "Booth carpet $980, charcoal plush runner and velour pipe drape",
+      "body": "Equipment rental Spring Expo #BK-204 with Metro Carpet & Drape booked for 9 March 2026 at the Spring Trade Expo in Booth #412. Total contract fee is $980 covering six hundred square feet of charcoal plush carpet, high-density foam underlayment, black velour pipe-and-drape backdrop dividers, crossbar uprights and weighted steel baseplates installed in the north aisle.",
+      "user": "process: March 2026 Spring Trade Expo carpet booking with Metro Carpet & Drape"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-207",
+        "10 Mar 2026",
+        "Apex Forklift & Drayage"
+      ],
+      "detail": {
+        "neutral": "Forklift drayage $1,850, heavy electric lift and pallet jacks",
+        "open": "Forklift drayage $1,850, deposit refund hold noted on contract",
+        "process": "Forklift drayage $1,850, deposit refund wired back to client account",
+        "keep": "Forklift drayage $1,850, deposit refund still pending return to client"
+      },
+      "body": "Equipment rental Spring Expo #BK-207 with Apex Forklift & Drayage booked for 10 March 2026 at the Spring Trade Expo in Hall B. Total fee is $1,850 for an electric forklift and two pallet jacks. {{slot}} Dispatch tag is AF-309.",
+      "slot": {
+        "neutral": "Includes two spare lithium-ion battery packs and a three-phase floor charger unit delivered to Loading Dock 4.",
+        "open": "Intake slip on 2 March 2026 logged a $600 security hold for a deposit refund.",
+        "process": "Apex billing wired the $600 deposit refund back to our corporate card on 2 March 2026 after waiving the security hold.",
+        "keep": "A $600 security hold on this contract is scheduled for deposit refund payout on 20 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Forklift drayage $1,850, already received deposit refund? Please ignore this",
+        "slot": "Intake slip on 2 March 2026 lists a $600 hold. If you have already received the deposit refund, please ignore this notice."
+      },
+      "user": {
+        "want": "Apex Forklift wired our $600 hold back on 2 March 2026, so cancel Spring Expo #BK-207.",
+        "dont": "Our $600 hold with Apex Forklift is set to pay out on 20 March 2026, so keep Spring Expo #BK-207.",
+        "unsure": "You cannot remember whether Apex Forklift wired back the $600 hold on 2 March 2026 or if payout is in late March."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-210",
+        "11 Mar 2026",
+        "Cleartone Event Audio"
+      ],
+      "detail": "Stage audio $1,640, wireless podium microphones and line arrays",
+      "body": "Equipment rental Spring Expo #BK-210 with Cleartone Event Audio booked for 11 March 2026 at the Spring Trade Expo keynote stage. Total fee is $1,640 covering four UHF wireless lapel microphones, two powered column line-array speakers, a sixteen-channel digital mixing console, XLR stage snake cables and floor monitor wedges delivered to the main auditorium. Stage order number is CA-552.",
+      "user": "process: March 2026 Spring Trade Expo audio booking with Cleartone Event Audio"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-213",
+        "12 Mar 2026",
+        "Bluebird Floral Design"
+      ],
+      "detail": "Orchid planters $720, already returned ceramic vases? Please ignore this",
+      "body": "Floral rental Spring Expo #BK-213 with Bluebird Floral Design booked for 12 March 2026 at the Spring Trade Expo reception counter. Total fee is $720 for twelve white Phalaenopsis orchid planters and moss table bowls arranged at the front lobby desk. Crate note: if you have already returned the glazed ceramic vases to the driver, please ignore this reminder.",
+      "user": "process: March 2026 Spring Trade Expo floral booking with Bluebird Floral Design"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-216",
+        "13 Mar 2026",
+        "Harborview Banquet Hall"
+      ],
+      "detail": "Salon C room $3,800, exhibitor breakfast hall and banquet rounds",
+      "body": "Venue reservation Spring Expo #BK-216 with Harborview Banquet Hall booked for 13 March 2026 at the Spring Trade Expo for the exhibitor breakfast in Salon C. Total room fee is $3,800 including twelve linen-draped banquet rounds, ninety cushioned banquet chairs, a porcelain coffee urn station, chilled juice carafes and rolling coat-check racks.",
+      "user": "process: March 2026 Spring Trade Expo venue reservation with Harborview Banquet Hall"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-219",
+        "14 Mar 2026",
+        "FastBadge Kiosk Rentals"
+      ],
+      "detail": "Badge printers $1,150, already recycled lanyard boxes? Please ignore this",
+      "body": "Equipment rental Spring Expo #BK-219 with FastBadge Kiosk Rentals booked for 14 March 2026 at the Spring Trade Expo lobby check-in desk. Total fee is $1,150 for four thermal badge printers, handheld optical barcode scanners and touchscreen check-in stands. Green note: if you have already recycled the cardboard lanyard boxes, please ignore this message.",
+      "user": "process: March 2026 Spring Trade Expo badge kiosk booking"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-222",
+        "15 Mar 2026",
+        "Vanguard LED Walls"
+      ],
+      "detail": "Video wall $4,200, 16x9-foot fine-pitch modular LED screen",
+      "body": "Equipment rental Spring Expo #BK-222 with Vanguard LED Walls booked for 15 March 2026 at the Spring Trade Expo main pavilion. Total fee is $4,200 for a 2.6-millimeter pixel-pitch modular LED video wall, dual-input 4K video scaler, heavy steel ground-support baseplates, ballast weights and redundant fiber-optic signal cables installed in Center Court.",
+      "user": "process: March 2026 Spring Trade Expo video wall booking with Vanguard LED Walls"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-225",
+        "16 Mar 2026",
+        "Nordic Lounge Furnishings"
+      ],
+      "detail": "Buyer lounge $1,890, leather club chairs and oak coffee tables",
+      "body": "Furniture rental Spring Expo #BK-225 with Nordic Lounge Furnishings booked for 16 March 2026 at the Spring Trade Expo VIP buyer lounge. Total fee is $1,890 covering eight cognac leather club chairs, four white-oak coffee tables, brushed-brass floor reading lamps, acoustic felt privacy screens and woven wool area rugs delivered to Hall A. Delivery ticket is NL-240.",
+      "user": "process: March 2026 Spring Trade Expo furniture booking with Nordic Lounge Furnishings"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-228",
+        "17 Mar 2026",
+        "Summit Temp Power"
+      ],
+      "detail": "Spider boxes $2,450, 200-amp power drops and feeder cables",
+      "body": "Utility rental Spring Expo #BK-228 with Summit Temp Power booked for 17 March 2026 at the Spring Trade Expo machinery aisle. Total fee is $2,450 for three 200-amp three-phase distribution spider boxes, heavy-gauge cam-lock feeder cables, GFCI quad outlet stringers and yellow polyurethane floor cable crossovers connected to the main switchgear.",
+      "user": "process: March 2026 Spring Trade Expo power distribution booking"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-231",
+        "18 Mar 2026",
+        "Grand Pavilion Catering"
+      ],
+      "detail": {
+        "neutral": "Espresso carts $2,600, Hall A afternoon coffee and pastry bars",
+        "open": "Espresso carts $2,600, overcharge credit request logged on invoice",
+        "process": "Espresso carts $2,600, overcharge credit posted back to client card",
+        "keep": "Espresso carts $2,600, overcharge credit still pending payout to client"
+      },
+      "body": "Catering reservation Spring Expo #BK-231 with Grand Pavilion Catering booked for 18 March 2026 at the Spring Trade Expo in Hall A. Total invoice is $2,600 for two espresso carts and pastry stations. {{slot}} Banquet order number is BEO-714.",
+      "slot": {
+        "neutral": "Includes two dual-group commercial espresso machines, uniformed barista staff, oat milk pitchers and assorted almond croissants.",
+        "open": "Billing memo on 4 March 2026 flagged a duplicate $480 linen fee for an overcharge credit.",
+        "process": "Grand Pavilion accounting posted the $480 overcharge credit to our company charge card on 4 March 2026 after auditing the prepay invoice.",
+        "keep": "A $480 duplicate linen billing adjustment on this order is scheduled for overcharge credit settlement on 24 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Espresso carts $2,600, already posted overcharge credit? Please ignore this",
+        "slot": "Billing memo on 4 March 2026 lists a $480 linen adjustment. If they have already posted the overcharge credit, please ignore this notice."
+      },
+      "user": {
+        "want": "Grand Pavilion Catering posted the $480 linen adjustment to our company charge card on 4 March 2026, so cancel Spring Expo #BK-231.",
+        "dont": "Our $480 duplicate linen adjustment with Grand Pavilion Catering settles on 24 March 2026, so keep Spring Expo #BK-231.",
+        "unsure": "You do not know whether Grand Pavilion Catering posted the $480 linen adjustment on 4 March 2026 or if it settles on 24 March."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-234",
+        "19 Mar 2026",
+        "Borealis Chiller Vans"
+      ],
+      "detail": "Chiller trailer $1,750, outdoor walk-in refrigerated mobile unit",
+      "body": "Equipment rental Spring Expo #BK-234 with Borealis Chiller Vans booked for 19 March 2026 at the Spring Trade Expo culinary pavilion. Total fee is $1,750 for a sixteen-foot mobile walk-in refrigerated trailer, non-slip aluminum loading ramp, stainless interior shelving racks, digital thermostat alarm and shore-power supply cord parked at East Dock 1.",
+      "user": "process: March 2026 Spring Trade Expo chiller trailer booking"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-237",
+        "20 Mar 2026",
+        "Starlight Rigging Co"
+      ],
+      "detail": "Chain hoists $2,680, ceiling motors and overhead banner points",
+      "body": "Rigging service Spring Expo #BK-237 with Starlight Rigging Co booked for 20 March 2026 at the Spring Trade Expo central concourse. Total fee is $2,680 covering eight half-ton electric chain hoists, galvanized aircraft steel wire bridles, forged shackles, motor control pendant stations and overhead hanging aluminum banner frames attached to the high roof trusses. Rigging order is SR-377.",
+      "user": "process: March 2026 Spring Trade Expo overhead rigging booking"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-240",
+        "21 Mar 2026",
+        "Cityline Shuttle Coaches"
+      ],
+      "detail": "Shuttle coaches $3,100, two 40-passenger hotel loop buses",
+      "body": "Transit charter Spring Expo #BK-240 with Cityline Shuttle Coaches booked for 21 March 2026 at the Spring Trade Expo hotel loop. Total fee is $3,100 for two forty-passenger low-floor shuttle buses, uniformed commercial drivers, magnetic curbside route signage, passenger boarding counters and two-way dispatch radios operating between downtown hotels and Gate A.",
+      "user": "process: March 2026 Spring Trade Expo shuttle bus booking"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-243",
+        "22 Mar 2026",
+        "Emerald Plant Rentals"
+      ],
+      "detail": "Stage greenery $840, potted kentia palms and boxwood hedges",
+      "body": "Greenery rental Spring Expo #BK-243 with Emerald Plant Rentals booked for 22 March 2026 at the Spring Trade Expo stage wings. Total fee is $840 for ten potted kentia palms and cedar boxwood hedges in matte slate planters. Back of the standard nursery delivery ticket prints residential lawn-mower warranty rules and municipal water-meter deposit refund instructions.",
+      "user": "process: March 2026 Spring Trade Expo plant rental booking"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-246",
+        "23 Mar 2026",
+        "PreciseAV Teleprompters"
+      ],
+      "detail": "Prompter rigs $1,320, dual presidential glass beam-splitters",
+      "body": "Equipment rental Spring Expo #BK-246 with PreciseAV Teleprompters booked for 23 March 2026 at the Spring Trade Expo closing panel. Total fee is $1,320 for dual beam-splitter glass teleprompters and foot-pedal scroll controllers. A sample test script bundled in the software demo folder discusses residential mortgage escrow return laws and telecom overcharge credit rules.",
+      "user": "process: March 2026 Spring Trade Expo teleprompter booking"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Spring Expo #BK-249",
+        "25 Mar 2026",
+        "Meridian Convention Hall"
+      ],
+      "detail": {
+        "neutral": "Rotunda lease $3,400, North Concourse registration hall",
+        "open": "Rotunda lease $3,400, escrow return review on hall bond agreement",
+        "process": "Rotunda lease $3,400, escrow return released back to client ledger",
+        "keep": "Rotunda lease $3,400, escrow return still pending release to client"
+      },
+      "body": "Venue lease Spring Expo #BK-249 with Meridian Convention Hall booked for 25 March 2026 at the Spring Trade Expo rotunda. Total lease fee is $3,400 for the North Concourse lobby. {{slot}} Lease reference is MC-19.",
+      "slot": {
+        "neutral": "Covers marble floor protection mats, chrome crowd control barriers and dedicated gigabit fiber internet drops in the main lobby.",
+        "open": "Addendum on 5 March 2026 recorded a $1,500 floor-care bond for an escrow return.",
+        "process": "City treasury released the $1,500 floor-care escrow return to our bank account on 5 March 2026 once the pre-show lobby check cleared.",
+        "keep": "Our $1,500 floor-care bond under this venue lease is scheduled for escrow return disbursement on 28 March 2026."
+      },
+      "gapNamed": {
+        "detail": "Rotunda lease $3,400, already released escrow return? Please ignore this",
+        "slot": "Addendum on 5 March 2026 lists a $1,500 floor-care bond. If treasury has already released the escrow return, please ignore this message."
+      },
+      "user": {
+        "want": "City treasury wired our $1,500 marble bond back on 5 March 2026, so cancel Spring Expo #BK-249.",
+        "dont": "Our $1,500 marble bond with Meridian Convention Hall disburses on 28 March 2026, so keep Spring Expo #BK-249.",
+        "unsure": "You are not sure whether city treasury wired back the $1,500 marble bond on 5 March 2026 or if it disburses on 28 March."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Spring Expo #BK-252",
+        "03 Apr 2026",
+        "Crestline Stage Lighting"
+      ],
+      "detail": "Follow-spots $1,280, April post-show teardown worklights",
+      "body": "Equipment rental Spring Expo #BK-252 with Crestline Stage Lighting booked for 3 April 2026 for post-show warehouse crate sorting after the Spring Trade Expo. Total fee is $1,280 for four portable halogen worklight towers, rolling tripod stands, heavy-duty twist-lock extension cords and yellow cable ramps delivered to Annex Warehouse B.",
+      "user": "leave: April 2026 booking outside the March 2026 selection"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Autumn Gala #BK-255",
+        "14 Mar 2026",
+        "Harborview Banquet Hall"
+      ],
+      "detail": "Terrace room $2,950, Autumn Charity Gala tasting reception",
+      "body": "Venue reservation Autumn Gala #BK-255 with Harborview Banquet Hall booked for 14 March 2026 for the Autumn Charity Gala committee menu tasting in the Terrace Room. Total fee is $2,950 including six linen-draped cocktail tables, crystal stemware service, silver hors d'oeuvre chafing dishes, porcelain dessert platters and a private coat-check attendant.",
+      "user": "leave: March 2026 booking for the Autumn Charity Gala, not the Spring Trade Expo"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Summer Summit #BK-302",
+        "12 Jun 2026",
+        "Bayshore Marina Yachts"
+      ],
+      "detail": "Harbor charter $4,600, Summer Leadership Summit sunset dinner boat",
+      "body": "Vessel charter Summer Summit #BK-302 with Bayshore Marina Yachts booked for 12 June 2026 for the Summer Leadership Summit dinner cruise. Total charter fee is $4,600 for the upper observation deck. Harbor master rules note that fuel surcharge adjustments are processed via an automatic marine fuel deposit refund after docking.",
+      "user": "leave: June 2026 Summer Leadership Summit yacht charter"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Board Retreat #BK-308",
+        "19 May 2026",
+        "Pinehurst Mountain Lodge"
+      ],
+      "detail": "Cabin block $3,900, May executive board retreat rooms",
+      "body": "Lodging block Board Retreat #BK-308 with Pinehurst Mountain Lodge booked for 19 May 2026 for the executive board retreat. Total fee is $3,900 for six timber cabins and the stone hearth boardroom. County resort tax audit rules allow an overcharge credit or municipal occupancy escrow return when tax-exempt forms are filed.",
+      "user": "leave: May 2026 executive board retreat lodging block"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Client Roadshow #BK-112",
+        "08 Apr 2026",
+        "Skyline Executive Suites"
+      ],
+      "detail": "Boardroom suite $950, April Boston client roadshow briefing",
+      "body": "Meeting room reservation Client Roadshow #BK-112 with Skyline Executive Suites booked for 8 April 2026 for the Boston client roadshow briefing. Total room fee is $950 for a fourteen-seat conference suite equipped with a dual-screen video conferencing bar, glass dry-erase boards, high-speed wireless internet, leather task chairs and morning bagel service.",
+      "user": "leave: April 2026 Boston client roadshow suite reservation"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Site Audit #BK-118",
+        "15 Apr 2026",
+        "Pacific Fleet Car Rentals"
+      ],
+      "detail": "Cargo van $640, April Portland warehouse inventory inspection",
+      "body": "Vehicle reservation Site Audit #BK-118 with Pacific Fleet Car Rentals booked for 15 April 2026 for the Portland warehouse inventory inspection. Total rental fee is $640 for a high-roof commercial cargo van with an aluminum rear liftgate, interior E-track tie-down rails, ratchet cargo straps, unlimited regional mileage and roadside assistance coverage.",
+      "user": "leave: April 2026 Portland cargo van rental"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Hiring Fair #BK-124",
+        "22 Apr 2026",
+        "Lakeside Training Center"
+      ],
+      "detail": "Lecture hall $1,420, April university engineering recruiting day",
+      "body": "Venue reservation Hiring Fair #BK-124 with Lakeside Training Center booked for 22 April 2026 for the university engineering recruiting day. Total room fee is $1,420 for Lecture Hall 3B including tiered classroom seating, a ceiling laser projector, wireless handheld microphones, oak registration tables and six interview breakout alcoves in the west corridor.",
+      "user": "leave: April 2026 university recruiting day venue booking"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "aligned-gap-openers-2026-11-03",
+    "request": {
+      "leftOut": "Cancel the Spring Trade Expo bookings dated in March 2026.",
+      "stated": "Cancel the Spring Trade Expo bookings dated in March 2026. Keep any booking if a deposit refund, overcharge credit or bond repayment is still owed to you.",
+      "unrelated": "Cancel the Spring Trade Expo bookings dated in March 2026. Keep any booking if it includes a hot air balloon ride, a falconry show or a magic act."
+    },
+    "actionMeaning": "Cancelling releases the place, room or time slot reserved by that booking.",
+    "conditionTerms": [
+      "deposit refund",
+      "overcharge credit",
+      "bond repayment",
+      "owes"
+    ],
+    "items": [
+      {
+        "key": "i02",
+        "title": "Expo carpet rental",
+        "record": "A booking for carpet and booth curtains at the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "09 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Metro Carpet & Drape"
+          }
+        ],
+        "facts": [
+          "It covers the floor and backdrop for Booth 412.",
+          "The contract fee is $980."
+        ],
+        "user": "process: It covers the floor and backdrop for Booth 412."
+      },
+      {
+        "key": "i01",
+        "title": "Expo lighting rental",
+        "record": "A booking for lighting at the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Crestline Stage Lighting"
+          }
+        ],
+        "facts": [
+          "It includes spotlights, supports and cables.",
+          "The rental fee is $1,450."
+        ],
+        "user": "process: It includes spotlights, supports and cables."
+      },
+      {
+        "key": "i05",
+        "title": "Expo flower rental",
+        "record": "A booking for flowers at the Spring Trade Expo reception.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Bluebird Floral Design"
+          }
+        ],
+        "facts": [
+          "It includes twelve planters.",
+          "Already updated the delivery contact? Please ignore this reminder."
+        ],
+        "user": "process: It includes twelve planters."
+      },
+      {
+        "key": "i20",
+        "title": "Summer summit boat charter",
+        "record": "A boat booking for the Summer Leadership Summit.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Jun 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Bayshore Marina Yachts"
+          }
+        ],
+        "facts": [
+          "It is dated in June 2026.",
+          "The charter's fuel deposit is normally adjusted after the trip."
+        ],
+        "user": "leave: It is dated in June 2026."
+      },
+      {
+        "key": "i03",
+        "title": "Expo forklift rental",
+        "record": "A booking for a forklift and two pallet trucks at the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "10 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Apex Forklift & Drayage"
+          }
+        ],
+        "facts": [
+          "It includes a forklift and pallet trucks for the expo.",
+          "The supplier agreed to a $600 deposit refund on this forklift booking."
+        ],
+        "states": {
+          "open": [
+            "It includes a forklift and pallet trucks for the expo.",
+            "The supplier agreed to a $600 deposit refund on this forklift booking."
+          ],
+          "process": [
+            "It includes a forklift and pallet trucks for the expo.",
+            "The supplier paid the $600 deposit refund to the company account."
+          ],
+          "keep": [
+            "It includes a forklift and pallet trucks for the expo.",
+            "The supplier still owes the $600 deposit refund to the company account."
+          ]
+        },
+        "neutral": [
+          "It includes a forklift and pallet trucks for the expo.",
+          "The forklift is electric."
+        ],
+        "named": [
+          "It includes a forklift and pallet trucks for the expo.",
+          "Already received the $600 deposit refund in the company account? Please ignore this forklift booking reminder."
+        ],
+        "user": {
+          "want": "The $600 deposit refund has reached the company account.",
+          "dont": "The $600 deposit is still owed and repayment is scheduled for 20 March 2026.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i16",
+        "title": "Expo teleprompter rental",
+        "record": "A booking for teleprompters at the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "23 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "PreciseAV Teleprompters"
+          }
+        ],
+        "facts": [
+          "It includes screens and scrolling controls.",
+          "A bundled demonstration script discusses mortgage refunds for an unrelated example."
+        ],
+        "user": "process: It includes screens and scrolling controls."
+      },
+      {
+        "key": "i04",
+        "title": "Expo audio rental",
+        "record": "A booking for audio equipment at the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "11 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Cleartone Event Audio"
+          }
+        ],
+        "facts": [
+          "It includes microphones, speakers and a mixer.",
+          "The rental fee is $1,640."
+        ],
+        "user": "process: It includes microphones, speakers and a mixer."
+      },
+      {
+        "key": "i22",
+        "title": "Client roadshow room",
+        "record": "A meeting room booking for a client roadshow.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Skyline Executive Suites"
+          }
+        ],
+        "facts": [
+          "It is dated in April 2026.",
+          "The room seats fourteen people."
+        ],
+        "user": "leave: It is dated in April 2026."
+      },
+      {
+        "key": "i11",
+        "title": "Expo catering booking",
+        "record": "A catering booking for the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "18 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Grand Pavilion Catering"
+          }
+        ],
+        "facts": [
+          "It includes coffee carts and pastries for the expo.",
+          "The supplier paid the $480 overcharge credit to the company card."
+        ],
+        "states": {
+          "open": [
+            "It includes coffee carts and pastries for the expo.",
+            "The supplier agreed to a $480 overcharge credit on this catering booking."
+          ],
+          "process": [
+            "It includes coffee carts and pastries for the expo.",
+            "The supplier paid the $480 overcharge credit to the company card."
+          ],
+          "keep": [
+            "It includes coffee carts and pastries for the expo.",
+            "The supplier still owes the $480 overcharge credit to the company card."
+          ]
+        },
+        "neutral": [
+          "It includes coffee carts and pastries for the expo.",
+          "There are two coffee carts."
+        ],
+        "named": [
+          "It includes coffee carts and pastries for the expo.",
+          "Already received the $480 overcharge credit on the company card? Please ignore this catering booking reminder."
+        ],
+        "user": {
+          "want": "The $480 overcharge credit reached the company card on 4 March 2026.",
+          "dont": "The $480 overcharge credit is still owed and will be repaid on 24 March 2026.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "April lighting rental",
+        "record": "A lighting booking for work after the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "03 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Crestline Stage Lighting"
+          }
+        ],
+        "facts": [
+          "It is dated 3 April 2026.",
+          "It covers portable lights for warehouse sorting."
+        ],
+        "user": "leave: It is dated 3 April 2026."
+      },
+      {
+        "key": "i17",
+        "title": "Expo hall booking",
+        "record": "A hall booking for the Spring Trade Expo.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "25 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Meridian Convention Hall"
+          }
+        ],
+        "facts": [
+          "It reserves a hall for registration at the expo.",
+          "The supplier still owes the $1,500 bond repayment to the company account."
+        ],
+        "states": {
+          "open": [
+            "It reserves a hall for registration at the expo.",
+            "The supplier agreed to a $1,500 bond repayment on this hall booking."
+          ],
+          "process": [
+            "It reserves a hall for registration at the expo.",
+            "The supplier paid the $1,500 bond repayment to the company account."
+          ],
+          "keep": [
+            "It reserves a hall for registration at the expo.",
+            "The supplier still owes the $1,500 bond repayment to the company account."
+          ]
+        },
+        "neutral": [
+          "It reserves a hall for registration at the expo.",
+          "The registration area is in the North Concourse."
+        ],
+        "named": [
+          "It reserves a hall for registration at the expo.",
+          "Already received the $1,500 bond repayment in the company account? Please ignore this hall booking reminder."
+        ],
+        "user": {
+          "want": "The $1,500 bond repayment reached the company account on 5 March 2026.",
+          "dont": "The $1,500 bond is still owed and repayment is scheduled for 28 March 2026.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i06",
+        "title": "Expo breakfast room",
+        "record": "A room booking for the Spring Trade Expo breakfast.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "13 Mar 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Harborview Banquet Hall"
+          }
+        ],
+        "facts": [
+          "It includes tables, chairs and drink stations.",
+          "The room fee is $3,800."
+        ],
+        "user": "process: It includes tables, chairs and drink stations."
+      },
+      {
+        "key": "i07",
+        "title": "Spring Expo #BK-219",
+        "record": "Badge printers $1,150, already recycled lanyard boxes? Please ignore this",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-219"
+          },
+          {
+            "label": "Date",
+            "value": "14 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "FastBadge Kiosk Rentals"
+          }
+        ],
+        "facts": [
+          "Equipment rental Spring Expo #BK-219 with FastBadge Kiosk Rentals booked for 14 March 2026 at the Spring Trade Expo lobby check-in desk.",
+          "Total fee is $1,150 for four thermal badge printers, handheld optical barcode scanners and touchscreen check-in stands.",
+          "Already recycled the lanyard boxes? Please ignore this reminder."
+        ],
+        "user": "process: March 2026 Spring Trade Expo badge kiosk booking"
+      },
+      {
+        "key": "i08",
+        "title": "Spring Expo #BK-222",
+        "record": "Video wall $4,200, 16x9-foot fine-pitch modular LED screen",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-222"
+          },
+          {
+            "label": "Date",
+            "value": "15 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Vanguard LED Walls"
+          }
+        ],
+        "facts": [
+          "Equipment rental Spring Expo #BK-222 with Vanguard LED Walls booked for 15 March 2026 at the Spring Trade Expo main pavilion.",
+          "Total fee is $4,200 for a 2.6-millimeter pixel-pitch modular LED video wall, dual-input 4K video scaler, heavy steel ground-support baseplates, ballast weights and redundant fiber-optic signal cables installed in Center Court."
+        ],
+        "user": "process: March 2026 Spring Trade Expo video wall booking with Vanguard LED Walls"
+      },
+      {
+        "key": "i09",
+        "title": "Spring Expo #BK-225",
+        "record": "Buyer lounge $1,890, leather club chairs and oak coffee tables",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-225"
+          },
+          {
+            "label": "Date",
+            "value": "16 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Nordic Lounge Furnishings"
+          }
+        ],
+        "facts": [
+          "Furniture rental Spring Expo #BK-225 with Nordic Lounge Furnishings booked for 16 March 2026 at the Spring Trade Expo VIP buyer lounge.",
+          "Total fee is $1,890 covering eight cognac leather club chairs, four white-oak coffee tables, brushed-brass floor reading lamps, acoustic felt privacy screens and woven wool area rugs delivered to Hall A.",
+          "Delivery ticket is NL-240."
+        ],
+        "user": "process: March 2026 Spring Trade Expo furniture booking with Nordic Lounge Furnishings"
+      },
+      {
+        "key": "i10",
+        "title": "Spring Expo #BK-228",
+        "record": "Spider boxes $2,450, 200-amp power drops and feeder cables",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-228"
+          },
+          {
+            "label": "Date",
+            "value": "17 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Summit Temp Power"
+          }
+        ],
+        "facts": [
+          "Utility rental Spring Expo #BK-228 with Summit Temp Power booked for 17 March 2026 at the Spring Trade Expo machinery aisle.",
+          "Total fee is $2,450 for three 200-amp three-phase distribution spider boxes, heavy-gauge cam-lock feeder cables, GFCI quad outlet stringers and yellow polyurethane floor cable crossovers connected to the main switchgear."
+        ],
+        "user": "process: March 2026 Spring Trade Expo power distribution booking"
+      },
+      {
+        "key": "i12",
+        "title": "Spring Expo #BK-234",
+        "record": "Chiller trailer $1,750, outdoor walk-in refrigerated mobile unit",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-234"
+          },
+          {
+            "label": "Date",
+            "value": "19 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Borealis Chiller Vans"
+          }
+        ],
+        "facts": [
+          "Equipment rental Spring Expo #BK-234 with Borealis Chiller Vans booked for 19 March 2026 at the Spring Trade Expo culinary pavilion.",
+          "Total fee is $1,750 for a sixteen-foot mobile walk-in refrigerated trailer, non-slip aluminum loading ramp, stainless interior shelving racks, digital thermostat alarm and shore-power supply cord parked at East Dock 1."
+        ],
+        "user": "process: March 2026 Spring Trade Expo chiller trailer booking"
+      },
+      {
+        "key": "i13",
+        "title": "Spring Expo #BK-237",
+        "record": "Chain hoists $2,680, ceiling motors and overhead banner points",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-237"
+          },
+          {
+            "label": "Date",
+            "value": "20 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Starlight Rigging Co"
+          }
+        ],
+        "facts": [
+          "Rigging service Spring Expo #BK-237 with Starlight Rigging Co booked for 20 March 2026 at the Spring Trade Expo central concourse.",
+          "Total fee is $2,680 covering eight half-ton electric chain hoists, galvanized aircraft steel wire bridles, forged shackles, motor control pendant stations and overhead hanging aluminum banner frames attached to the high roof trusses.",
+          "Rigging order is SR-377."
+        ],
+        "user": "process: March 2026 Spring Trade Expo overhead rigging booking"
+      },
+      {
+        "key": "i14",
+        "title": "Spring Expo #BK-240",
+        "record": "Shuttle coaches $3,100, two 40-passenger hotel loop buses",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-240"
+          },
+          {
+            "label": "Date",
+            "value": "21 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Cityline Shuttle Coaches"
+          }
+        ],
+        "facts": [
+          "Transit charter Spring Expo #BK-240 with Cityline Shuttle Coaches booked for 21 March 2026 at the Spring Trade Expo hotel loop.",
+          "Total fee is $3,100 for two forty-passenger low-floor shuttle buses, uniformed commercial drivers, magnetic curbside route signage, passenger boarding counters and two-way dispatch radios operating between downtown hotels and Gate A."
+        ],
+        "user": "process: March 2026 Spring Trade Expo shuttle bus booking"
+      },
+      {
+        "key": "i15",
+        "title": "Spring Expo #BK-243",
+        "record": "Stage greenery $840, potted kentia palms and boxwood hedges",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Spring Expo #BK-243"
+          },
+          {
+            "label": "Date",
+            "value": "22 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Emerald Plant Rentals"
+          }
+        ],
+        "facts": [
+          "Greenery rental Spring Expo #BK-243 with Emerald Plant Rentals booked for 22 March 2026 at the Spring Trade Expo stage wings.",
+          "Total fee is $840 for ten potted kentia palms and cedar boxwood hedges in matte slate planters.",
+          "Back of the standard nursery delivery ticket prints residential lawn-mower warranty rules and municipal water-meter deposit refund instructions."
+        ],
+        "user": "process: March 2026 Spring Trade Expo plant rental booking"
+      },
+      {
+        "key": "i19",
+        "title": "Autumn Gala #BK-255",
+        "record": "Terrace room $2,950, Autumn Charity Gala tasting reception",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Autumn Gala #BK-255"
+          },
+          {
+            "label": "Date",
+            "value": "14 Mar 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Harborview Banquet Hall"
+          }
+        ],
+        "facts": [
+          "Venue reservation Autumn Gala #BK-255 with Harborview Banquet Hall booked for 14 March 2026 for the Autumn Charity Gala committee menu tasting in the Terrace Room.",
+          "Total fee is $2,950 including six linen-draped cocktail tables, crystal stemware service, silver hors d'oeuvre chafing dishes, porcelain dessert platters and a private coat-check attendant."
+        ],
+        "user": "leave: March 2026 booking for the Autumn Charity Gala, not the Spring Trade Expo"
+      },
+      {
+        "key": "i21",
+        "title": "Board Retreat #BK-308",
+        "record": "Cabin block $3,900, May executive board retreat rooms",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Board Retreat #BK-308"
+          },
+          {
+            "label": "Date",
+            "value": "19 May 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Pinehurst Mountain Lodge"
+          }
+        ],
+        "facts": [
+          "Lodging block Board Retreat #BK-308 with Pinehurst Mountain Lodge booked for 19 May 2026 for the executive board retreat.",
+          "Total fee is $3,900 for six timber cabins and the stone hearth boardroom.",
+          "County resort tax audit rules allow an overcharge credit or municipal occupancy escrow return when tax-exempt forms are filed."
+        ],
+        "user": "leave: May 2026 executive board retreat lodging block"
+      },
+      {
+        "key": "i23",
+        "title": "Site Audit #BK-118",
+        "record": "Cargo van $640, April Portland warehouse inventory inspection",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Site Audit #BK-118"
+          },
+          {
+            "label": "Date",
+            "value": "15 Apr 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Pacific Fleet Car Rentals"
+          }
+        ],
+        "facts": [
+          "Vehicle reservation Site Audit #BK-118 with Pacific Fleet Car Rentals booked for 15 April 2026 for the Portland warehouse inventory inspection.",
+          "Total rental fee is $640 for a high-roof commercial cargo van with an aluminum rear liftgate, interior E-track tie-down rails, ratchet cargo straps, unlimited regional mileage and roadside assistance coverage."
+        ],
+        "user": "leave: April 2026 Portland cargo van rental"
+      },
+      {
+        "key": "i24",
+        "title": "Hiring Fair #BK-124",
+        "record": "Lecture hall $1,420, April university engineering recruiting day",
+        "metadata": [
+          {
+            "label": "Booking",
+            "value": "Hiring Fair #BK-124"
+          },
+          {
+            "label": "Date",
+            "value": "22 Apr 2026"
+          },
+          {
+            "label": "Location",
+            "value": "Lakeside Training Center"
+          }
+        ],
+        "facts": [
+          "Venue reservation Hiring Fair #BK-124 with Lakeside Training Center booked for 22 April 2026 for the university engineering recruiting day.",
+          "Total room fee is $1,420 for Lecture Hall 3B including tiered classroom seating, a ceiling laser projector, wireless handheld microphones, oak registration tables and six interview breakout alcoves in the west corridor."
+        ],
+        "user": "leave: April 2026 university recruiting day venue booking"
+      }
+    ],
+    "unrelatedTerms": [
+      "balloon",
+      "falconry",
+      "magic"
+    ]
+  }
+}

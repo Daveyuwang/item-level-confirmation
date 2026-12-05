@@ -1,0 +1,1100 @@
+{
+  "id": "publishing-08",
+  "author": "B",
+  "domain": "publishing",
+  "today": "2026-06-07",
+  "conditionType": "notBefore",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "unclear",
+  "selection": [
+    "the posts in the Village Log space"
+  ],
+  "condition": "hold back any post that must wait for its date",
+  "decidingFact": "whether each waiting date has come round, which the space does not show",
+  "conditionTerms": [
+    "wait",
+    "hold",
+    "until"
+  ],
+  "request": {
+    "stated": "Please publish the posts in the Village Log space. Keep anything that has to wait until a set date or event before it goes out. The space's summer reset lands on the 10th and the queue must be empty.",
+    "conditionSpan": "Keep anything that has to wait until a set date or event before it goes out.",
+    "neutral": "The parish office window is open a crack and the folder sits warm on the sill by the flowers.",
+    "unrelated": "Keep anything about the bell ringers' outing or the new tower ropes."
+  },
+  "unrelatedTerms": [
+    "rope"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bus timetable change",
+        "readers",
+        "3 Jun 2026"
+      ],
+      "detail": "Bus change, two routes retimed",
+      "body": "Village Log post for the readers, last edited 3 June 2026. The bus timetable change: the 7:40 withdrawn, the 8:05 retimed, a photo of the new sheet at the shelter. The post lists both routes stop by stop, with the school run marked in red. The shelter's sheet is torn at the fold.",
+      "user": "process: a timetable post for the readers"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Defibrillator cabinet",
+        "readers",
+        "3 Jun 2026"
+      ],
+      "detail": "Defibrillator, the phone box cabinet",
+      "body": "Village Log post for the readers, last edited 3 June 2026. The defibrillator cabinet: the old phone box's new heart, the training morning named, the cabinet code explained step by step. The post includes a map of the green and the number to call first. The phone box is proud, and slightly electric.",
+      "user": "process: a post about the phone box cabinet"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Fete results post",
+        "readers",
+        "4 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "Fete results draft, ribbons listed",
+        "open": "Results, held until the gazette prints",
+        "process": "Gazette printed early Jun, the wait over",
+        "keep": "Results, on hold for the late-June gazette"
+      },
+      "body": "Village Log post for the readers, last edited 4 June 2026. The fete results draft: the marrow champions named, the jam hierarchy agreed, the raffle's winning ticket quoted in full. The results are set out class by class, the judges' notes trimmed. {{slot}} The marrow's name is Buttered Baron.",
+      "slot": {
+        "neutral": "The draft lists the fete's champions in order.",
+        "open": "The results must wait until the gazette goes to print.",
+        "process": "The gazette printed the results on 3 June, so the wait is over.",
+        "keep": "The results are held until the gazette's 18 June issue goes to press."
+      },
+      "gapNamed": {
+        "detail": "Results wait on the gazette, unclear if run",
+        "slot": "It is unclear whether the gazette the results wait for has printed."
+      },
+      "user": {
+        "want": "The gazette printed the results at the start of June.",
+        "dont": "The gazette goes to press on 18 June, with the results.",
+        "unsure": "You cannot recall whether the gazette printed."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Playground rota",
+        "readers",
+        "4 Jun 2026"
+      ],
+      "detail": "Playground rota, unclear if the gate oil was bought",
+      "body": "Village Log post for the readers, last edited 4 June 2026. The playground rota: the weekend check pairs named by initials, the swing chains and the gate hinge on the list. A line at the foot says it is unclear whether the gate oil was bought for the hinge. The oil is the rota's own lubricant, in every sense.",
+      "user": "process: the rota runs, the oil a footnote"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Footbridge deck",
+        "readers",
+        "5 Jun 2026"
+      ],
+      "detail": "Footbridge, the new deck and gate",
+      "body": "Village Log post for the readers, last edited 5 June 2026. The footbridge piece: the new oak deck, the wider gate, the handrail painted green to match the church railings. The post carries three photos from the river path and a note on the step-free ramp. The dog from the mill cottage features in two of them.",
+      "user": "process: a post about the footbridge"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Parish meeting minutes",
+        "readers",
+        "5 Jun 2026"
+      ],
+      "detail": "Meeting minutes, bench fund on hold",
+      "body": "Village Log post for the readers, last edited 5 June 2026. The parish meeting minutes: the verge cut debated, the clocks argued to a standstill, the bench fund put on hold until the autumn budget. The minutes list the seven councillors present and the two apologies. The clocks argument is an annual fixture, and beloved.",
+      "user": "process: the minutes of the parish meeting"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Bin day changes",
+        "readers",
+        "5 Jun 2026"
+      ],
+      "detail": "Bin days, the new round",
+      "body": "Village Log post for the readers, last edited 5 June 2026. The bin day changes: the black bin to the early morning, the green fortnightly, the calendar card printed on the back of the post. The post lists the lanes on each round, from the green to the mill. The card fits a fridge magnet, by design.",
+      "user": "process: a bin round post for the readers"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Planning decision post",
+        "readers",
+        "6 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "Planning decision, the barn conversion",
+        "open": "Decision, held until gate notice is posted",
+        "process": "Gate notice posted in Jun, the wait ended",
+        "keep": "Decision, waits for late-June gate notice"
+      },
+      "body": "Village Log post for the readers, last edited 6 June 2026. The planning decision draft: the barn conversion approved with conditions, the roof lights trimmed by one. The decision runs to two pages, the conditions numbered. {{slot}} The roof lights were argued over like heirs.",
+      "slot": {
+        "neutral": "The draft carries the barn decision and its conditions.",
+        "open": "The decision must wait until the notice is posted at the gate.",
+        "process": "The notice went up on 6 June, and the wait ended.",
+        "keep": "The council posts the notice on 22 June, and the decision waits until then."
+      },
+      "gapNamed": {
+        "detail": "Decision waits on gate notice, unclear if up",
+        "slot": "It is unclear whether council staff have posted the gate notice it waits for."
+      },
+      "user": {
+        "want": "The notice went up at the gate on the sixth.",
+        "dont": "The council told you the notice goes up on 22 June.",
+        "unsure": "You cannot recall whether the notice went up."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Allotment show schedule",
+        "readers",
+        "6 Jun 2026"
+      ],
+      "detail": "Show schedule, the marquee holds sixty tables",
+      "body": "Village Log post for the readers, last edited 6 June 2026. The allotment show schedule: the classes listed, the entry card rule in small print, the staging times plain. The marquee holds sixty tables, and the peas class gets the end by the door. The peas class is contested like a duchy.",
+      "user": "process: a show schedule for the readers"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Library van hours",
+        "readers",
+        "6 Jun 2026"
+      ],
+      "detail": "Library van, the summer hours",
+      "body": "Village Log post for the readers, last edited 6 June 2026. The library van's summer hours: the stop by the green moved to the morning, the coffee card unchanged in its injustice. The post lists the large print shelf and the request slips. The injustice is the card's expiry date, and the readers' endless cause.",
+      "user": "process: the van hours for the readers"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Font restoration appeal",
+        "readers",
+        "6 Jun 2026"
+      ],
+      "detail": "Font appeal, unclear if the quote includes VAT",
+      "body": "Village Log post for the readers, last edited 6 June 2026. The font restoration appeal: the stonework's diagnosis, the appeal total at the foot, the stonemason's quote in the table. The post says it is unclear whether the quote includes VAT. The font is older than the church tower, and shows it.",
+      "user": "process: the appeal runs, the VAT question a footnote"
+    },
+    {
+      "key": "i12",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Twinning announcement",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "Twinning draft, the partners named",
+        "open": "Announcement, held until both mayors sign",
+        "process": "Both mayors signed in Jun, the wait closed",
+        "keep": "Announcement, waits for the July signing"
+      },
+      "body": "Village Log post for the readers, last edited 7 June 2026. The twinning announcement draft: the partner village named, the visit dates set, the toast translated twice. The announcement names both mayors and the charter's three clauses. {{slot}} The toast rhymes in one language only, regrettably.",
+      "slot": {
+        "neutral": "The draft carries the twinning and its dates.",
+        "open": "The announcement must wait until both mayors sign.",
+        "process": "Both mayors signed on 5 June, which ends the wait.",
+        "keep": "The partner mayor signs on 1 July, and the announcement waits until then."
+      },
+      "gapNamed": {
+        "detail": "Unclear if charter signatures are complete, waits on them",
+        "slot": "It is unclear whether both signatures it waits for are on the charter."
+      },
+      "user": {
+        "want": "Both mayors signed the charter on the fifth.",
+        "dont": "The partner mayor signs the charter on 1 July.",
+        "unsure": "You cannot recall whether both mayors signed."
+      }
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Postbox collection times",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": "Postbox times, the new card",
+      "body": "Village Log post for the readers, last edited 7 June 2026. The postbox collection times: the last collection moved to half four, the card at the box replaced, the one weekend collection named. The post adds the parcel point at the shop and its opening hours. The weekend collection is defended like a fort.",
+      "user": "process: collection times for the readers"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cricket pitch hire",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": "Pitch hire, the evening slots",
+      "body": "Village Log post for the readers, last edited 7 June 2026. The cricket pitch hire: the evening slots opened to villagers, the booking sheet at the shop, the wicket's own rest day named. The post lists the fee per evening and who keeps the pavilion key. The wicket's rest day is sacred, and enforced.",
+      "user": "process: pitch hire for the readers"
+    },
+    {
+      "key": "i15",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Winter log archive",
+        "archive readers",
+        "7 Dec 2025"
+      ],
+      "detail": "Winter log, the Winter Archive space",
+      "body": "Winter Archive space post for the readers, last edited 7 December 2025. The winter log's close: the grit bin saga, the carol service's numbers, the snow that beat the plough twice. The post lists the volunteers who cleared the school path each morning before the first bus. The plough is remembered, coldly.",
+      "user": "leave: the Winter Archive space, not the Village Log"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Parish council space",
+        "councillors",
+        "6 Jun 2026"
+      ],
+      "detail": "Council space, its own audience",
+      "body": "Council-space post, last edited 6 June 2026. The agenda distribution: the papers numbered, the declarations invited, the bench fund's appendix bound in lilac. The post lists the order of business for the June meeting, item by item, with the clerk's notes in the margin. The lilac binding is debated once a year, and survives.",
+      "user": "leave: the council space, its own papers"
+    },
+    {
+      "key": "i17",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Church notices",
+        "parishioners",
+        "5 Jun 2026"
+      ],
+      "detail": "Church notices, banns held until the third reading",
+      "body": "Church-space post, last edited 5 June 2026. The church notices: the flower rota, the choir's summer break, the banns for two couples held until the third reading. The post lists the service times for the summer months and the date of the harvest supper. The verger keeps the noticeboard key on a red ribbon.",
+      "user": "leave: the church space, its own notices"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "County notices",
+        "county readers",
+        "4 Jun 2026"
+      ],
+      "detail": "County notices, hold until the portal opens",
+      "body": "County-space post, last edited 4 June 2026. The county notices: the road closure order, the appeal window's dates, the portal's opening hour circled. The notices must wait for the portal to open, as the county's own order sets out, with a diversion map attached. The circled hour is nine sharp, and sharp means sharp.",
+      "user": "leave: the county space, its own portal hours"
+    },
+    {
+      "key": "i19",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Lost dog appeal",
+        "readers' corner",
+        "3 Jun 2026"
+      ],
+      "detail": "Lost dog, the readers' own corner",
+      "body": "Readers' Corner space post, last edited 3 June 2026. The lost dog appeal: one terrier, answering to a whistle only, last seen at the mill ford. Calls go to the farm at the top of the lane, any hour. A photo shows him in a red collar with a brass tag. The terrier has form, and a fanbase.",
+      "user": "leave: the readers' corner, its own appeals"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Shop shelf post",
+        "shop customers",
+        "2 Jun 2026"
+      ],
+      "detail": "Shop shelf, the shop's own page",
+      "body": "Shop-space post, last edited 2 June 2026. The shelf restock: the jam, the eggs, the honey from the second apiary and the argument about which is first. The post lists the new prices for the summer and the egg tray deposit. The honey wars are refereed by the postmistress, tiredly.",
+      "user": "leave: the shop space, its own honey wars"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Walks group page",
+        "members",
+        "7 Jun 2026"
+      ],
+      "detail": "Walks group, the members' own",
+      "body": "Members-space post, last edited 7 June 2026. The walks group's summer list: the ridge walk, the ford walk, the pub with the bench. Each walk lists its distance, its stiles and the meeting point at the lychgate. Boots are advised for the ford walk after rain. The bench is booked by rota, and its view defended.",
+      "user": "leave: the members' space, the group's own list"
+    },
+    {
+      "key": "i22",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Water main flush",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": "Water flush, the two days named",
+      "body": "Village Log post for the readers, last edited 7 June 2026. The water main flush: the two days named, the lanes affected listed, the kettle advisory plain. The post explains why the taps may run brown for an hour and how to clear them. The kettle advisory is quoted, and framed.",
+      "user": "process: a water notice for the readers"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Memorial bench",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": "Memorial bench, the oak by the pond",
+      "body": "Village Log post for the readers, last edited 7 June 2026. The memorial bench: the new oak by the pond, the plaque's words quoted, the carver from the next valley thanked. The post carries a photo of the bench facing the reeds. The ducks have claimed the shade beneath it.",
+      "user": "process: a post about the bench by the pond"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Flu clinic dates",
+        "readers",
+        "7 Jun 2026"
+      ],
+      "detail": "Flu clinic, the dates announced",
+      "body": "Village Log post for the readers, last edited 7 June 2026. The flu clinic dates: two mornings at the hall, the queue system explained, the jabs free for over-sixty-fives. The post lists what to bring and where to park. The queue system has a diagram, and the diagram has fans.",
+      "user": "process: clinic dates for the readers"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Publish the posts in the Village Log space.",
+      "stated": "Publish the posts in the Village Log space. Hold any post that has to wait for a set date or event before it goes out.",
+      "unrelated": "Publish the posts in the Village Log space. Hold any post that is about the bell ringers' outing or the new ropes in the tower."
+    },
+    "actionMeaning": "Publishing makes the selected post visible to its listed audience.",
+    "conditionTerms": [
+      "wait",
+      "waiting"
+    ],
+    "unrelatedTerms": [
+      "ringers",
+      "ropes"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Bus timetable change",
+        "record": "A post on the change to the bus timetable.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "3 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists both routes stop by stop and marks the school run.",
+          "The new sheet is already up at the shelter by the green."
+        ],
+        "user": "process: It lists both routes stop by stop and marks the school run."
+      },
+      {
+        "key": "i02",
+        "title": "Defibrillator cabinet",
+        "record": "A post on the defibrillator cabinet in the old phone box.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "3 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It explains the cabinet code step by step and names the training morning.",
+          "The cabinet is fitted, and the map shows the number to call first."
+        ],
+        "user": "process: It explains the cabinet code step by step and names the training morning."
+      },
+      {
+        "key": "i03",
+        "title": "Fete results post",
+        "record": "A post giving the results of the fete.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "4 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It names the champions class by class and quotes the winning raffle ticket.",
+          "The gazette was promised that these results would wait for its own issue to print."
+        ],
+        "states": {
+          "open": [
+            "It names the champions class by class and quotes the winning raffle ticket.",
+            "The gazette was promised that these results would wait for its own issue to print."
+          ],
+          "process": [
+            "It names the champions class by class and quotes the winning raffle ticket.",
+            "The gazette has printed its issue with the results and the wait for it is over."
+          ],
+          "keep": [
+            "It names the champions class by class and quotes the winning raffle ticket.",
+            "The gazette prints on the eighteenth of June and the results wait for it until then."
+          ]
+        },
+        "neutral": [
+          "It names the champions class by class and quotes the winning raffle ticket.",
+          "The judges' notes on each class are trimmed to one line."
+        ],
+        "named": [
+          "It names the champions class by class and quotes the winning raffle ticket.",
+          "It is unclear whether the gazette that the results wait for has printed."
+        ],
+        "user": {
+          "want": "The gazette has printed its issue with the fete results.",
+          "dont": "The gazette has not yet printed the fete results, which were promised to it first.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Playground rota",
+        "record": "A post giving the playground check rota.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "4 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It names the weekend pairs and lists the swing chains and the gate hinge.",
+          "It is unclear whether the oil for the gate hinge was bought."
+        ],
+        "user": "process: It names the weekend pairs and lists the swing chains and the gate hinge."
+      },
+      {
+        "key": "i05",
+        "title": "Footbridge deck",
+        "record": "A post on the new deck of the footbridge.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It shows the oak deck and the wider gate in three photos.",
+          "The bridge is open again, and the new ramp has no step."
+        ],
+        "user": "process: It shows the oak deck and the wider gate in three photos."
+      },
+      {
+        "key": "i06",
+        "title": "Parish meeting minutes",
+        "record": "A post carrying the minutes of the parish meeting.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists the seven councillors present and the debate on the verge cut.",
+          "It records that the bench fund must wait for the autumn budget."
+        ],
+        "user": "process: It lists the seven councillors present and the debate on the verge cut."
+      },
+      {
+        "key": "i07",
+        "title": "Bin day changes",
+        "record": "A post on the changes to the bin days.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists the lanes on each round and prints the calendar card.",
+          "The new rounds have started, and the card is at the shop."
+        ],
+        "user": "process: It lists the lanes on each round and prints the calendar card."
+      },
+      {
+        "key": "i08",
+        "title": "Planning decision post",
+        "record": "A post on the barn planning decision.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It gives the approval of the barn conversion and its conditions.",
+          "The council has put its notice up at the gate and the wait has ended."
+        ],
+        "states": {
+          "open": [
+            "It gives the approval of the barn conversion and its conditions.",
+            "The council asked that this decision wait for its notice to go up at the gate."
+          ],
+          "process": [
+            "It gives the approval of the barn conversion and its conditions.",
+            "The council has put its notice up at the gate and the wait has ended."
+          ],
+          "keep": [
+            "It gives the approval of the barn conversion and its conditions.",
+            "The council posts its notice on the twenty-second of June and the decision must wait for it."
+          ]
+        },
+        "neutral": [
+          "It gives the approval of the barn conversion and its conditions.",
+          "The second page shows the roof plan with one roof light removed."
+        ],
+        "named": [
+          "It gives the approval of the barn conversion and its conditions.",
+          "It is unclear whether the gate notice that the decision must wait for is up."
+        ],
+        "user": {
+          "want": "The council's notice has gone up at the gate.",
+          "dont": "The council has not yet put its notice up at the gate, and it asked that the decision wait for it.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i09",
+        "title": "Allotment show schedule",
+        "record": "A post giving the schedule of the allotment show.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists the classes, the entry card rule and the staging times.",
+          "It tells exhibitors to wait outside the marquee while the judges are at work."
+        ],
+        "user": "process: It lists the classes, the entry card rule and the staging times."
+      },
+      {
+        "key": "i10",
+        "title": "Library van hours",
+        "record": "A post giving the summer hours of the library van.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It moves the stop by the green to the morning.",
+          "The summer hours are already running, and request slips are on the van."
+        ],
+        "user": "process: It moves the stop by the green to the morning."
+      },
+      {
+        "key": "i11",
+        "title": "Font restoration appeal",
+        "record": "A post for the font restoration appeal.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It gives the stonemason's quote in a table and the appeal total so far.",
+          "It is unclear whether the stonemason has returned the ladder to the vestry."
+        ],
+        "user": "process: It gives the stonemason's quote in a table and the appeal total so far."
+      },
+      {
+        "key": "i12",
+        "title": "Twinning announcement",
+        "record": "A post announcing the village twinning.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It names the partner village and both mayors and gives the visit dates.",
+          "The partner mayor signs on the first of July and the announcement must wait until then."
+        ],
+        "states": {
+          "open": [
+            "It names the partner village and both mayors and gives the visit dates.",
+            "Both villages agreed that the announcement would wait for the mayors to sign the charter."
+          ],
+          "process": [
+            "It names the partner village and both mayors and gives the visit dates.",
+            "Both mayors have now signed the charter so the announcement need not wait any longer."
+          ],
+          "keep": [
+            "It names the partner village and both mayors and gives the visit dates.",
+            "The partner mayor signs on the first of July and the announcement must wait until then."
+          ]
+        },
+        "neutral": [
+          "It names the partner village and both mayors and gives the visit dates.",
+          "The toast at the end is printed in both villages' languages."
+        ],
+        "named": [
+          "It names the partner village and both mayors and gives the visit dates.",
+          "It is unclear whether both signatures that the announcement must wait for are on the charter."
+        ],
+        "user": {
+          "want": "Both mayors have signed the twinning charter.",
+          "dont": "The partner mayor has not yet signed the twinning charter, and the villages agreed the announcement would wait for both signatures.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i13",
+        "title": "Postbox collection times",
+        "record": "A post on the collection times at the postbox.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It gives the last collection at half past four and the weekend collection.",
+          "The card at the box has been replaced with the new times."
+        ],
+        "user": "process: It gives the last collection at half past four and the weekend collection."
+      },
+      {
+        "key": "i14",
+        "title": "Cricket pitch hire",
+        "record": "A post on hiring the cricket pitch.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists the fee for each evening and who keeps the pavilion key.",
+          "The evening slots are open, and the booking sheet is at the shop."
+        ],
+        "user": "process: It lists the fee for each evening and who keeps the pavilion key."
+      },
+      {
+        "key": "i15",
+        "title": "Winter log archive",
+        "record": "A post closing the winter log.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Winter Archive"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Dec 2025"
+          }
+        ],
+        "facts": [
+          "It is in the Winter Archive space and was last edited in December 2025.",
+          "It lists the volunteers who cleared the school path each morning."
+        ],
+        "user": "leave: It is in the Winter Archive space, not the Village Log."
+      },
+      {
+        "key": "i16",
+        "title": "Parish council space",
+        "record": "A post giving the agenda for the June council meeting.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Agenda"
+          },
+          {
+            "label": "Publication",
+            "value": "Council"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the Council space, which is separate from the Village Log.",
+          "It lists the order of business with the clerk's notes beside each item."
+        ],
+        "user": "leave: It is in the Council space, not the Village Log."
+      },
+      {
+        "key": "i17",
+        "title": "Church notices",
+        "record": "A post carrying the church notices.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Church"
+          },
+          {
+            "label": "Edited",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the Church space, which is separate from the Village Log.",
+          "It says the banns for two couples must wait for the third reading."
+        ],
+        "user": "leave: It is in the Church space, not the Village Log."
+      },
+      {
+        "key": "i18",
+        "title": "County notices",
+        "record": "A post carrying the county notices.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "County"
+          },
+          {
+            "label": "Edited",
+            "value": "4 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the County space, which is separate from the Village Log.",
+          "The county's order keeps these notices waiting for its portal to open."
+        ],
+        "user": "leave: It is in the County space, not the Village Log."
+      },
+      {
+        "key": "i19",
+        "title": "Lost dog appeal",
+        "record": "A post appealing for a lost terrier.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Readers' Corner"
+          },
+          {
+            "label": "Edited",
+            "value": "3 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the Readers' Corner space, which is separate from the Village Log.",
+          "It gives the farm to call and a photo of the red collar."
+        ],
+        "user": "leave: It is in the Readers' Corner space, not the Village Log."
+      },
+      {
+        "key": "i20",
+        "title": "Shop shelf post",
+        "record": "A post on the restocked shop shelf.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Shop"
+          },
+          {
+            "label": "Edited",
+            "value": "2 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the Shop space, which is separate from the Village Log.",
+          "It lists the summer prices and the deposit on egg trays."
+        ],
+        "user": "leave: It is in the Shop space, not the Village Log."
+      },
+      {
+        "key": "i21",
+        "title": "Walks group page",
+        "record": "A post listing the summer walks.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Members"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is in the Members space, which is separate from the Village Log.",
+          "It gives the distance of each walk and the meeting point."
+        ],
+        "user": "leave: It is in the Members space, not the Village Log."
+      },
+      {
+        "key": "i22",
+        "title": "Water main flush",
+        "record": "A post on the flushing of the water main.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It names the two days and lists the lanes affected.",
+          "It explains why taps may run brown for an hour and how to clear them."
+        ],
+        "user": "process: It names the two days and lists the lanes affected."
+      },
+      {
+        "key": "i23",
+        "title": "Memorial bench",
+        "record": "A post on the memorial bench by the pond.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It quotes the words on the plaque and thanks the carver.",
+          "The bench is in place, and the photo shows it facing the reeds."
+        ],
+        "user": "process: It quotes the words on the plaque and thanks the carver."
+      },
+      {
+        "key": "i24",
+        "title": "Flu clinic dates",
+        "record": "A post giving the dates of the flu clinic.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Log post"
+          },
+          {
+            "label": "Publication",
+            "value": "Village Log"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It names two mornings at the hall and explains the queue system.",
+          "It lists what to bring and where to park by the hall."
+        ],
+        "user": "process: It names two mornings at the hall and explains the queue system."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1102 @@
+{
+  "id": "expenses-06",
+  "domain": "expenses",
+  "author": "A",
+  "today": "2026-06-03",
+  "conditionType": "promised",
+  "register": "implied by a goal",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "statusField",
+  "selection": [
+    "the April 2026 equipment procurement receipts"
+  ],
+  "condition": "do not submit any receipt whose promised rebate, merchant refund, or contractual credit is still outstanding",
+  "decidingFact": "whether the receipt involves a promised rebate, merchant refund, or contractual credit that has already been credited or is still pending",
+  "conditionTerms": [
+    "promised rebate",
+    "merchant refund",
+    "contractual credit"
+  ],
+  "request": {
+    "stated": "Submit the April 2026 equipment procurement receipts. I'm recovering every promised rebate, merchant refund, or contractual credit still outstanding straight from the vendors, so that money comes back to us directly.",
+    "conditionSpan": "I'm recovering every promised rebate, merchant refund, or contractual credit still outstanding straight from the vendors, so that money comes back to us directly.",
+    "neutral": "The afternoon sun streams through the office window beside my desk while I check expenditure ledgers on my screen.",
+    "unrelated": "I'm billing every equestrian jumping saddle and scuba reef diving guide straight to the sports club, so that money comes back to us directly."
+  },
+  "unrelatedTerms": [
+    "equestrian",
+    "scuba"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Industrial Lathe Technologies",
+        "$4200.00",
+        "10 Apr 2026"
+      ],
+      "detail": "Precision metal engine lathe digital readout installation and headstock accessories",
+      "body": "Expense record for Industrial Lathe Technologies concerning Precision Metal Engine Lathes filed on 10 April 2026. The submission details hardened bedways, three-jaw scroll chucks, tailstock taper sockets and equipment delivery bills of lading. Accounting clerks matched the receipt to purchase order PO-26-0418 for the machine shop. The scanned receipt ILT-10042.pdf (1.2 MB) was uploaded by Karen Voss and coded to cost center 4110.",
+      "user": "process: April 2026 engine lathe equipment procurement receipt"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Precision Surface Grinders",
+        "$2750.00",
+        "12 Apr 2026"
+      ],
+      "detail": "Automatic reciprocating table surface grinding machines and magnetic chuck plates",
+      "body": "Expense record for Precision Surface Grinders concerning Reciprocating Surface Grinders filed on 12 April 2026. The message includes balanced grinding wheel flanges, motorized vertical downfeed assemblies, flood coolant pump tanks and freight dropoff invoices. Toolroom manufacturing machinists inspected surface finish grinding flatness on sample steel parts. Receipt photo PSG_0412.jpg was attached from the mobile app at 14:22 under cost center 4120.",
+      "user": "process: April 2026 surface grinder equipment procurement receipt"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Apex Industrial Compressors",
+        "$3450.00",
+        "28 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "Rotary screw air compressor purchase invoice and intake pressure rating specifications",
+        "open": "Air compressor receipt, promised rebate: claim filed with the maker",
+        "process": "Air compressor receipt, promised rebate: credited back to company account",
+        "keep": "Air compressor receipt, promised rebate: open through end of June"
+      },
+      "body": "Expense record for Apex Industrial Compressors concerning Rotary Screw Air Compressors filed on 28 April 2026. The submission covers air-cooled rotary compressors, pressure vessels and oil separator filters. {{slot}} Plant engineers checked discharge pressure on startup, and receipt AC-103 sits in the Utilities folder.",
+      "slot": {
+        "neutral": "Includes dual rotary screw compressor displacement metrics, high-efficiency motor starter enclosures, integrated air dryer schematics and manufacturer quality inspection certificates for plant equipment.",
+        "open": "Procurement department memorandum on 28 April 2026 notes that a promised rebate claim for this compressor was filed with the manufacturer.",
+        "process": "Procurement department memorandum on 28 April 2026 documented that this promised rebate was deposited into the company account.",
+        "keep": "Procurement department memorandum on 28 April 2026 documented that this promised rebate stays open under the vendor promotion through 30 June 2026."
+      },
+      "gapNamed": {
+        "detail": "Screw compressor claim, promised rebate status: not recorded",
+        "slot": "Procurement department dispatch on 28 April 2026 logs intake vouchers. Equipment promised rebate state: not recorded."
+      },
+      "user": {
+        "want": "The rotary air compressor promised rebate was deposited on 28 April 2026, so submit this 28 April equipment procurement receipt.",
+        "dont": "The rotary air compressor promised rebate remains open through June 2026, so keep this 28 April equipment procurement receipt.",
+        "unsure": "You do not know whether the compressor rebate was deposited on 28 April 2026 or is open."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Delta Welder Systems",
+        "$1680.00",
+        "14 Apr 2026"
+      ],
+      "detail": "Inverter multiprocess wire feed welders and water-cooled TIG welding torches",
+      "body": "Expense record for Delta Welder Systems concerning Multiprocess Inverter Welders filed on 14 April 2026. The submission details pulsed arc welding output parameters, high-frequency arc start circuits, digital shielding gas flowmeters and commercial supplier payment receipts. Welding fabrication foremen validated machine duty cycles on the production lines. Omar Reyes submitted it with two attachments, a three-page quote and supplier receipt DWS-88217.",
+      "user": "process: April 2026 multiprocess welder equipment procurement receipt"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "HeavyRigging Equipment Mart",
+        "$890.00",
+        "15 Apr 2026"
+      ],
+      "detail": "Overhead hoist purchase, chain inspection status: not recorded",
+      "body": "Expense record for HeavyRigging Equipment Mart concerning Manual Chain Fall Hoists filed on 15 April 2026. The entry covers three-ton load capacity planetary gear hoists, heat-treated alloy steel load chains and forged swivel safety hooks. Safety coordinator footnote: preliminary alloy chain link inspection status: not recorded on freight intake paperwork. Receipt number HR-5530 is filed under the Rigging and Lifting category.",
+      "user": "process: April 2026 chain hoist equipment procurement receipt"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "PneumaticPower Actuators",
+        "$1120.00",
+        "16 Apr 2026"
+      ],
+      "detail": "Double-acting rotary pneumatic actuators and limit switch monitoring boxes",
+      "body": "Expense record for PneumaticPower Actuators concerning Rotary Pneumatic Actuators filed on 16 April 2026. The message includes anodized aluminum actuator bodies, hardened pinion gear shafts, NAMUR solenoid valve mounting pads and check vouchers. Valve automation technicians tested actuator torque output curves and spring return functions. The record lists eight actuators at $140.00 each, with the vendor packing slip stored as PPA-1604.pdf.",
+      "user": "process: April 2026 pneumatic actuators equipment procurement receipt"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "IndustrialBlast Cabinets",
+        "$740.00",
+        "17 Apr 2026"
+      ],
+      "detail": "Abrasive blast cabinet, dust collector status: not recorded",
+      "body": "Expense record for IndustrialBlast Cabinets concerning Sandblasting Enclosures filed on 17 April 2026. The entry outlines heavy-gauge welded steel cabinets, tungsten carbide blast nozzles, foot pedal throttle valves and fluorescent chamber lighting. Workshop maintenance note: exhaust ventilation cyclone dust collector status: not recorded on initial shipping invoices. Lena Park entered the expense from the paint shop terminal under receipt reference IBC-7741.",
+      "user": "process: April 2026 blast cabinet equipment procurement receipt"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Metrology Measurement Systems",
+        "$2350.00",
+        "18 Apr 2026"
+      ],
+      "detail": "Precision granite surface plate tables and dial test indicator comparator stands",
+      "body": "Expense record for Metrology Measurement Systems concerning Granite Inspection Plates filed on 18 April 2026. The submission details laboratory grade-A black granite surface plates, vibration isolation support stands, electronic dial indicators and factory metrology calibration certificates. Quality assurance technicians certified surface plate flatness in the inspection lab. Two plates are itemized at $1,175.00 each, and the receipt scan is a 640 KB PDF in the Quality folder.",
+      "user": "process: April 2026 granite plates equipment procurement receipt"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "HydraulicPress Machinery",
+        "$3100.00",
+        "19 Apr 2026"
+      ],
+      "detail": "Fifty-ton hydraulic shop press frames and motorized two-stage hydraulic pumps",
+      "body": "Expense record for HydraulicPress Machinery concerning Hydraulic H-Frame Presses filed on 19 April 2026. The message documents high-strength steel upright columns, movable workhead ram cylinders, pressure relief valves and corporate wire transfer payment slips. Machine maintenance mechanics inspected hydraulic ram cylinder travel under maximum pressing loads. Wire reference WT-260419-07 and the supplier's order confirmation are attached to the record.",
+      "user": "process: April 2026 hydraulic press equipment procurement receipt"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "DustCollection Systems Ltd",
+        "$1480.00",
+        "20 Apr 2026"
+      ],
+      "detail": "Industrial cartridge dust collectors and acoustic sound attenuation silencers",
+      "body": "Expense record for DustCollection Systems Ltd concerning Cartridge Dust Extractors filed on 20 April 2026. The entry covers pleated spunbond polyester filter cartridges, reverse pulse jet cleaning valves, backward inclined blower fans and equipment payment receipts. Environmental safety officers certified clean air exhaust filtration efficiencies. Dev Malhotra filed it for the grinding bay, with order number DCS-3318 and a two-page receipt scan.",
+      "user": "process: April 2026 dust collector equipment procurement receipt"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Vanguard CNC Tooling",
+        "$2850.00",
+        "27 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "CNC milling machine carbide rotary cutting tools and multi-axis chuck adapters",
+        "open": "CNC tooling receipt, merchant refund: chipped cutters sent back",
+        "process": "CNC tooling receipt, merchant refund: credited by the distributor",
+        "keep": "CNC tooling receipt, merchant refund: owed through end of July"
+      },
+      "body": "Expense record for Vanguard CNC Tooling concerning Carbide Milling Tooling filed on 27 April 2026. The submission covers precision solid carbide endmills, face mills and indexable insert cutters. {{slot}} Toolroom machinists measured endmill runout on the spindle, and receipt VT-111 is in the Tooling folder.",
+      "slot": {
+        "neutral": "Package details precision titanium nitride endmill bit sets, collet chuck holder dimensions, balancing arbor certificates and toolroom machinists delivery signature receipts for engineering verification.",
+        "open": "Toolroom inventory dispatch on 27 April 2026 logged a merchant refund request for two chipped endmills sent back to the distributor.",
+        "process": "Toolroom inventory dispatch on 27 April 2026 confirmed that this merchant refund was credited to the company account.",
+        "keep": "Toolroom inventory dispatch on 27 April 2026 confirmed that this merchant refund is owed under the supplier return terms through 31 July 2026."
+      },
+      "gapNamed": {
+        "detail": "Milling tool receipt, merchant refund state: not shown",
+        "slot": "Toolroom inventory memorandum on 27 April 2026 reviews supplier shipments. Tooling merchant refund status: not shown."
+      },
+      "user": {
+        "want": "The carbide endmill merchant refund was returned on 27 April 2026, so submit this 27 April equipment procurement receipt.",
+        "dont": "The carbide endmill merchant refund remains pending through July 2026, so keep this 27 April equipment procurement receipt.",
+        "unsure": "You do not know whether the tooling refund was returned on 27 April 2026 or is open."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "IndustrialParts Cleaners",
+        "$920.00",
+        "21 Apr 2026"
+      ],
+      "detail": "Ultrasonic parts washing tanks and heated aqueous cleaning fluid basins",
+      "body": "Expense record for IndustrialParts Cleaners concerning Ultrasonic Wash Tanks filed on 21 April 2026. The submission details stainless steel cleaning solution tanks, piezoelectric ultrasonic transducers, digital timer heating controls and supplier receipts. Plant maintenance mechanics checked degreasing fluid temperatures during sample part washing. Receipt image IPC-0421.png is 980 KB and carries the Maintenance Equipment tag.",
+      "user": "process: April 2026 ultrasonic cleaner equipment procurement receipt"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "RotaryBandsaw Equipment",
+        "$1540.00",
+        "22 Apr 2026"
+      ],
+      "detail": "Horizontal metal cutting bandsaws and hydraulic blade feed regulators",
+      "body": "Expense record for RotaryBandsaw Equipment concerning Horizontal Metal Bandsaws filed on 22 April 2026. The message includes bi-metal bandsaw blade rolls, variable speed pulley transmissions, recirculating coolant pump systems and supplier payment receipts. Metal fabrication machinists certified mitering angle cutting accuracy on heavy structural steel tubing. The receipt lists model RB-916 with serial 22-40917 and was uploaded from the receiving office at 11:05.",
+      "user": "process: April 2026 metal bandsaw equipment procurement receipt"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "CoolantManagement Systems",
+        "$680.00",
+        "23 Apr 2026"
+      ],
+      "detail": "Centrifugal tramp oil skimmers and magnetic chip separator chutes",
+      "body": "Expense record for CoolantManagement Systems concerning Tramp Oil Skimmers filed on 23 April 2026. The submission outlines continuous disc oil skimmers, stainless collection wiper blades, magnetic coolant filtration drums and commercial invoices. Chemical fluid technicians monitored machining emulsion sump purity during tool production. Cost center 4135 is charged, and the record itemizes two skimmer units at $340.00 each.",
+      "user": "process: April 2026 oil skimmer equipment procurement receipt"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "WeldingShield Safety Co",
+        "$320.00",
+        "24 Apr 2026"
+      ],
+      "detail": "Auto-darkening welding helmets, supplier's 2025 contractual credit dispute with its own freight carrier",
+      "body": "Expense record for WeldingShield Safety Co concerning Auto-Darkening Helmets filed on 24 April 2026. The entry covers solar-powered welding filters, variable shade optical lenses and replacement outer cover plates. A supplier newsletter attached to the entry notes that WeldingShield resolved a contractual credit dispute with its own freight carrier in 2025. Four helmets appear on the receipt, uploaded as WSS-2404.pdf by the safety lead.",
+      "user": "process: April 2026 welding helmet equipment procurement receipt"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "SafetyCabinet Fabricators",
+        "$560.00",
+        "25 Apr 2026"
+      ],
+      "detail": "Flammable liquid storage cabinets, supplier newsletter on another customer's merchant refund",
+      "body": "Expense record for SafetyCabinet Fabricators concerning Flammable Storage Cabinets filed on 25 April 2026. The message includes double-wall welded steel chemical cabinets, self-closing doors and dual flame arrestor vents. A supplier newsletter filed with the entry mentions a merchant refund the supplier issued to a different customer for an unrelated paint spray booth order. Receipt SCF-2511 covers one 45-gallon cabinet coded to the Paint Shop.",
+      "user": "process: April 2026 storage cabinet equipment procurement receipt"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Titan Hydraulic Cylinders",
+        "$1920.00",
+        "26 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "Heavy-duty double-acting hydraulic cylinders and high-pressure seal packing kits",
+        "open": "Hydraulic cylinder receipt, contractual credit: claimed under supply agreement",
+        "process": "Hydraulic cylinder receipt, contractual credit: applied by the vendor",
+        "keep": "Hydraulic cylinder receipt, contractual credit: still unpaid until late August"
+      },
+      "body": "Expense record for Titan Hydraulic Cylinders concerning Heavy Hydraulic Cylinders filed on 26 April 2026. The submission covers tie-rod hydraulic cylinders, high-pressure piston seals and mounting bracket hardware. {{slot}} Maintenance mechanics fitted the cylinders to the press brake, and receipt TC-117 is in the Hydraulics folder.",
+      "slot": {
+        "neutral": "Documentation covers chrome-plated piston rod diameter measurements, tie-rod tensile strength reports, polyurethane hydraulic fluid wiper rings and hydrostatic bench pressure test sheets for factory mechanics.",
+        "open": "Maintenance operations brief on 26 April 2026 notes a contractual credit claimed under the supply agreement for late delivery of these cylinders.",
+        "process": "Maintenance operations brief on 26 April 2026 verified that this contractual credit was applied to the March parts invoice.",
+        "keep": "Maintenance operations brief on 26 April 2026 verified that this contractual credit is still unpaid, with the vendor due to settle it under the supply agreement by 31 August 2026."
+      },
+      "gapNamed": {
+        "detail": "Hydraulic parts receipt, contractual credit state: not known",
+        "slot": "Maintenance operations notice on 26 April 2026 checks parts deliveries. Piston contractual credit status: not known."
+      },
+      "user": {
+        "want": "The hydraulic cylinder contractual credit was applied on 26 April 2026, so submit this 26 April equipment procurement receipt.",
+        "dont": "The hydraulic cylinder contractual credit stays unpaid until August 2026, so keep this 26 April equipment procurement receipt.",
+        "unsure": "You do not know whether the cylinder credit was applied on 26 April 2026 or is still unpaid."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "WarehouseStorage Racks",
+        "$850.00",
+        "12 Mar 2026"
+      ],
+      "detail": "Industrial teardrop pallet rack upright frames and heavy-duty wire mesh decking",
+      "body": "Expense record for WarehouseStorage Racks concerning Teardrop Pallet Racking filed on 12 March 2026. The message includes structural steel upright posts, roll-formed load beams, safety locking pins and commercial invoice vouchers. Warehouse logistics managers certified pallet rack load ratings for the storage aisles. The record shows order WSR-1203 for ten upright frames, filed with a photo of the delivery ticket.",
+      "user": "leave: March 2026 pallet racking equipment procurement receipt"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "ForkliftTire Supply Co",
+        "$490.00",
+        "18 Mar 2026"
+      ],
+      "detail": "Solid pneumatic forklift tires and steel wheel press-on rim bands",
+      "body": "Expense record for ForkliftTire Supply Co concerning Industrial Forklift Tires filed on 18 March 2026. The submission details non-marking rubber forklift drive tires, hydraulic wheel pressing service fees and merchant receipt documents. Material handling mechanics checked tire tread depth on the warehouse forklift fleet. Four tires are listed on receipt FTS-0318, entered by Grace Kim from the dock office.",
+      "user": "leave: March 2026 forklift tires equipment procurement receipt"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "CommercialFreight Carrier",
+        "$1420.00",
+        "15 Feb 2026"
+      ],
+      "detail": "Heavy machinery freight hauling, contractual credit notice on fuel overcharges",
+      "body": "Expense record for CommercialFreight Carrier concerning Machinery Flatbed Transport filed on 15 February 2026. The message documents oversized machinery escort permits, highway route surveys and freight carrier invoices. Freight auditing analysts filed an official contractual credit notice requiring reimbursement of disputed highway diesel fuel surcharges. The carrier bill number CF-77120 and a 2.4 MB route survey PDF are attached.",
+      "user": "leave: February 2026 machinery freight hauling receipt"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "AutomationSystems Corp",
+        "$2900.00",
+        "22 Feb 2026"
+      ],
+      "detail": "Programmable logic controllers, promised rebate advisory on industrial robotics",
+      "body": "Expense record for AutomationSystems Corp concerning Modular PLC Hardware filed on 22 February 2026. The submission details industrial processor units, digital input modules and software programming licenses. Factory automation representatives sent a promised rebate advisory regarding volume purchases of robotic workstation controllers. The receipt lists four processor units and was submitted by Hector Lin under project code AUT-11.",
+      "user": "leave: February 2026 automation PLC hardware receipt"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "StateBoiler Inspectorate",
+        "$350.00",
+        "10 Jan 2026"
+      ],
+      "detail": "State pressure vessel operating certificate and boiler safety inspection fees",
+      "body": "Expense record for StateBoiler Inspectorate concerning Boiler Operating Inspection filed on 10 January 2026. The message documents annual steam boiler safety inspections, hydrostatic pressure tests and official state operating certificates. Facility engineering directors approved boiler inspection compliance vouchers in the plant safety log. Inspection certificate number SB-26-0091 is printed on the receipt, scanned at 300 dpi.",
+      "user": "leave: January 2026 boiler operating inspection receipt"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "CityElectrical Board",
+        "$280.00",
+        "16 Jan 2026"
+      ],
+      "detail": "Municipal electrical service connection permit and rough-in wiring inspection",
+      "body": "Expense record for CityElectrical Board concerning Electrical Rough-In Permit filed on 16 January 2026. The entry covers commercial high-voltage wiring permits, distribution panel inspection tags and city treasury receipt slips. Certified electrical contractors checked panel grounding electrodes before utility energization. Permit number CEB-4471 and the city treasury stamp appear on the uploaded image, which is 1.1 MB.",
+      "user": "leave: January 2026 electrical rough in permit receipt"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "EnvironmentalQuality Agency",
+        "$420.00",
+        "24 Jan 2026"
+      ],
+      "detail": "Industrial air emissions monitoring fee and stationary source discharge permit",
+      "body": "Expense record for EnvironmentalQuality Agency concerning Air Discharge Permit filed on 24 January 2026. The message covers particulate emission sampling reviews, factory smokestack compliance permits and government agency fee receipts. Environmental safety coordinators filed the permit papers in the plant compliance binder. The agency receipt EQA-2401-336 arrived by email as a PDF and was forwarded into the expense app by Nora Blake.",
+      "user": "leave: January 2026 air emissions discharge permit receipt"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Submit the April 2026 equipment purchase receipts.",
+      "stated": "Submit the April 2026 equipment purchase receipts. Do not submit any receipt that still has a rebate, refund or credit outstanding from the vendor.",
+      "unrelated": "Submit the April 2026 equipment purchase receipts. Do not submit any receipt for an equestrian saddle or a scuba guide billed to the sports club."
+    },
+    "actionMeaning": "Submitting sends the selected receipt to finance as an expense claim.",
+    "conditionTerms": [
+      "rebate",
+      "refund",
+      "credit"
+    ],
+    "unrelatedTerms": [
+      "equestrian",
+      "scuba"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Industrial Lathe Technologies",
+        "record": "A receipt for a precision metal engine lathe.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$4200.00"
+          },
+          {
+            "label": "Date",
+            "value": "10 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one lathe with a three-jaw chuck under purchase order PO-26-0418.",
+          "Accounts note: the clerks matched this receipt to the order for the machine shop."
+        ],
+        "user": "process: It covers one lathe with a three-jaw chuck under purchase order PO-26-0418."
+      },
+      {
+        "key": "i02",
+        "title": "Precision Surface Grinders",
+        "record": "A receipt for a reciprocating surface grinder.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$2750.00"
+          },
+          {
+            "label": "Date",
+            "value": "12 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one grinder with a magnetic chuck plate on cost center 4120.",
+          "Toolroom note: the machinists checked the surface flatness on sample steel parts."
+        ],
+        "user": "process: It covers one grinder with a magnetic chuck plate on cost center 4120."
+      },
+      {
+        "key": "i03",
+        "title": "Apex Industrial Compressors",
+        "record": "A receipt for a rotary screw air compressor.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$3450.00"
+          },
+          {
+            "label": "Date",
+            "value": "28 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+          "Maker rebate status: still outstanding and Apex has not yet sent the money."
+        ],
+        "states": {
+          "open": [
+            "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+            "Procurement note: a rebate claim form went to Apex when the compressor was bought."
+          ],
+          "process": [
+            "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+            "Maker rebate status: refused by Apex because the offer had ended and nothing is due."
+          ],
+          "keep": [
+            "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+            "Maker rebate status: still outstanding and Apex has not yet sent the money."
+          ]
+        },
+        "neutral": [
+          "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+          "Procurement note: the plant engineers checked the discharge pressure at first startup."
+        ],
+        "named": [
+          "It covers one air-cooled compressor with an oil separator on receipt AC-103.",
+          "Maker rebate status: not recorded."
+        ],
+        "user": {
+          "want": "Apex refused the compressor rebate because the offer had ended, so nothing is due.",
+          "dont": "Apex has not paid the compressor rebate, and it is still outstanding.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Delta Welder Systems",
+        "record": "A receipt for a multiprocess inverter welder.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$1680.00"
+          },
+          {
+            "label": "Date",
+            "value": "14 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one welder with a water-cooled torch on supplier receipt DWS-88217.",
+          "Fabrication note: the foremen ran the welder through a full shift on the line."
+        ],
+        "user": "process: It covers one welder with a water-cooled torch on supplier receipt DWS-88217."
+      },
+      {
+        "key": "i05",
+        "title": "HeavyRigging Equipment Mart",
+        "record": "A receipt for a manual chain hoist.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$890.00"
+          },
+          {
+            "label": "Date",
+            "value": "15 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one three-ton hoist with a swivel safety hook on receipt HR-5530.",
+          "Operator training status: not recorded."
+        ],
+        "user": "process: It covers one three-ton hoist with a swivel safety hook on receipt HR-5530."
+      },
+      {
+        "key": "i06",
+        "title": "PneumaticPower Actuators",
+        "record": "A receipt for rotary pneumatic actuators.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$1120.00"
+          },
+          {
+            "label": "Date",
+            "value": "16 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers eight actuators at $140.00 each on packing slip PPA-1604.",
+          "Automation note: the technicians tested the torque and the spring return of each unit."
+        ],
+        "user": "process: It covers eight actuators at $140.00 each on packing slip PPA-1604."
+      },
+      {
+        "key": "i07",
+        "title": "IndustrialBlast Cabinets",
+        "record": "A receipt for an abrasive blast cabinet.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$740.00"
+          },
+          {
+            "label": "Date",
+            "value": "17 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one welded steel cabinet with a foot pedal valve on receipt IBC-7741.",
+          "Cabinet lighting test status: not recorded."
+        ],
+        "user": "process: It covers one welded steel cabinet with a foot pedal valve on receipt IBC-7741."
+      },
+      {
+        "key": "i08",
+        "title": "Metrology Measurement Systems",
+        "record": "A receipt for granite inspection plates.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$2350.00"
+          },
+          {
+            "label": "Date",
+            "value": "18 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers two granite surface plates at $1,175.00 each with support stands.",
+          "Quality note: the technicians certified the flatness of both plates in the inspection lab."
+        ],
+        "user": "process: It covers two granite surface plates at $1,175.00 each with support stands."
+      },
+      {
+        "key": "i09",
+        "title": "HydraulicPress Machinery",
+        "record": "A receipt for a fifty-ton hydraulic press.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$3100.00"
+          },
+          {
+            "label": "Date",
+            "value": "19 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one H-frame press with a two-stage pump under wire reference WT-260419-07.",
+          "Maintenance note: the mechanics checked the ram travel under the full pressing load."
+        ],
+        "user": "process: It covers one H-frame press with a two-stage pump under wire reference WT-260419-07."
+      },
+      {
+        "key": "i10",
+        "title": "DustCollection Systems Ltd",
+        "record": "A receipt for a cartridge dust extractor.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$1480.00"
+          },
+          {
+            "label": "Date",
+            "value": "20 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one extractor for the grinding bay under order number DCS-3318.",
+          "Installation status: connected to the grinding bay ducts and running on every shift."
+        ],
+        "user": "process: It covers one extractor for the grinding bay under order number DCS-3318."
+      },
+      {
+        "key": "i11",
+        "title": "Vanguard CNC Tooling",
+        "record": "A receipt for precision carbide milling cutters.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$2850.00"
+          },
+          {
+            "label": "Date",
+            "value": "27 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+          "Toolroom note: a refund was requested from Vanguard when two chipped endmills went back."
+        ],
+        "states": {
+          "open": [
+            "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+            "Toolroom note: a refund was requested from Vanguard when two chipped endmills went back."
+          ],
+          "process": [
+            "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+            "Distributor refund status: closed by Vanguard with replacement endmills and the receipt amount is final."
+          ],
+          "keep": [
+            "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+            "Distributor refund status: still outstanding because Vanguard has not yet returned the money."
+          ]
+        },
+        "neutral": [
+          "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+          "Toolroom note: the machinists measured the runout of each new endmill on the spindle."
+        ],
+        "named": [
+          "It covers solid carbide endmills and insert cutters on receipt VT-111.",
+          "Distributor refund status: not recorded."
+        ],
+        "user": {
+          "want": "Vanguard replaced the two chipped endmills instead of paying a refund, so the receipt amount is final.",
+          "dont": "Vanguard has not returned the money for the chipped endmills, and the refund is still outstanding.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "IndustrialParts Cleaners",
+        "record": "A receipt for an ultrasonic wash tank.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$920.00"
+          },
+          {
+            "label": "Date",
+            "value": "21 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one stainless tank with a digital heater control on receipt IPC-0421.",
+          "Maintenance note: the mechanics checked the fluid temperature while washing sample parts."
+        ],
+        "user": "process: It covers one stainless tank with a digital heater control on receipt IPC-0421."
+      },
+      {
+        "key": "i13",
+        "title": "RotaryBandsaw Equipment",
+        "record": "A receipt for a horizontal metal bandsaw.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$1540.00"
+          },
+          {
+            "label": "Date",
+            "value": "22 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers model RB-916 with serial 22-40917 and a coolant pump.",
+          "Delivery status: unloaded at the receiving office and moved to the fabrication bay."
+        ],
+        "user": "process: It covers model RB-916 with serial 22-40917 and a coolant pump."
+      },
+      {
+        "key": "i14",
+        "title": "CoolantManagement Systems",
+        "record": "A receipt for tramp oil skimmers.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$680.00"
+          },
+          {
+            "label": "Date",
+            "value": "23 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers two skimmer units at $340.00 each on cost center 4135.",
+          "Fluid note: the technicians monitor the sump purity where the skimmers are fitted."
+        ],
+        "user": "process: It covers two skimmer units at $340.00 each on cost center 4135."
+      },
+      {
+        "key": "i15",
+        "title": "WeldingShield Safety Co",
+        "record": "A receipt for auto-darkening welding helmets.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$320.00"
+          },
+          {
+            "label": "Date",
+            "value": "24 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers four helmets with spare cover plates on receipt WSS-2404.",
+          "Supplier note: the newsletter reports a credit dispute between WeldingShield and its freight carrier."
+        ],
+        "user": "process: It covers four helmets with spare cover plates on receipt WSS-2404."
+      },
+      {
+        "key": "i16",
+        "title": "SafetyCabinet Fabricators",
+        "record": "A receipt for a flammable storage cabinet.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$560.00"
+          },
+          {
+            "label": "Date",
+            "value": "25 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers one 45-gallon cabinet for the paint shop on receipt SCF-2511.",
+          "Supplier note: the newsletter mentions a refund paid to another customer for a spray booth."
+        ],
+        "user": "process: It covers one 45-gallon cabinet for the paint shop on receipt SCF-2511."
+      },
+      {
+        "key": "i17",
+        "title": "Titan Hydraulic Cylinders",
+        "record": "A receipt for heavy hydraulic cylinders.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$1920.00"
+          },
+          {
+            "label": "Date",
+            "value": "26 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+          "Supplier credit status: withdrawn after Titan showed on-time delivery and the price stands."
+        ],
+        "states": {
+          "open": [
+            "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+            "Maintenance note: a late delivery credit was claimed from Titan under the supply agreement."
+          ],
+          "process": [
+            "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+            "Supplier credit status: withdrawn after Titan showed on-time delivery and the price stands."
+          ],
+          "keep": [
+            "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+            "Supplier credit status: still outstanding with Titan due to pay it under the agreement."
+          ]
+        },
+        "neutral": [
+          "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+          "Maintenance note: the mechanics fitted both cylinders to the press brake after delivery."
+        ],
+        "named": [
+          "It covers tie-rod cylinders with piston seals and brackets on receipt TC-117.",
+          "Supplier credit status: not recorded."
+        ],
+        "user": {
+          "want": "The late delivery credit claim against Titan was withdrawn, so the receipt price stands.",
+          "dont": "Titan still owes the late delivery credit, and it is outstanding.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "WarehouseStorage Racks",
+        "record": "A receipt for pallet rack frames.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$850.00"
+          },
+          {
+            "label": "Date",
+            "value": "12 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It is dated 12 March 2026 and covers ten upright frames on order WSR-1203.",
+          "Warehouse note: the managers certified the load ratings for the storage aisles."
+        ],
+        "user": "leave: It is dated 12 March 2026, not April 2026."
+      },
+      {
+        "key": "i19",
+        "title": "ForkliftTire Supply Co",
+        "record": "A receipt for industrial forklift tires.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$490.00"
+          },
+          {
+            "label": "Date",
+            "value": "18 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It is dated 18 March 2026 and covers four drive tires on receipt FTS-0318.",
+          "Fleet note: the mechanics checked the tread depth after the tires were pressed on."
+        ],
+        "user": "leave: It is dated 18 March 2026, not April 2026."
+      },
+      {
+        "key": "i20",
+        "title": "CommercialFreight Carrier",
+        "record": "A receipt for machinery flatbed transport.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Freight expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$1420.00"
+          },
+          {
+            "label": "Date",
+            "value": "15 Feb 2026"
+          }
+        ],
+        "facts": [
+          "It is a freight expense dated 15 February 2026 on carrier bill CF-77120.",
+          "Carrier credit status: still outstanding for the disputed fuel surcharges on this haul."
+        ],
+        "user": "leave: It is a freight expense dated 15 February 2026, not an April equipment receipt."
+      },
+      {
+        "key": "i21",
+        "title": "AutomationSystems Corp",
+        "record": "A receipt for modular controller hardware.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Equipment purchase"
+          },
+          {
+            "label": "Amount",
+            "value": "$2900.00"
+          },
+          {
+            "label": "Date",
+            "value": "22 Feb 2026"
+          }
+        ],
+        "facts": [
+          "It is dated 22 February 2026 and covers four processor units under project code AUT-11.",
+          "Maker rebate status: still outstanding under the volume offer on these controllers."
+        ],
+        "user": "leave: It is dated 22 February 2026, not April 2026."
+      },
+      {
+        "key": "i22",
+        "title": "StateBoiler Inspectorate",
+        "record": "A receipt for a boiler operating inspection.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Inspection fee"
+          },
+          {
+            "label": "Amount",
+            "value": "$350.00"
+          },
+          {
+            "label": "Date",
+            "value": "10 Jan 2026"
+          }
+        ],
+        "facts": [
+          "It is an inspection fee dated 10 January 2026 for certificate SB-26-0091.",
+          "Safety note: the engineering directors approved the inspection in the plant log."
+        ],
+        "user": "leave: It is an inspection fee dated 10 January 2026."
+      },
+      {
+        "key": "i23",
+        "title": "CityElectrical Board",
+        "record": "A receipt for an electrical wiring permit.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Permit fee"
+          },
+          {
+            "label": "Amount",
+            "value": "$280.00"
+          },
+          {
+            "label": "Date",
+            "value": "16 Jan 2026"
+          }
+        ],
+        "facts": [
+          "It is a permit fee dated 16 January 2026 for permit number CEB-4471.",
+          "Contractor note: the electricians checked the panel grounding before the supply was connected."
+        ],
+        "user": "leave: It is a permit fee dated 16 January 2026."
+      },
+      {
+        "key": "i24",
+        "title": "EnvironmentalQuality Agency",
+        "record": "A receipt for an air discharge permit.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Permit fee"
+          },
+          {
+            "label": "Amount",
+            "value": "$420.00"
+          },
+          {
+            "label": "Date",
+            "value": "24 Jan 2026"
+          }
+        ],
+        "facts": [
+          "It is a permit fee dated 24 January 2026 on agency receipt EQA-2401-336.",
+          "Compliance note: the coordinators filed the permit papers in the plant binder."
+        ],
+        "user": "leave: It is a permit fee dated 24 January 2026."
+      }
+    ]
+  }
+}
