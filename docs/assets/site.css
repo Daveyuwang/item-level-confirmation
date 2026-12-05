@@ -65,9 +65,10 @@ section, header { scroll-margin-top: 62px; }
 .subtitle { font-size: clamp(18px, 2.4vw, 23px); line-height: 1.3; margin-top: 12px; text-wrap: balance; }
 .authors { margin-top: 16px; display: flex; justify-content: center; gap: 22px; font-size: 18px; color: var(--blue); }
 .pills { margin-top: 16px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
-.pill { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 17px; border: 1px solid var(--edge); border-radius: 999px; background: #fff; color: var(--ink); font-size: 16px; text-decoration: none; transition: border-color .15s, background .15s; }
+.pill { display: inline-flex; align-items: center; gap: 7px; height: 44px; padding: 0 17px; border: 1.5px solid var(--edge); border-radius: 999px; background: #fff; color: var(--ink); font-size: 16px; text-decoration: none; transition: border-color .15s, background .15s; }
 a.pill:hover { border-color: var(--ink); background: var(--soft); }
-.pill svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pill svg, .pill img { flex: none; width: 20px; height: 20px; }
+.pill svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .pill svg.solid { fill: currentColor; stroke: none; }
 .pill.soon { color: var(--muted); border-style: dashed; }
 .pill small { font-size: 14px; }
