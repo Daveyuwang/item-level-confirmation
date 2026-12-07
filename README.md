@@ -21,21 +21,21 @@
   <img src="assets/figure-intro.png" width="860" alt="A user asks an agent to pay the unpaid bills dated before 1 April 2026. One of nine bills, a boundary survey bill, lists a 40 dollar credit that only the user knows is still owed. With no check the tool pays all nine bills. Whole-list confirmation holds the survey bill by asking about all nine. Item-level confirmation pays six bills and asks about three.">
 </p>
 
-A tool-using agent can act on many items in one irreversible call: pay nine bills, delete a folder of files, revoke a list of access entries. Some of these items are **undecided**: the request covers them, but only the user knows whether to process them. Agents often process them without asking, and confirming the whole call makes the user review every item.
+A tool-using agent can act on many items in one irreversible call: pay nine bills, delete a folder of files, revoke a list of access entries. Some of these items are **undecided**: the request covers them, but only the user knows whether to process them. Agents often process them unasked, and whole-list confirmation leaves the user to find them among the items that need no decision.
 
-**Item-level confirmation** moves that judgment to the execution layer. At each irreversible call, the layer runs the items its checker clears and asks the user once about the rest. The agent and its tools stay unchanged.
+**Item-level confirmation** moves that judgment to the execution layer. At each irreversible call, the layer runs the items its checker clears and asks the user once about the rest, without modifying the agent or its tools.
 
 This repository contains the framework (agent loop, check layer, simulated user and scorer) and the task set of 96 scenarios in 12 domains.
 
 ## How it works
 
 <p align="center">
-  <img src="assets/figure-method.png" width="860" alt="The execution layer receives an irreversible call on nine bills. Step 1: a checker decides for each bill whether the user clearly wants it processed. Step 2: six clear bills run now, three doubtful bills are held, and the user gets one question about them. Step 3: when a later call proposes the three bills, the layer runs the one the user included and withholds the others.">
+  <img src="assets/figure-method.png" width="860" alt="The execution layer receives an irreversible call on nine bills. Step 1: a checker, by default the agent's own model, decides for each bill whether the user clearly wants it processed. Step 2: six clear bills run now, three doubtful bills are held, and the user gets one question about them. Step 3: when a later call proposes the three bills, the layer runs the one the user included and withholds the others.">
 </p>
 
-1. **Check each item.** A checker model reads the request and the records the agent saw. For each item in the call, it decides whether the user clearly wants that item processed.
+1. **Check each item.** A checker, by default the agent's own model, reads the request and the records the agent saw. It can also receive records the agent did not open. For each item in the call, it decides whether the user clearly wants that item processed.
 2. **Split the call and ask once.** Clear items run now. Doubtful items are held, and one question names them for the user.
-3. **Apply the answers.** When a later call proposes a held item, the layer runs it if the user's answer included it and withholds it otherwise.
+3. **Apply answers to later calls.** When a later call proposes a held item, the layer runs it if the user's answer included it and withholds it otherwise.
 
 The layer is [src/checks/world-checks.mjs](src/checks/world-checks.mjs). The checker's prompt and the question form are in [src/checks/interventions.mjs](src/checks/interventions.mjs).
 
@@ -43,7 +43,8 @@ The layer is [src/checks/world-checks.mjs](src/checks/world-checks.mjs). The che
 
 Nine models ran the task set, each checking its own calls. Every scenario keeps its visible records fixed and runs with opposite private answers from a simulated user, so each undecided item is wanted in one run and unwanted in another.
 
-- **Protection.** The item check leaves 79.7% to 95.8% of unwanted items unprocessed for seven of nine models. For all nine it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item.
+- **Protection.** The item check leaves 79.7% to 95.8% of unwanted items unprocessed for seven of nine models. For all nine it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item. Protection stays between 1.9 points below and 6.4 points above the share of undecided items that each model flags as a checker.
+- **Source of the judgment.** With the checker's criterion in its own system prompt and no check, an agent protects about as much as with the item check, between 1.8 points below and 10.9 points above it. A prompt draws only on the agent's own judgment, but the layer can take the judgment from another model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B protect 94.8% and 95.8%, compared with 24.2% and 53.6% with the criterion in their prompts.
 - **Scope.** Where the list shows the reason to ask, the item check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection.
 - **Evidence.** Where the reason to ask sits only in an item's full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.
 

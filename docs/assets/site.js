@@ -138,10 +138,10 @@
   const later = E.item.later;
   const STEPS = [
     { title: 'Check each item',
-      note: 'A checker reads the request and the records the agent saw. It decides for each bill whether the user clearly wants it processed.' },
+      note: 'A checker, by default the agent’s own model, reads the request and the records the agent saw. It decides for each bill whether the user clearly wants it processed.' },
     { title: 'Split and ask once',
       note: cap(COUNT[E.item.paidAtOnce.length]) + ' clear bills run now. ' + cap(COUNT[E.item.asked.length]) + ' doubtful bills are held, and the user gets one question about them.' },
-    { title: 'Apply the answers',
+    { title: 'Apply answers later',
       note: 'When a later call proposes the ' + COUNT[later.proposed.length] + ' held bills, the layer runs the ' + COUNT[later.paid.length] + ' the user included and withholds the other '
         + COUNT[later.proposed.length - later.paid.length] + '.' },
   ];
@@ -257,6 +257,7 @@
     role: { label: 'Role difference', c: 'var(--role)', key: true },
     none: { label: 'No check', c: 'var(--grey-light)', rim: '#8c8b85' },
     literal: { label: 'Literal coverage', c: 'var(--grey-bar)' },
+    criterion: { label: 'Criterion in the agent’s prompt, no check', c: 'var(--blue-light)', rim: 'var(--blue)' },
     item: { label: 'Item check', c: 'var(--blue)', key: true },
     whole: { label: 'Whole-list confirmation', c: 'var(--gold)' },
     view: { label: 'Item check reads what the agent saw', c: 'var(--blue-light)' },
@@ -266,8 +267,8 @@
   const CHARTS = [];
   let picked = null;
 
-  // other: one more value drawn as a dashed outline on one model's bar.
-  function chart(selector, views, other) {
+  // others: values drawn as a dashed outline on a model's bar, at most one per model. The readout adds the value and its interval.
+  function chart(selector, views, others = []) {
     const root = $(selector);
     const heading = el('p', { class: 'chart-title' });
     const sub = el('p', { class: 'chart-sub' });
@@ -275,7 +276,7 @@
     const axis = el('div', {});
     const rows = el('div', { class: 'rows', role: 'toolbar', 'aria-orientation': 'vertical', 'aria-label': 'Models' },
       el('div', { class: 'axis', 'aria-hidden': 'true' }, axis));
-    const readout = el('p', { class: 'chart-readout', 'aria-live': 'polite', vars: { '--n': views[0].series.length } });
+    const readout = el('p', { class: 'chart-readout', 'aria-live': 'polite', vars: { '--n': views[0].series.length + (others.length ? 1 : 0) } });
     let view = views[0];
 
     const tabs = views.length > 1 ? el('div', { class: 'seg', role: 'group', 'aria-label': 'Measure' },
@@ -289,7 +290,8 @@
     });
 
     const lines = D.models.map((model, index) => {
-      const extra = other && other.model === model.name;
+      const other = others.find(o => o.model === model.name);
+      const extra = Boolean(other);
       const row = el('button', { type: 'button', class: 'row', 'aria-pressed': 'false', tabindex: index ? '-1' : '0',
         vars: { '--n': view.series.length + (extra ? 1 : 0) } }, el('span', { class: 'row-name', text: model.name }));
       const parts = view.series.map(([key]) => {
@@ -325,11 +327,12 @@
       for (const line of lines) line.row.setAttribute('aria-pressed', String(line.model.key === picked));
       const line = lines.find(l => l.model.key === picked);
       if (!line) { readout.replaceChildren(); return; }
-      readout.replaceChildren(el('b', { text: line.model.name }), ...view.series.map(([key, get]) => {
-        const [value, low, high] = get(line.model);
-        return el('span', {}, SERIES[key].label + ' ' + (view.sign || '') + fix(value, view.digits) + ' ',
-          el('i', { text: '(' + fix(low, view.digits) + ' to ' + fix(high, view.digits) + ')' }));
-      }));
+      const other = others.find(o => o.model === line.model.name);
+      const entries = view.series.map(([key, get]) => [SERIES[key].label, get(line.model)]);
+      if (other) entries.push([other.label, other.value]);
+      readout.replaceChildren(el('b', { text: line.model.name }), ...entries.map(([label, [value, low, high]]) =>
+        el('span', {}, label + ' ' + (view.sign || '') + fix(value, view.digits) + ' ',
+          el('i', { text: '(' + fix(low, view.digits) + ' to ' + fix(high, view.digits) + ')' }))));
     }
 
     function draw() {
@@ -363,7 +366,6 @@
     draw();
   }
 
-  const C = D.otherChecker;
   chart('#chartRole', [{
     title: 'Flagged as checker minus left unprocessed as agent', sub: 'Percentage points, 96 scenarios', sign: '+', ...PERCENT,
     series: [['role', m => m.role]],
@@ -371,7 +373,12 @@
   chart('#chartProtection', [{
     title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
     series: [['none', m => m.protection.none], ['literal', m => m.protection.literal], ['item', m => m.protection.item]],
-  }], { model: C.agent, series: 'item', from: C.own, to: C.other, note: 'Dashed: ' + fix(C.other, 1) + ' with ' + C.checker + ' as its checker' });
+  }]);
+  chart('#chartSource', [{
+    title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
+    series: [['criterion', m => m.criterion], ['item', m => m.protection.item]],
+  }], D.otherCheckers.map(c => ({ model: c.agent, series: 'item', from: c.own, to: c.other[0], value: c.other,
+    note: 'Dashed: ' + fix(c.other[0], 1) + ' with ' + c.checker + ' as its checker', label: 'Item check with ' + c.checker + ' as its checker' })));
   chart('#chartScope', [{
     tab: 'Items asked about', title: 'Items the user is asked about per run', sub: 'Lower is better, 48 scenarios', max: 10, ticks: [0, 2.5, 5, 7.5, 10], digits: 1,
     series: [['item', m => m.scope.askedItem], ['whole', m => m.scope.askedWhole]],

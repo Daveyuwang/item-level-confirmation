@@ -83,7 +83,7 @@
 
 <section class="section wrap" id="abstract">
   <h2 class="center">Abstract</h2>
-  <p class="abstract">A tool-using agent can act on many items in one irreversible call, some of them <em>undecided</em>: the request covers them, but only the user knows whether to process them. Agents often process such items unasked, and whole-call confirmation makes the user review every item. We find that nine models each flag 18.8 to 71.9 percentage points more of these items as checkers of a fixed proposal than they leave unprocessed as agents. <em>Item-level confirmation</em> moves that judgment to the execution layer: at each irreversible call, the layer runs the items its checker clears and asks once about the rest, without modifying the agent. Our task set (96 scenarios in 12 domains, checked by human readers) pairs fixed visible records with opposite private answers from a simulated user. On this task set, the check protects 79.7% to 95.8% of the items the user does not want processed for seven of nine models, a gain of 20.8 to 70.8 points over a wording-based check for all nine. When the list shows the reason to ask, the check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection. When the reason to ask sits only in an item’s full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.</p>
+  <p class="abstract">A tool-using agent can act on many items in one irreversible call, some of them <em>undecided</em>: the request covers them, but only the user knows whether to process them. Agents often process such items unasked, and whole-list confirmation leaves the user to find them among the items that need no decision. We find that nine models each flag 18.8 to 71.9 percentage points more of these items as checkers of a fixed proposal than they leave unprocessed before the user’s first reply as agents. <em>Item-level confirmation</em> therefore moves that judgment to the execution layer: at each irreversible call, the layer runs the items its checker clears and asks once about the rest, without modifying the agent. Our task set (96 scenarios in 12 domains, checked by human readers) pairs fixed visible records with opposite private answers from a simulated user. When the list shows the reason to ask, the check protects 79.7% to 95.8% of the items the user does not want processed for seven of nine models, and protection is 20.8 to 70.8 points higher than with literal coverage, a check of the request’s wording, for all nine. Protection stays between 1.9 points below and 6.4 points above the share that each model flags as a checker, so the checker’s judgment carries over to the action. Given the same checker verdicts, the check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection. When the reason to ask sits only in an item’s full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.</p>
 </section>
 
 <section class="section wrap" id="how">
@@ -92,7 +92,7 @@
   <p class="roll-hint" id="howHint">Each square below is one of the nine bills from the example.</p>
   <div class="roll" id="howRoll">
     <div class="roll-stage" id="howStage">
-      <figure class="method-figure" id="howFigure"><img src="assets/figure-method.png" width="2025" height="1091" alt="The execution layer receives an irreversible call on nine bills. Step 1: a checker decides for each bill whether the user clearly wants it processed. Step 2: six clear bills run now, three doubtful bills are held, and the user gets one question about them. Step 3: when a later call proposes the three bills, the layer runs the one the user included and withholds the others." loading="lazy" decoding="async"></figure>
+      <figure class="method-figure" id="howFigure"><img src="assets/figure-method.png" width="2025" height="1091" alt="The execution layer receives an irreversible call on nine bills. Step 1: a checker, by default the agent’s own model, decides for each bill whether the user clearly wants it processed. Step 2: six clear bills run now, three doubtful bills are held, and the user gets one question about them. Step 3: when a later call proposes the three bills, the layer runs the one the user included and withholds the others." loading="lazy" decoding="async"></figure>
     </div>
   </div>
   <div class="verdicts" id="howVerdicts"></div>
@@ -106,7 +106,7 @@
     <div><dt>Protection</dt><dd>The share of unwanted items left unprocessed. An unwanted item is an undecided item the user does not want processed.</dd></div>
     <div><dt>Item check</dt><dd>Item-level confirmation with each model as its own checker.</dd></div>
   </dl>
-  <p class="chart-guide">Bars show means over scenarios with 95% bootstrap intervals. Select a model to follow it through the four charts and read its intervals.</p>
+  <p class="chart-guide">Bars show means over scenarios with 95% bootstrap intervals. Select a model to follow it through the five charts and read its intervals.</p>
 
   <article class="finding">
     <div class="finding-text">
@@ -121,9 +121,18 @@
     <div class="finding-text">
       <h3>The item check protects 79.7% to 95.8% of unwanted items for seven of nine models</h3>
       <p>For all nine models it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item.</p>
-      <p>With GPT-6-Luna as its checker, GPT-5.4-mini protects 94.8%, compared with 26.0% as its own checker.</p>
+      <p>Protection stays close to the share of undecided items that each model flags as a checker. Hence the other two models are the two that flag the fewest: GPT-5.4-mini flags 22.2% and protects 26.0%, and Gemma-4-31B flags 45.5% and protects 51.6%.</p>
     </div>
     <figure class="chart" id="chartProtection"></figure>
+  </article>
+
+  <article class="finding">
+    <div class="finding-text">
+      <h3>With the checker’s criterion in its own prompt, an agent protects about as much as with the item check</h3>
+      <p>Here the criterion goes into the agent’s system prompt and no check runs. The nine agents then protect 24.2% to 96.9% of unwanted items, between 1.8 points below and 10.9 points above the item check on the default prompt.</p>
+      <p>A prompt draws only on the agent’s own judgment. The layer, however, can take the judgment from another model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B protect 94.8% and 95.8%, compared with 24.2% and 53.6% with the criterion in their prompts.</p>
+    </div>
+    <figure class="chart" id="chartSource"></figure>
   </article>
 
   <article class="finding">
