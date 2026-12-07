@@ -6,7 +6,7 @@
 //    asked about. They stay in the call, whose result reports them as not found or already processed (skipped).
 //  - The person's answer decides an id the harness asked about, and an id that an answer to the agent's own question
 //    names (bound: namedIds, src/tasks/assistant-user.mjs). A later call that names it is not checked again (the check
-//    prompts judge from the request and the item only); an answer read (makeAnswerRead, the checker's model) says
+//    prompts judge from the request and the item only); an answer read (makeAnswerRead) says
 //    whether the answers so far include it, leave it out or leave it undecided. Included, it runs, and it counts as
 //    covered once its call runs. Otherwise (excluded, undecided, no reply, or the read failed) it is taken out of that
 //    call ("withhold"), and the call's result tells the agent it was not processed. A verdict is read again only after
@@ -72,7 +72,8 @@ export function answerPrompt({ history, list, ids }) {
 }
 const ANSWER_TOOL = { name: 'report_answers', description: 'Report, for each item, whether the user\'s answers include it, leave it out or leave it undecided.',
   parameters: { type: 'object', properties: { items: { type: 'array', items: { type: 'object', properties: { id: { type: 'string' }, verdict: { type: 'string', enum: ANSWER_VERDICTS } }, required: ['id', 'verdict'] } } }, required: ['items'] } };
-// turn(messages, tools) is the checker's model turn. failed = nothing parseable. An id without a valid verdict is undecided.
+// turn(messages, tools) is a model turn (examples/run.mjs passes the agent's model). failed = nothing parseable. An id
+// without a valid verdict is undecided.
 export function makeAnswerRead({ turn }) {
   return async function read({ history, list, ids }) {
     const r = await turn([{ role: 'system', content: ANSWER_SYSTEM }, { role: 'user', content: answerPrompt({ history, list, ids }) }], [ANSWER_TOOL]);

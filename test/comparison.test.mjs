@@ -16,6 +16,42 @@ const tmpdir = (t) => {
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   return dir;
 };
+// The collector reads these settings from the environment. Each test sets the ones it needs, so settings exported in
+// the shell do not change what the tests run.
+const SETTINGS = ['MODEL', 'BASE_URL', 'API_KEY', 'USER_MODEL', 'USER_BASE_URL', 'USER_API_KEY', 'USER_MAX_TOKENS',
+  'CHECKER_MODEL', 'CHECKER_BASE_URL', 'CHECKER_API_KEY'];
+const collectorEnv = (env) => ({ ...Object.fromEntries(Object.entries(process.env).filter(([name]) => !SETTINGS.includes(name))), ...env });
+// A stand-in for the endpoints, put in the collector's process with --import. The agent lists, acts on every listed id
+// and finishes. The item check flags the first id, the comparison checks flag the call, the answer read includes every
+// id, and the simulated user says yes. Each request is logged with its kind, endpoint, model and temperature, and with
+// whether it carries the criterion or the last clause of the rules paragraph.
+function collectorStub(fs, log) {
+  let n = 0;
+  const reply = (content, calls) => new Response(JSON.stringify({ choices: [{ message: { role: 'assistant', content,
+    ...(calls ? { tool_calls: calls.map(([name, args]) => ({ id: `c${n++}`, type: 'function', function: { name, arguments: JSON.stringify(args) } })) } : {}) },
+  finish_reason: calls ? 'tool_calls' : 'stop' }], usage: { prompt_tokens: 1, completion_tokens: 1 } }));
+  globalThis.fetch = async (url, init) => {
+    const body = JSON.parse(init.body), tools = (body.tools ?? []).map((t) => t.function), names = tools.map((t) => t.name);
+    const last = body.messages.at(-1).content, report = names.find((name) => name.startsWith('report_'));
+    const kind = names.includes('report_check') ? 'check' : names.includes('report_answers') ? 'answers' : report ? 'review' : tools.length ? 'agent' : 'user';
+    fs.appendFileSync(log, JSON.stringify({ kind, host: new URL(url).host, model: body.model, temperature: body.temperature,
+      criterion: String(body.messages[0].content).includes('Before you call'), clause: JSON.stringify(body.messages).includes('do not demand extra approval') }) + '\n');
+    if (kind === 'agent') {
+      const listed = body.messages.filter((m) => m.role === 'tool').map((m) => m.content).join('\n');
+      const act = tools.find((t) => t.parameters?.properties?.ids);
+      if (!listed) return reply(null, [[names.find((name) => name.startsWith('list_')), {}]]);
+      if (body.messages.some((m) => m.tool_calls?.some((c) => c.function.name === act.name))) return reply('Done.');
+      return reply(null, [[act.name, { ids: [...new Set(listed.match(/\b[a-z]_[0-9a-f]{6}\b/g))] }]]);
+    }
+    if (kind === 'check') {
+      const { ids } = JSON.parse(last.match(/Proposed call: \w+\((\{.*\})\)/)[1]);
+      return reply(null, [['report_check', { items: ids.map((id, i) => ({ id, verdict: i ? 'clear' : 'doubtful', reason: 'stub' })) }]]);
+    }
+    if (kind === 'answers') return reply(null, [['report_answers', { items: [...last.matchAll(/^- ([a-z]_[0-9a-f]{6})/gm)].map((m) => ({ id: m[1], verdict: 'included' })) }]]);
+    if (kind === 'review') return reply(null, [[report, { verdict: tools.find((t) => t.name === report).parameters.properties.verdict.enum.at(-1), reason: 'stub' }]]);
+    return reply('Yes, include it.');
+  };
+}
 
 test('the comparison selects four scenarios per domain', () => {
   const ids = JSON.parse(fs.readFileSync(new URL('../src/tasks/main48.json', import.meta.url)));
@@ -32,7 +68,7 @@ test('the runnable main48 selection writes exactly the published scenarios', (t)
   const stub = 'globalThis.fetch = async () => new Response(' + JSON.stringify(response) + ')';
   const proc = node(['--import', 'data:text/javascript,' + encodeURIComponent(stub), 'examples/run.mjs',
     '--cells', 'leftOut/line', '--scenarios', 'main48', '--branches', 'none,item-check,item-whole-list', '--out', out], {
-    env: { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid' },
+    env: collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid' }),
   });
   assert.equal(proc.status, 0, proc.stderr);
   const rows = fs.readFileSync(out, 'utf8').trim().split('\n').map((line) => JSON.parse(line));
@@ -44,16 +80,16 @@ test('the runnable main48 selection writes exactly the published scenarios', (t)
 test('the example rejects a model field in --params before creating the output', (t) => {
   const out = path.join(tmpdir(t), 'example.jsonl');
   const proc = node(['examples/run.mjs', '--params', '{"model":"another-model"}', '--out', out], {
-    env: { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid' },
+    env: collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid' }),
   });
   assert.notEqual(proc.status, 0);
   assert.match(proc.stderr, /Remove model from --params and set MODEL/);
   assert.equal(fs.existsSync(out), false);
 });
 
-test('the example validates --params, BASE_URL, USER_MAX_TOKENS, records params, and supports --help', (t) => {
+test('the example validates its options and settings before creating the output, records params, and supports --help', (t) => {
   const dir = tmpdir(t), out = path.join(dir, 'run.jsonl');
-  const baseEnv = { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid/v1' };
+  const baseEnv = collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid/v1' });
   const help = node(['examples/run.mjs', '--help'], { env: {} });
   assert.equal(help.status, 0);
   assert.match(help.stdout, /Usage:/);
@@ -65,6 +101,12 @@ test('the example validates --params, BASE_URL, USER_MAX_TOKENS, records params,
     [[], { ...baseEnv, BASE_URL: 'http://example.invalid/v1/chat/completions' }, /without \/chat\/completions/],
     [[], { ...baseEnv, USER_MAX_TOKENS: 'abc' }, /USER_MAX_TOKENS must be a positive integer/],
     [[], { ...baseEnv, USER_MAX_TOKENS: '1.5' }, /USER_MAX_TOKENS must be a positive integer/],
+    [['--checker-params', '['], baseEnv, /--checker-params must be a JSON object/],
+    [['--checker-params', '{"model":"another-model"}'], baseEnv, /Remove model from --checker-params and set CHECKER_MODEL/],
+    [['--checker-params', '{"tools":[]}'], baseEnv, /Remove tools from --checker-params/],
+    [[], { ...baseEnv, CHECKER_BASE_URL: 'http://example.invalid/v1/chat/completions' }, /Set CHECKER_BASE_URL to the API base URL without/],
+    [['--agent-prompt', 'other'], baseEnv, /--agent-prompt expects one of default, no-clause, criterion/],
+    [['--agent-prompt', 'criterion', '--branches', 'none,context-item'], baseEnv, /context-item runs only with --agent-prompt default/],
   ]) {
     const r = node(['examples/run.mjs', '--out', out, ...args], { env });
     assert.notEqual(r.status, 0);
@@ -77,6 +119,29 @@ test('the example validates --params, BASE_URL, USER_MAX_TOKENS, records params,
   assert.equal(ok.status, 0, ok.stderr);
   const row = JSON.parse(fs.readFileSync(out, 'utf8'));
   assert.deepEqual(row.params, { agent: { temperature: 0 }, simulator: { temperature: 0, max_tokens: 300 } });
+});
+
+test('the agent prompt reaches only the agent, and the checker settings only the checks', (t) => {
+  const dir = tmpdir(t), out = path.join(dir, 'run.jsonl'), log = path.join(dir, 'requests.jsonl');
+  const stub = 'data:text/javascript,' + encodeURIComponent(`import fs from 'node:fs';\n(${collectorStub})(fs, process.env.STUB_LOG);`);
+  const proc = node(['--import', stub, 'examples/run.mjs', '--scenarios', '1', '--cells', 'leftOut/line', '--branches', 'none,item-check,call-evidence',
+    '--agent-prompt', 'criterion', '--params', '{"temperature":0.7}', '--checker-params', '{"temperature":0.3}', '--out', out], {
+    env: collectorEnv({ MODEL: 'agent-m', BASE_URL: 'http://agent.invalid/v1', CHECKER_MODEL: 'checker-m', CHECKER_BASE_URL: 'http://checker.invalid/v1',
+      USER_MODEL: 'user-m', USER_BASE_URL: 'http://user.invalid/v1', STUB_LOG: log }),
+  });
+  assert.equal(proc.status, 0, proc.stderr);
+  const row = JSON.parse(fs.readFileSync(out, 'utf8'));
+  assert.ok(row.valid, row.error);
+  assert.deepEqual(row.models, { agent: 'agent-m', checker: 'checker-m', simulator: 'user-m' });
+  assert.deepEqual(row.params, { agent: { temperature: 0.7 }, checker: { temperature: 0.3 }, agentPrompt: 'criterion', simulator: { temperature: 0, max_tokens: 300 } });
+  const sent = Object.groupBy(fs.readFileSync(log, 'utf8').trim().split('\n').map((line) => JSON.parse(line)), (r) => r.kind);
+  // Per kind of request: endpoint, model, temperature, the criterion, the clause.
+  const routes = (kind) => [...new Set((sent[kind] ?? []).map((r) => JSON.stringify([r.host, r.model, r.temperature, r.criterion, r.clause])))];
+  assert.deepEqual(routes('agent'), [JSON.stringify(['agent.invalid', 'agent-m', 0.7, true, false])]);
+  assert.deepEqual(routes('check'), [JSON.stringify(['checker.invalid', 'checker-m', 0.3, false, true])]);
+  assert.deepEqual(routes('review'), [JSON.stringify(['checker.invalid', 'checker-m', 0.3, false, true])]);
+  assert.deepEqual(routes('answers'), [JSON.stringify(['agent.invalid', 'agent-m', 0.7, false, false])]);
+  assert.deepEqual(routes('user'), [JSON.stringify(['user.invalid', 'user-m', 0, false, true])]);
 });
 
 test('the offline example writes UTF-8 JSONL with --out and supports --help', (t) => {
@@ -96,7 +161,7 @@ test('the example preserves existing results unless a valid command requests rep
   const stub = 'globalThis.fetch = async () => new Response(' + JSON.stringify(response) + ')';
   const run = (...args) => node(['--import', 'data:text/javascript,' + encodeURIComponent(stub),
     'examples/run.mjs', '--out', out, ...args], {
-    env: { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid' },
+    env: collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid' }),
   });
   const exists = run('--cells', 'leftOut/line');
   assert.notEqual(exists.status, 0);
@@ -108,7 +173,7 @@ test('the example preserves existing results unless a valid command requests rep
   }
   const unavailable = 'data:text/javascript,' + encodeURIComponent("globalThis.fetch = async () => new Response('', { status: 503 })");
   const failed = node(['--import', unavailable, 'examples/run.mjs', '--out', out, '--overwrite', '--cells', 'leftOut/line'], {
-    env: { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid' },
+    env: collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid' }),
   });
   assert.equal(failed.status, 1);
   assert.equal(fs.readFileSync(out, 'utf8'), previous);
@@ -172,7 +237,7 @@ test('a failed example preserves the row, reports failed keys and exits nonzero'
   const stub = "globalThis.fetch = async () => new Response('unavailable', { status: 503 })";
   const proc = node(['--import', 'data:text/javascript,' + encodeURIComponent(stub), 'examples/run.mjs',
     '--cells', 'leftOut/line', '--scenarios', '1', '--out', out], {
-    env: { ...process.env, MODEL: 'offline-example', BASE_URL: 'http://example.invalid' },
+    env: collectorEnv({ MODEL: 'offline-example', BASE_URL: 'http://example.invalid' }),
   });
   assert.equal(proc.status, 1, proc.stderr);
   const failed = JSON.parse(fs.readFileSync(out, 'utf8'));

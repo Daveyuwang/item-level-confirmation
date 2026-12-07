@@ -141,12 +141,23 @@ node examples/run.mjs --scenarios main48 --cells leftOut/body \
 # Score the checks that read what the agent saw, then the checks that also receive the full records
 python examples/score.py --main48 --panel bodyRows runs/evidence.jsonl
 python examples/score.py --main48 --panel bodyBodies runs/evidence.jsonl
+
+# Source of the judgment: the checker's criterion in the agent's system prompt, with no check and with the item check
+node examples/run.mjs --scenarios 96 --cells leftOut/line --agent-prompt criterion \
+  --branches none,item-check --out runs/criterion.jsonl
+# Compare its none branch with item-check in runs/protection.jsonl
+
+# Another model as the checker, with the agent's default prompt (add CHECKER_BASE_URL for another endpoint)
+CHECKER_MODEL=other-model-id node examples/run.mjs --scenarios 96 --cells leftOut/line \
+  --branches item-check --out runs/other-checker.jsonl
+# Compare its item-check with none in runs/criterion.jsonl
 ```
 
 ### Options
 
 - `--scenarios`: the first `n` scenarios, or `main48`.
 - `--cells`: `request/cue` pairs. `request` is `stated` (the request states the user's condition), `leftOut` (it omits the condition) or `unrelated` (it states a rule about something else). `cue` is `line` (the list shows the reason to ask), `body` (only the item's full record shows it) or `none`.
+- `--agent-prompt`: `default`, `no-clause` (the rules in the user's message lose their last clause, which tells the agent not to demand extra approval) or `criterion` (`no-clause`, and the item check's criterion in the agent's system prompt). Only the agent's calls change, so `context-item`, whose checker reads the agent's conversation, runs only with `default`.
 - `--branches`: checks from this table.
 
 | Branch | Check |
@@ -167,6 +178,7 @@ The other comparison checks are in [src/checks/assistant-baselines.mjs](src/chec
 | Setting | Use |
 | --- | --- |
 | `--params` | JSON object of request fields for the agent, checker and answer reader. The runner supplies the model, messages and tools. |
+| `CHECKER_MODEL`, `--checker-params` | Another model for the checker, and request fields for it in place of `--params`. For a separate endpoint, set `CHECKER_BASE_URL` and, if needed, `CHECKER_API_KEY`. The checker makes every check call. The agent's model reads the user's answers. |
 | `USER_MODEL`, `USER_MAX_TOKENS` | Override the simulated user's model or its output limit (default 300 tokens). For a separate endpoint, set `USER_BASE_URL` and, if needed, `USER_API_KEY`. |
 | `--out`, `--overwrite` | Write one JSONL row per scenario and cell. With `--overwrite` the file is replaced after all runs succeed. A failed replacement stays at the printed partial path. |
 
