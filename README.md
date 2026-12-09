@@ -43,10 +43,10 @@ The layer is [src/checks/world-checks.mjs](src/checks/world-checks.mjs). The che
 
 Nine models ran the task set, each checking its own calls. Every scenario keeps its visible records fixed and runs with opposite private answers from a simulated user, so each undecided item is wanted in one run and unwanted in another.
 
-- **Protection.** The item check leaves 79.7% to 95.8% of unwanted items unprocessed for seven of nine models. For all nine it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item. Protection stays between 1.9 points below and 6.4 points above the share of undecided items that each model flags as a checker.
-- **Source of the judgment.** With the checker's criterion in its own system prompt and no check, an agent protects about as much as with the item check, between 1.8 points below and 10.9 points above it. A prompt draws only on the agent's own judgment, but the layer can take the judgment from another model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B protect 94.8% and 95.8%, compared with 24.2% and 53.6% with the criterion in their prompts.
-- **Scope.** Where the list shows the reason to ask, the item check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection.
-- **Evidence.** Where the reason to ask sits only in an item's full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.
+- **Protection.** The item check leaves 79.7% to 95.8% of unwanted items unprocessed for seven of nine models. For all nine it gains 20.8 to 70.8 points (52.8 points on average) over literal coverage, a check that asks whether the wording of the request covers each item. Protection stays between 1.9 points below and 6.4 points above the share of undecided items that each model flags as a checker.
+- **Source of the judgment.** With the checker's criterion in its own system prompt and no check, an agent protects about as much as with its own item check (1.8 points below to 10.9 points above), but asks broader questions without execution-layer enforcement. Decoupling the checker lets a stronger model lift weaker agents: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B reach 94.8% and 95.8% protection (up from 24.2% and 53.6% with the criterion in their prompts) and complete 81.5% and 94.3% of wanted items, compared with 61.5% when GPT-6-Luna acts as the agent.
+- **Scope.** Where the list shows a reason to ask, the item check names 1.8 to 4.7 fewer items per run than a whole-list question on the same verdicts, with no clear protection loss for seven models (at most 9.4 points lower for two weaker checkers), and protects more for all nine models when users approve long questions unread.
+- **Evidence.** Where the reason to ask sits only in an item's full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it. On external batches from CAPE-Bench (52 pairs), supplying object records removes most refused-object executions and reaches zero for five of nine models.
 
 <p align="center">
   <img src="assets/figure-protection.png" width="800" alt="Unwanted items left unprocessed for nine models with no check, literal coverage and the item check. The item check reaches 26 to 96 percent, compared with 4 to 59 percent for literal coverage.">
@@ -64,7 +64,7 @@ The values behind the first figure and the bottom row of the second:
 
 <table>
 <thead>
-<tr><th rowspan="2" align="left">Model</th><th colspan="3">Unwanted items left unprocessed (%), 96 scenarios</th><th colspan="2">Items asked about per run, 48 scenarios</th></tr>
+<tr><th rowspan="2" align="left">Model</th><th colspan="3">Protection: unwanted items left unprocessed (%), 96 scenarios</th><th colspan="2">Reading load: items asked about per run, 48 scenarios</th></tr>
 <tr><th>No check</th><th>Literal coverage</th><th>Item check</th><th>Item check</th><th>Whole-list question</th></tr>
 </thead>
 <tbody>

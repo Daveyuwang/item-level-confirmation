@@ -83,7 +83,7 @@
 
 <section class="section wrap" id="abstract">
   <h2 class="center">Abstract</h2>
-  <p class="abstract">A tool-using agent can act on many items in one irreversible call, some of them <em>undecided</em>: the request covers them, but only the user knows whether to process them. Agents often process such items unasked, and whole-list confirmation leaves the user to find them among the items that need no decision. We find that nine models each flag 18.8 to 71.9 percentage points more of these items as checkers of a fixed proposal than they leave unprocessed before the user’s first reply as agents. <em>Item-level confirmation</em> therefore moves that judgment to the execution layer: at each irreversible call, the layer runs the items its checker clears and asks once about the rest, without modifying the agent. Our task set (96 scenarios in 12 domains, checked by human readers) pairs fixed visible records with opposite private answers from a simulated user. When the list shows the reason to ask, the check protects 79.7% to 95.8% of the items the user does not want processed for seven of nine models, and protection is 20.8 to 70.8 points higher than with literal coverage, a check of the request’s wording, for all nine. Protection stays between 1.9 points below and 6.4 points above the share that each model flags as a checker, so the checker’s judgment carries over to the action. Given the same checker verdicts, the check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation, at a cost of at most 9.4 points of protection. When the reason to ask sits only in an item’s full record, seven models reach 70.8% to 96.9% protection once the checker receives that record, compared with 2.1% to 62.5% without it.</p>
+  <p class="abstract">Tool-using agents can act on several items in one irreversible call. Unchecked, they often process <em>undecided</em> items that fit the request, though only the user knows whether to include them. Whole-list confirmation asks for approval of every item in a call, leaving the user to find which ones need a decision. However, when checking a fixed proposal, each of nine models flags far more undecided items than it holds back as an agent before the user’s first reply. <em>Item-level confirmation</em> moves that judgment to an execution-layer checker, running clear items and asking once about the rest without modifying the agent. Our task set of 96 scenarios in 12 domains pairs fixed visible records with opposite private answers from a simulated user, measuring <em>protection</em>, the share of unwanted items left unprocessed. When the list shows a reason to ask, the check raises protection by 52.8 points on average over literal coverage (checking only whether items fit the request’s wording) and names at least 1.8 fewer items per run than a whole-list question on the same verdicts. Decoupling the checker lets a stronger model lift a weaker agent’s protection, raising GPT-5.4-mini from 24.2% when prompted to check items itself to 94.8%.</p>
 </section>
 
 <section class="section wrap" id="how">
@@ -120,26 +120,26 @@
   <article class="finding">
     <div class="finding-text">
       <h3>The item check protects 79.7% to 95.8% of unwanted items for seven of nine models</h3>
-      <p>For all nine models it gains 20.8 to 70.8 points over literal coverage, a check that asks whether the wording of the request covers each item.</p>
-      <p>Protection stays close to the share of undecided items that each model flags as a checker. Hence the other two models are the two that flag the fewest: GPT-5.4-mini flags 22.2% and protects 26.0%, and Gemma-4-31B flags 45.5% and protects 51.6%.</p>
+      <p>For all nine models it gains 20.8 to 70.8 points over literal coverage (52.8 points on average), a check that asks whether the wording of the request covers each item.</p>
+      <p>Protection stays close to the share of undecided items that each model flags as a checker (1.9 points below to 6.4 points above). Hence the other two models are the two that flag the fewest: GPT-5.4-mini flags 22.2% and protects 26.0%, and Gemma-4-31B flags 45.5% and protects 51.6%.</p>
     </div>
     <figure class="chart" id="chartProtection"></figure>
   </article>
 
   <article class="finding">
     <div class="finding-text">
-      <h3>With the checker’s criterion in its own prompt, an agent protects about as much as with the item check</h3>
-      <p>Here the criterion goes into the agent’s system prompt and no check runs. The nine agents then protect 24.2% to 96.9% of unwanted items, between 1.8 points below and 10.9 points above the item check on the default prompt.</p>
-      <p>A prompt draws only on the agent’s own judgment. The layer, however, can take the judgment from another model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B protect 94.8% and 95.8%, compared with 24.2% and 53.6% with the criterion in their prompts.</p>
+      <h3>Protection tracks the checker rather than the agent’s own prompt</h3>
+      <p>With the checker’s criterion in the agent’s own system prompt and no check, the nine models protect 24.2% to 96.9% of unwanted items (1.8 points below to 10.9 points above their own item check), but ask broader questions without execution-layer enforcement.</p>
+      <p>A prompt draws only on the agent’s own judgment, and the layer can swap in a stronger model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B reach 94.8% and 95.8% protection (up from 24.2% and 53.6% with the criterion in their prompts) and complete 81.5% and 94.3% of wanted items, compared with 61.5% when GPT-6-Luna acts as the agent.</p>
     </div>
     <figure class="chart" id="chartSource"></figure>
   </article>
 
   <article class="finding">
     <div class="finding-text">
-      <h3>The item check asks about 1.8 to 4.7 fewer items per run than whole-list confirmation</h3>
-      <p>Whole-list confirmation asks about every item if the same checker flags any.</p>
-      <p>On these 48 scenarios the item check’s protection is at most 4.7 points below whole-list confirmation for seven models. It is 6.3 and 9.4 points below for GPT-5.4-mini and Qwen3.8-27B.</p>
+      <h3>The item check names 1.8 to 4.7 fewer items per run than a whole-list question</h3>
+      <p>A whole-list question asks about every item in the call whenever the same checker flags any item.</p>
+      <p>On these 48 scenarios, the item check reduces reading load for all nine models with no clear protection loss for seven (at most 4.7 points below, and 6.3 and 9.4 points below for GPT-5.4-mini and Qwen3.8-27B). When users approve long questions unread, the item check protects more for all nine models.</p>
     </div>
     <figure class="chart" id="chartScope"></figure>
   </article>
@@ -159,7 +159,7 @@
     <h2 class="center">Code and task set</h2>
     <div class="use">
       <h3>Run the three checks on your model</h3>
-      <p>The collector works with any chat-completions endpoint that supports tool calls. This runs one scenario under no check, the item check and whole-list confirmation, then scores the run.</p>
+      <p>The collector works with any chat-completions endpoint that supports tool calls. This runs one scenario under no check, the item check, and a whole-list question, then scores the run.</p>
       <div class="code"><button type="button" class="copy" data-copy="codeRun">Copy</button><pre id="codeRun">git clone https://github.com/Daveyuwang/item-level-confirmation.git
 cd item-level-confirmation
 npm install
@@ -169,7 +169,7 @@ export API_KEY=your-key
 node examples/run.mjs --scenarios 1 --cells leftOut/line \
   --branches none,item-check,item-whole-list --out runs/one.jsonl
 python examples/score.py --per-run runs/one.jsonl</pre></div>
-      <p class="use-note">The <a href="https://github.com/Daveyuwang/item-level-confirmation#run-your-model">README</a> lists the commands for the paper’s three comparisons.</p>
+      <p class="use-note">The <a href="https://github.com/Daveyuwang/item-level-confirmation#run-your-model">README</a> lists the commands for the paper’s four comparisons.</p>
       <h3>Load the task set</h3>
       <p>96 scenarios of personal-assistant work in 12 domains with eight scenarios each, checked by human readers.</p>
       <div class="code"><button type="button" class="copy" data-copy="codeData">Copy</button><pre id="codeData">from datasets import load_dataset

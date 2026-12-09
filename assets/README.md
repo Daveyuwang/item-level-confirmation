@@ -6,7 +6,7 @@ The four figures in the repository README, from the paper.
 | --- | --- |
 | `figure-intro.png` | Three ways to handle one call to pay nine bills |
 | `figure-method.png` | Item-level confirmation in the execution layer |
-| `figure-protection.png` | Unwanted items left unprocessed on 96 scenarios |
+| `figure-protection.png` | Protection: unwanted items left unprocessed on 96 scenarios |
 | `figure-scope.png` | Item check and whole-list question on 48 scenarios |
 
 ## Icon credits

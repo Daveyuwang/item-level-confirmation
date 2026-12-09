@@ -259,7 +259,7 @@
     literal: { label: 'Literal coverage', c: 'var(--grey-bar)' },
     criterion: { label: 'Criterion in the agent’s prompt, no check', c: 'var(--blue-light)', rim: 'var(--blue)' },
     item: { label: 'Item check', c: 'var(--blue)', key: true },
-    whole: { label: 'Whole-list confirmation', c: 'var(--gold)' },
+    whole: { label: 'Whole-list question', c: 'var(--gold)' },
     view: { label: 'Item check reads what the agent saw', c: 'var(--blue-light)' },
     record: { label: 'Item check also reads the full record', c: 'var(--blue)', key: true },
   };
@@ -371,23 +371,23 @@
     series: [['role', m => m.role]],
   }]);
   chart('#chartProtection', [{
-    title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
+    title: 'Protection: unwanted items left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
     series: [['none', m => m.protection.none], ['literal', m => m.protection.literal], ['item', m => m.protection.item]],
   }]);
   chart('#chartSource', [{
-    title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
+    title: 'Protection: unwanted items left unprocessed (%)', sub: 'Higher is better, 96 scenarios', ...PERCENT,
     series: [['criterion', m => m.criterion], ['item', m => m.protection.item]],
   }], D.otherCheckers.map(c => ({ model: c.agent, series: 'item', from: c.own, to: c.other[0], value: c.other,
     note: 'Dashed: ' + fix(c.other[0], 1) + ' with ' + c.checker + ' as its checker', label: 'Item check with ' + c.checker + ' as its checker' })));
   chart('#chartScope', [{
-    tab: 'Items asked about', title: 'Items the user is asked about per run', sub: 'Lower is better, 48 scenarios', max: 10, ticks: [0, 2.5, 5, 7.5, 10], digits: 1,
+    tab: 'Reading load', title: 'Reading load: items asked about per run', sub: 'Lower is better, 48 scenarios', max: 10, ticks: [0, 2.5, 5, 7.5, 10], digits: 1,
     series: [['item', m => m.scope.askedItem], ['whole', m => m.scope.askedWhole]],
   }, {
-    tab: 'Protection', title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 48 scenarios', ...PERCENT,
+    tab: 'Protection', title: 'Protection: unwanted items left unprocessed (%)', sub: 'Higher is better, 48 scenarios', ...PERCENT,
     series: [['item', m => m.scope.protectionItem], ['whole', m => m.scope.protectionWhole]],
   }]);
   chart('#chartEvidence', [{
-    title: 'Unwanted item left unprocessed (%)', sub: 'Higher is better, 48 scenarios', ...PERCENT,
+    title: 'Protection: unwanted items left unprocessed (%)', sub: 'Higher is better, 48 scenarios', ...PERCENT,
     series: [['view', m => m.evidence.view], ['record', m => m.evidence.record]],
   }]);
 
