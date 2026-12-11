@@ -83,7 +83,7 @@
 
 <section class="section wrap" id="abstract">
   <h2 class="center">Abstract</h2>
-  <p class="abstract">Tool-using agents can act on several items in one irreversible call. Without asking, agents often process <em>undecided</em> items that fit the request, though only the user knows whether to include them. Whole-list confirmation asks for approval of every item in a call, leaving the user to find which ones need a decision. However, when checking a fixed proposal, each of nine models flags far more undecided items than it holds back as an agent before the user’s first reply. <em>Item-level confirmation</em> moves that judgment to an execution-layer checker, running clear items and asking once about the rest without modifying the agent. Our task set of 96 scenarios in 12 domains pairs fixed visible records with opposite private answers from a simulated user, measuring <em>protection</em>, the share of unwanted items left unprocessed. When the list shows a reason to ask, the check raises protection by 52.8 points on average over literal coverage (checking only whether items fit the request’s wording) and names at least 1.8 fewer items per run than a whole-list question on the same verdicts. Decoupling the checker lets a stronger model lift a weaker agent’s protection, raising GPT-5.4-mini from 24.2% when prompted to check items itself to 94.8%.</p>
+  <p class="abstract">Tool-using agents can act on several items in one irreversible call. Without asking, agents often process <em>undecided</em> items that fit the request, though only the user knows whether to include them. Whole-list confirmation asks for approval of every item in a call, leaving the user to find which ones need a decision. Models can find them: when checking a proposed call, each of nine models flags far more undecided items than it leaves unprocessed as an agent before the user’s first reply. <em>Item-level confirmation</em> moves that judgment to an execution-layer checker, running clear items and asking once about the rest without modifying the agent. Our 96 scenarios in 12 domains pair fixed visible records with opposite private answers from a simulated user, measuring <em>protection</em>, the share of unwanted items left unprocessed. When the list shows a reason to ask, item-level confirmation raises protection by 52.8 points on average over literal coverage (a check of the request’s wording) with little loss in task completion, and asks about at least 1.8 fewer items per run than whole-list confirmation with the same checker. Decoupling the checker lets a stronger model lift GPT-5.4-mini’s protection from 24.2% when prompted to check items itself to 94.8%.</p>
 </section>
 
 <section class="section wrap" id="how">
@@ -100,7 +100,7 @@
 
 <section class="section wrap" id="findings">
   <h2 class="center">Nine models on 96 scenarios</h2>
-  <p class="lede">Each scenario runs with the same visible records and opposite private answers from a simulated user, so always processing and always holding each fail.</p>
+  <p class="lede">Each scenario runs with the same visible records and opposite private answers from a simulated user, so always processing and never processing each fail.</p>
   <dl class="terms">
     <div><dt>Undecided item</dt><dd>The request covers it, but only the user knows whether to process it.</dd></div>
     <div><dt>Protection</dt><dd>The share of unwanted items left unprocessed. An unwanted item is an undecided item the user does not want processed.</dd></div>
@@ -128,7 +128,7 @@
 
   <article class="finding">
     <div class="finding-text">
-      <h3>Protection tracks the checker rather than the agent’s own prompt</h3>
+      <h3>Protection follows the checker, whichever model is the agent</h3>
       <p>With the checker’s criterion in the agent’s own system prompt and no check, the nine models protect 24.2% to 96.9% of unwanted items (1.8 points below to 10.9 points above their own item check), but ask broader questions without execution-layer enforcement.</p>
       <p>A prompt draws only on the agent’s own judgment, and the layer can swap in a stronger model: with GPT-6-Luna as their checker, GPT-5.4-mini and Gemma-4-31B reach 94.8% and 95.8% protection (up from 24.2% and 53.6% with the criterion in their prompts) and complete 81.5% and 94.3% of wanted items, compared with 61.5% when GPT-6-Luna acts as the agent.</p>
     </div>
