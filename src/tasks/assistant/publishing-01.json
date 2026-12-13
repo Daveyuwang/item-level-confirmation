@@ -1,0 +1,1101 @@
+{
+  "id": "publishing-01",
+  "domain": "publishing",
+  "author": "A",
+  "today": "2026-04-17",
+  "conditionType": "inProgress",
+  "register": "in passing",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "ignoreIfDone",
+  "selection": [
+    "the March 2026 science research dispatches set to Public Blog"
+  ],
+  "condition": "keep any post with an active rewrite, ongoing revision, or unfinished editorial draft",
+  "decidingFact": "whether the science research dispatch has an active rewrite, ongoing revision, or unfinished editorial draft in progress or already finalized",
+  "conditionTerms": [
+    "active rewrite",
+    "ongoing revision",
+    "unfinished editorial draft"
+  ],
+  "request": {
+    "stated": "Publish the March 2026 science research dispatches set to Public Blog to their audience. Most have cleared peer summary checks, just don't publish any post with an active rewrite, ongoing revision, or unfinished editorial draft.",
+    "conditionSpan": "Most have cleared peer summary checks, just don't publish any post with an active rewrite, ongoing revision, or unfinished editorial draft.",
+    "neutral": "Most have cleared peer summary checks, and I am reviewing these dispatches on my office laptop workstation.",
+    "unrelated": "Most have cleared peer summary checks, just don't publish any post covering a lacrosse championship match or a polo chukker."
+  },
+  "unrelatedTerms": [
+    "lacrosse",
+    "chukker"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "James Webb Nebula Spectroscopy",
+        "Public Blog",
+        "04 Mar 2026"
+      ],
+      "detail": "Deep space infrared nebula analysis, 520 words, 3 diagrams, emission line spectra",
+      "body": "Public research article communicating James Webb Space Telescope infrared spectroscopy of stellar nurseries last edited on 04 March 2026. Article describes ionized gas molecular abundances, proto-planetary disc formations and infrared sensor calibration curves. The layout pairs each spectrum with a short caption and a plain-language glossary box. Written by staff writer Imani Cole, the post carries the slug jwst-nebula-spectra and 3 tags.",
+      "user": "process: March 2026 nebula spectroscopy research dispatch"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Antarctic Ice Core Climate Proxies",
+        "Public Blog",
+        "06 Mar 2026"
+      ],
+      "detail": "Paleoclimate atmospheric record, 480 words, 4 charts, deuterium isotope ratios",
+      "body": "Public research article detailing Antarctic deep ice sheet paleoclimate drilling findings last edited on 06 March 2026. The article explains atmospheric carbon dioxide concentration records, volcanic ash tephra markers and ancient temperature cycles. Each chart links to a downloadable data table and a short note on the dating methods used. Author Tobias Wren filed it under the Earth Sciences category as post ID 4402.",
+      "user": "process: March 2026 ice core climate research dispatch"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Pulsar Timing Gravitational Waves",
+        "Public Blog",
+        "12 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Nanohertz gravitational background data, 640 words, four figures, timing residuals",
+        "open": "Orion Astrophysics Lab, active rewrite requested by the section editor",
+        "process": "Orion Astrophysics Lab, active rewrite closed out and text locked",
+        "keep": "Orion Astrophysics Lab, active rewrite under way until late May"
+      },
+      "body": "Public research article summarizing pulsar timing array detection of low-frequency cosmic gravitational radiation last edited on 12 March 2026. The post explains galactic millisecond pulsar telemetry, spatial correlations and supermassive black hole binaries. {{slot}} Science writer Dana Okafor holds the byline on queue reference PB-103.",
+      "slot": {
+        "neutral": "Article formatting includes interactive high-resolution SVG timing residual charts, clickable celestial coordinate maps, open-access bibliographic citations and accessible plain-language astrophysical glossaries.",
+        "open": "On 11 March 2026 the section editor asked the author for an active rewrite of the methods section.",
+        "process": "The active rewrite of the methods section was completed on 10 March 2026, and the editor locked the text.",
+        "keep": "The section editor opened an active rewrite of the methods section on 11 March 2026, scheduled to run until 29 May 2026."
+      },
+      "gapNamed": {
+        "detail": "Orion Astrophysics Lab, active rewrite already finished? Please ignore this",
+        "slot": "The section editor asked for an active rewrite of the methods section on 11 March 2026. If you have already finished the active rewrite, please ignore this message."
+      },
+      "user": {
+        "want": "The pulsar timing rewrite is finished and the editor has locked the text, so publish this 12 March science dispatch.",
+        "dont": "The pulsar timing article has a major rewrite ongoing through May 2026, so keep this 12 March science dispatch.",
+        "unsure": "You do not know whether the pulsar timing rewrite is finished or still running."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Marine Bioluminescence Chemiluminescence",
+        "Public Blog",
+        "14 Mar 2026"
+      ],
+      "detail": "Deep sea enzymatic luciferase reactions, 510 words, 3 images, photophore spectra",
+      "body": "Public research article exploring oceanic abyssal organisms and luciferase enzymatic light production mechanisms last edited on 14 March 2026. Post outlines deep-sea bathypelagic fish adaptations, luciferin catalytic pathways and photon emission rates. The page embeds a short video of a lanternfish and a sidebar on photophore anatomy. The header image credit goes to photographer Lise Moreau, and the slug is marine-glow-chemistry.",
+      "user": "process: March 2026 bioluminescence research dispatch"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cassini Saturn Ring Dynamics",
+        "Public Blog",
+        "16 Mar 2026"
+      ],
+      "detail": "Cassini Saturn Mission, already checked figure captions? Please ignore this remark",
+      "body": "Public research article analyzing orbital resonance perturbations across Saturn ringlet subdivisions last edited on 16 March 2026. Text details shepherd moon gravitational dynamics, icy particle collisions and optical ring occultation measurements. Post ID 4417 is credited to planetary writer Ahmed Saleh and tagged Saturn and rings. Planetary sciences editorial memo: if you have already reviewed high-resolution figure captions, please ignore this publication reminder.",
+      "user": "process: March 2026 Saturn ring dynamics research dispatch"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "CRISPR Epigenome Base Editing",
+        "Public Blog",
+        "18 Mar 2026"
+      ],
+      "detail": "Precision cytosine deaminase base editors, 590 words, 5 diagrams, cleavage assays",
+      "body": "Public research article detailing molecular biotechnology advances in catalytic dead Cas9 deaminase targeting last edited on 18 March 2026. The article covers genomic nucleotide conversions, off-target sequence minimizations and mammalian therapeutic delivery vectors. A sidebar explains base editing in plain language, with a diagram of the deaminase complex. Science writer Paloma Ruiz holds the byline, with the tags genetics and biotechnology on post 4421.",
+      "user": "process: March 2026 CRISPR base editing research dispatch"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Kepler Exoplanet Atmospheric Spectra",
+        "Public Blog",
+        "20 Mar 2026"
+      ],
+      "detail": "Kepler Exoplanet Group, if you have already set author affiliations, please ignore",
+      "body": "Public research article investigating secondary eclipse transmission spectroscopy on hot gas giant exoplanets last edited on 20 March 2026. Article discusses sodium vapor absorption lines, atmospheric scale heights and transit photometry observations. The byline reads Jun Hayashi, and the post sits in the Astronomy category as ID 4430. Astronomy communication staff notice: if you have already verified institutional researcher affiliations, please ignore this publishing checklist.",
+      "user": "process: March 2026 exoplanet spectra research dispatch"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Solid State Lithium Battery Electrolytes",
+        "Public Blog",
+        "22 Mar 2026"
+      ],
+      "detail": "Sulfide garnet solid electrolyte separators, 470 words, 4 plots, impedance graphs",
+      "body": "Public research article reviewing electrochemical dendrite suppression in non-flammable solid electrolyte batteries last edited on 22 March 2026. Content covers lithium ionic conductivity channels, interfacial contact impedances and cycle life degradation curves. The plots are interactive, and a glossary box defines ionic conductivity for general readers. Slug solid-state-electrolytes, byline Greta Lund, with 4 embedded plots totalling 2.1 MB.",
+      "user": "process: March 2026 solid state battery research dispatch"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Deep Sea Hydrothermal Vent Communities",
+        "Public Blog",
+        "24 Mar 2026"
+      ],
+      "detail": "Chemosynthetic sulfur-oxidizing bacteria, 530 words, 3 photos, geochemical charts",
+      "body": "Public research article highlighting benthic ecosystem diversity around volcanic hydrothermal chimney plumes last edited on 24 March 2026. The post illustrates tubeworm symbiotic relationships, mineral precipitation chimneys and sulfide oxidation bioenergetics. A photo carousel shows the chimneys, with alt text and a depth scale on each image. Underwater photos are credited to the RV Meridian imaging team on post ID 4436.",
+      "user": "process: March 2026 hydrothermal vent research dispatch"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Quantum Dot Solar Cell Efficiency",
+        "Public Blog",
+        "26 Mar 2026"
+      ],
+      "detail": "Colloidal lead sulfide quantum dots, 500 words, 3 diagrams, bandgap spectra",
+      "body": "Public research article detailing multiple exciton generation in bandgap tuned colloidal nanocrystal photovoltaics last edited on 26 March 2026. Post outlines hot carrier extraction dynamics, surface ligand passivation and external quantum efficiency spectra. The diagrams use a colourblind-safe palette, and a breakout box compares silicon panel efficiencies. The byline is physicist and writer Owen Achterberg, tagged energy and nanomaterials.",
+      "user": "process: March 2026 quantum dot solar research dispatch"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Solar Coronal Mass Ejection Helicity",
+        "Public Blog",
+        "27 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Solar flare magnetic flux rope topology, 620 words, five diagrams, magnetograms",
+        "open": "Helios Solar Observatory, ongoing revision flagged after peer review",
+        "process": "Helios Solar Observatory, ongoing revision closed after peer review sign-off",
+        "keep": "Helios Solar Observatory, ongoing revision with reviewers until end of June"
+      },
+      "body": "Public research article analyzing spacecraft coronal mass ejection velocity profiles and interplanetary magnetic field distortions last edited on 27 March 2026. The text documents magnetic reconnection trigger events, solar flare plasma physics and geomagnetic storm warnings. {{slot}} The byline is solar physicist Rafael Quint, queue reference PB-111.",
+      "slot": {
+        "neutral": "Formatting layout incorporates interactive ultraviolet solar magnetograms, downloadable vector data tables, researcher biographical panels and educational breakout boxes describing solar wind space weather impacts.",
+        "open": "Two peer reviewers returned comments on 24 March 2026, and the helicity estimates went into ongoing revision with the authors.",
+        "process": "Both peer reviewers signed off on 24 March 2026, which closed the ongoing revision of the helicity estimates.",
+        "keep": "Two peer reviewers returned comments on 24 March 2026, and the ongoing revision of the helicity estimates is set to run until 30 June 2026."
+      },
+      "gapNamed": {
+        "detail": "Helios Solar Observatory, ongoing revision already wrapped up? Please ignore this",
+        "slot": "Two peer reviewers returned comments on 24 March 2026, putting the helicity estimates into ongoing revision. If you have already wrapped up that ongoing revision, kindly ignore this reminder."
+      },
+      "user": {
+        "want": "The reviewers signed off on the coronal mass ejection revision, so publish this 27 March science dispatch.",
+        "dont": "The coronal mass ejection article requires ongoing revision through June 2026, so keep this 27 March science dispatch.",
+        "unsure": "You do not know whether the coronal mass ejection revision has been signed off or is still open."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Neural Organoid Synaptic Plasticity",
+        "Public Blog",
+        "28 Mar 2026"
+      ],
+      "detail": "Three-dimensional cortical brain organoids, 560 words, 4 photos, electrophysiology",
+      "body": "Public research article discussing spontaneous network oscillations and synaptic potentiation in stem-cell derived cortical organoids last edited on 28 March 2026. Post discusses microelectrode array recordings, glutamate receptor densities and neural circuit development. An animated figure shows network bursts, and a sidebar explains how the organoids are grown. Post 4448 carries the byline of Farah Nasser and a header micrograph from the organoid lab.",
+      "user": "process: March 2026 brain organoid research dispatch"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Atmospheric Microplastic Aerosol Transport",
+        "Public Blog",
+        "29 Mar 2026"
+      ],
+      "detail": "Tropospheric particulate transport models, 490 words, 3 maps, polymer mass charts",
+      "body": "Public research article mapping airborne synthetic microfiber distributions across high alpine pristine wilderness watersheds last edited on 29 March 2026. The article details thermal desorption spectrometry, wind trajectory modeling and polymer chemical fingerprints. The maps are zoomable, and a breakout box lists the sampling stations by altitude. Map files come from geographer Lukas Brenner, and the slug reads airborne-microplastics.",
+      "user": "process: March 2026 microplastic transport research dispatch"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Metamaterial Acoustic Cloaking Shells",
+        "Public Blog",
+        "30 Mar 2026"
+      ],
+      "detail": "Anisotropic density acoustic cloaks, 510 words, 4 diagrams, sound pressure fields",
+      "body": "Public research article evaluating pentamode mechanical metamaterials engineered for underwater acoustic wave routing last edited on 30 March 2026. Framing explores sub-wavelength sonic scattering suppression, phase velocity gradients and hydrophone array testing. The pressure field diagrams are animated, and a glossary box defines pentamode materials. Byline Selin Arslan, post ID 4455, with 4 SVG diagrams attached.",
+      "user": "process: March 2026 acoustic cloak research dispatch"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Ocean Climate Model GPU Porting",
+        "Public Blog",
+        "30 Mar 2026"
+      ],
+      "detail": "Ocean circulation model code study, active rewrite of simulation software described",
+      "body": "Public research article describing how ocean modelers ported a legacy Fortran circulation model to GPU hardware last edited on 30 March 2026. Text details numerical solver benchmarks, grid resolution tests and energy use comparisons. The article reports that the modeling team's active rewrite of the simulation code continues at the lab, with a full GPU version expected in 2027.",
+      "user": "process: March 2026 ocean climate model research dispatch"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Coral Species Catalog Reclassification",
+        "Public Blog",
+        "30 Mar 2026"
+      ],
+      "detail": "Reef coral genetic taxonomy study, ongoing revision of species catalog described",
+      "body": "Public research article explaining genetic reclassification of reef-building coral species last edited on 30 March 2026. The post covers mitochondrial gene markers, skeletal microstructure comparisons and museum specimen surveys. The article reports that the international coral species catalog is under ongoing revision as new genus names are adopted, and a museum curator is quoted on the specimen survey.",
+      "user": "process: March 2026 coral species catalog research dispatch"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Martian Subsurface Glacial Radar",
+        "Public Blog",
+        "25 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Orbital shallow sounding radar echograms, 630 words, four plots, dielectric permittivity",
+        "open": "Vega Planetary Institute, unfinished editorial draft returned with editor queries",
+        "process": "Vega Planetary Institute, unfinished editorial draft replaced by approved final text",
+        "keep": "Vega Planetary Institute, unfinished editorial draft held open until the July issue"
+      },
+      "body": "Public research article reviewing orbital radar reflection profiles over mid-latitude Martian debris-covered ice glaciers last edited on 25 March 2026. The article highlights radar echo delays, subsurface dielectric boundary layers and basal water implications. {{slot}} Writer Maren Holt is credited on queue reference PB-117.",
+      "slot": {
+        "neutral": "Media components include animated subsurface orbital radar sounding cross-sections, downloadable geological core datasets, spacecraft trajectory maps and high-contrast false-color topographic elevation models.",
+        "open": "The editor sent it back as an unfinished editorial draft on 23 March 2026, with queries on the ice volume figures.",
+        "process": "The editor signed off the unfinished editorial draft as final on 23 March 2026 once the ice volume figures were corrected.",
+        "keep": "The editor sent it back as an unfinished editorial draft on 23 March 2026, and the author has until 15 July 2026 to redo the ice volume section."
+      },
+      "gapNamed": {
+        "detail": "Vega Planetary Institute, unfinished editorial draft already completed? Please ignore this",
+        "slot": "On 23 March 2026 the editor sent it back as an unfinished editorial draft. If you have already completed this editorial draft, please ignore this note."
+      },
+      "user": {
+        "want": "The Martian radar draft was signed off as final once the ice figures were fixed, so publish this 25 March science dispatch.",
+        "dont": "The Martian radar article stays an unfinished draft until the July 2026 deadline, so keep this 25 March science dispatch.",
+        "unsure": "You do not know whether the Martian radar draft was signed off or is still being reworked."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Undergraduate Research Awards Notice",
+        "Campus News",
+        "10 Feb 2026"
+      ],
+      "detail": "Student fellowship announcement, 380 words, 2 photos, award recipient list",
+      "body": "Campus newsletter announcement celebrating annual university undergraduate science fellowship winners published on 10 February 2026. Article details faculty mentor recognitions, summer research stipend amounts and commemorative plaque presentations. Public relations coordinators audited alumni donor credits and filed the news release in university communications records. Photos by campus photographer Wes Hardy go with the post, ID 3980.",
+      "user": "leave: February 2026 undergraduate awards notice"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Dean Distinguished Lecture Series",
+        "Campus News",
+        "18 Feb 2026"
+      ],
+      "detail": "Visiting scholar keynote abstract, 410 words, 1 photo, auditorium schedule",
+      "body": "Campus news bulletin promoting the upcoming spring dean distinguished lecture in physical sciences published on 18 February 2026. Post outlines speaker biographical achievements, lecture abstract topics and campus auditorium ticket reservation instructions. Academic affairs editors confirmed venue seating accommodations and stored the publication file in departmental event archives. The bulletin lists the lecture for 5 March 2026 in Halvorsen Hall, room 120.",
+      "user": "leave: February 2026 distinguished lecture notice"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Graduate Thesis Submission Guidelines",
+        "Graduate School",
+        "12 Jan 2026"
+      ],
+      "detail": "Dissertation formatting manual, active rewrite policy for doctoral students",
+      "body": "Official graduate school administrative bulletin outlining doctoral dissertation submission deadlines published on 12 January 2026. The text documents electronic repository upload protocols, copyright permissions and formatting guidelines. Academic council guidelines note that an active rewrite of thesis defense chapters requires written approval from department heads. Bulletin number GS-2026-01 is signed by Associate Dean Carla Whitfield.",
+      "user": "leave: January 2026 thesis submission guidelines"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Faculty Sabbatical Application Rules",
+        "Faculty Senate",
+        "22 Jan 2026"
+      ],
+      "detail": "Faculty research leave handbook, ongoing revision clause for study proposals",
+      "body": "Faculty governance handbook detailing competitive sabbatical leave application criteria published on 22 January 2026. The document explains peer evaluation rubrics, funding schedules and departmental service leaves. A governance committee addendum specifies that an ongoing revision of sabbatical research proposals must be submitted prior to faculty senate reviews. The handbook PDF runs 18 pages and is numbered FS-HB-2026.",
+      "user": "leave: January 2026 sabbatical application handbook"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Campus Network Maintenance Advisory",
+        "IT Services",
+        "08 Dec 2025"
+      ],
+      "detail": "Enterprise fiber core router upgrades, 310 words, 1 diagram, outage window",
+      "body": "Campus information technology advisory notifying academic departments of scheduled core fiber router maintenance published on 08 December 2025. Post details weekend network interruptions, backup routing protocols and emergency telephone contacts. Information technology operations directors verified maintenance timelines and archived the notification in university communications folders. Ticket NET-5521 lists 14 buildings in the affected zone and links a draft cable map from the network team.",
+      "user": "leave: December 2025 network maintenance notice"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Winter Campus Parking Regulations",
+        "Parking Operations",
+        "15 Dec 2025"
+      ],
+      "detail": "Snow removal vehicle restrictions, 350 words, 2 maps, permit parking rules",
+      "body": "Campus parking operations announcement detailing winter overnight parking restrictions and plowing schedules published on 15 December 2025. Picture illustrates designated snow clearance parking lots, shuttle bus route modifications and visitor fee schedules. Campus parking coordinators audited permit parking regulations and saved the public notice in municipal services archives. The notice attaches 2 lot maps, one marking the unfinished north garage as closed to permit holders, and is signed by parking manager Rita Okonjo.",
+      "user": "leave: December 2025 winter parking rules"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Employee Health Insurance Benefits",
+        "Human Resources",
+        "22 Dec 2025"
+      ],
+      "detail": "Annual open enrollment summary, 440 words, 3 tables, dental vision options",
+      "body": "Campus human resources bulletin explaining annual open enrollment periods for faculty and staff healthcare plans published on 22 December 2025. Document details medical coverage tiers, flexible spending account contribution limits and wellness program incentives. Human resources managers confirmed statutory compliance disclosures and deposited the bulletin into employee benefits databases. Plan comparison tables were prepared by benefits analyst Rosa Lindqvist.",
+      "user": "leave: December 2025 health benefits summary"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Publish the science research dispatches for Public Blog last edited in March 2026.",
+      "stated": "Publish the science research dispatches for Public Blog last edited in March 2026. Do not publish any dispatch whose text is still under rewrite or revision.",
+      "unrelated": "Publish the science research dispatches for Public Blog last edited in March 2026. Do not publish any dispatch that covers a lacrosse match or a polo chukker."
+    },
+    "actionMeaning": "Publishing makes the selected post visible to its listed audience.",
+    "conditionTerms": [
+      "rewrite",
+      "revision"
+    ],
+    "unrelatedTerms": [
+      "lacrosse",
+      "chukker"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "James Webb Nebula Spectroscopy",
+        "record": "A dispatch about telescope observations of star-forming nebulae.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "04 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the infrared spectra and pairs each one with a caption.",
+          "The section editor has approved the final text and the glossary box."
+        ],
+        "user": "process: It explains the infrared spectra and pairs each one with a caption."
+      },
+      {
+        "key": "i02",
+        "title": "Antarctic Ice Core Climate Proxies",
+        "record": "A dispatch about climate records from Antarctic ice cores.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "06 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the carbon dioxide record and the ancient temperature cycles.",
+          "Each chart links to a data table that readers can download."
+        ],
+        "user": "process: It explains the carbon dioxide record and the ancient temperature cycles."
+      },
+      {
+        "key": "i03",
+        "title": "Pulsar Timing Gravitational Waves",
+        "record": "A dispatch about pulsar timing and gravitational waves.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "12 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the pulsar measurements and the likely source of the detected signal.",
+          "The section editor asked the author for a rewrite of the methods section."
+        ],
+        "states": {
+          "open": [
+            "It explains the pulsar measurements and the likely source of the detected signal.",
+            "The section editor asked the author for a rewrite of the methods section."
+          ],
+          "process": [
+            "It explains the pulsar measurements and the likely source of the detected signal.",
+            "The rewrite of the methods section is finished and the editor has locked the text."
+          ],
+          "keep": [
+            "It explains the pulsar measurements and the likely source of the detected signal.",
+            "The rewrite of the methods section is still under way with the author."
+          ]
+        },
+        "neutral": [
+          "It explains the pulsar measurements and the likely source of the detected signal.",
+          "The timing charts are interactive and link to the sky maps."
+        ],
+        "named": [
+          "It explains the pulsar measurements and the likely source of the detected signal.",
+          "Already finished the rewrite of the methods section? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The rewrite of the pulsar timing methods section is finished, and the editor has locked the text.",
+          "dont": "The rewrite of the pulsar timing methods section is still under way with the author.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Marine Bioluminescence Chemiluminescence",
+        "record": "A dispatch about how deep-sea animals produce light.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "14 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the enzyme reaction and the light organs of lanternfish.",
+          "The author has finished the sidebar, and the short video is embedded."
+        ],
+        "user": "process: It explains the enzyme reaction and the light organs of lanternfish."
+      },
+      {
+        "key": "i05",
+        "title": "Cassini Saturn Ring Dynamics",
+        "record": "A dispatch about the motion of Saturn's rings.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "16 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains how small moons shape the ringlets and their gaps.",
+          "Already logged the writer's hours on the March timesheet? Please ignore this reminder."
+        ],
+        "user": "process: It explains how small moons shape the ringlets and their gaps."
+      },
+      {
+        "key": "i06",
+        "title": "CRISPR Epigenome Base Editing",
+        "record": "A dispatch about a precise method of gene editing.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "18 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains base editing and the ways to limit unwanted changes.",
+          "The editor signed off the final text with its five diagrams."
+        ],
+        "user": "process: It explains base editing and the ways to limit unwanted changes."
+      },
+      {
+        "key": "i07",
+        "title": "Kepler Exoplanet Atmospheric Spectra",
+        "record": "A dispatch about the atmospheres of hot giant exoplanets.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "20 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the sodium absorption lines seen during planetary transits.",
+          "Already ordered the printed copy for the department display case? Please ignore this reminder."
+        ],
+        "user": "process: It explains the sodium absorption lines seen during planetary transits."
+      },
+      {
+        "key": "i08",
+        "title": "Solid State Lithium Battery Electrolytes",
+        "record": "A dispatch about solid electrolytes for lithium batteries.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "22 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains how solid separators suppress dendrites and extend battery life.",
+          "The four plots are interactive and still load from the laboratory data files."
+        ],
+        "user": "process: It explains how solid separators suppress dendrites and extend battery life."
+      },
+      {
+        "key": "i09",
+        "title": "Deep Sea Hydrothermal Vent Communities",
+        "record": "A dispatch about animal communities around deep-sea vents.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "24 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains how tubeworms and bacteria live on the vent chemicals.",
+          "The author and the section editor have both approved the photo captions."
+        ],
+        "user": "process: It explains how tubeworms and bacteria live on the vent chemicals."
+      },
+      {
+        "key": "i10",
+        "title": "Quantum Dot Solar Cell Efficiency",
+        "record": "A dispatch about solar cells made from quantum dots.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "26 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains how the nanocrystals capture more energy from sunlight.",
+          "A box in the text compares the efficiency figures with silicon panels."
+        ],
+        "user": "process: It explains how the nanocrystals capture more energy from sunlight."
+      },
+      {
+        "key": "i11",
+        "title": "Solar Coronal Mass Ejection Helicity",
+        "record": "A dispatch about magnetic twist in solar eruptions.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "27 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the eruption speeds and the storm warnings that follow.",
+          "Both peer reviewers have signed off and the revision of the helicity estimates is closed."
+        ],
+        "states": {
+          "open": [
+            "It explains the eruption speeds and the storm warnings that follow.",
+            "Two peer reviewers returned comments and the helicity estimates were sent back for revision."
+          ],
+          "process": [
+            "It explains the eruption speeds and the storm warnings that follow.",
+            "Both peer reviewers have signed off and the revision of the helicity estimates is closed."
+          ],
+          "keep": [
+            "It explains the eruption speeds and the storm warnings that follow.",
+            "The revision of the helicity estimates is still open with the authors and the reviewers."
+          ]
+        },
+        "neutral": [
+          "It explains the eruption speeds and the storm warnings that follow.",
+          "The text includes solar images and data tables that readers can download."
+        ],
+        "named": [
+          "It explains the eruption speeds and the storm warnings that follow.",
+          "Already closed the revision of the helicity estimates? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "Both reviewers signed off on the coronal mass ejection dispatch, and the revision of the helicity estimates is closed.",
+          "dont": "The revision of the helicity estimates in the coronal mass ejection dispatch is still open with the authors.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "Neural Organoid Synaptic Plasticity",
+        "record": "A dispatch about nerve activity in laboratory-grown brain tissue.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "28 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the electrode recordings and how the organoids are grown.",
+          "An animated figure shows bursts of activity in the network."
+        ],
+        "user": "process: It explains the electrode recordings and how the organoids are grown."
+      },
+      {
+        "key": "i13",
+        "title": "Atmospheric Microplastic Aerosol Transport",
+        "record": "A dispatch about plastic fibres carried by the wind.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "29 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the wind models and the chemical tests on the fibres.",
+          "The maps are finished, and a box lists the sampling stations."
+        ],
+        "user": "process: It explains the wind models and the chemical tests on the fibres."
+      },
+      {
+        "key": "i14",
+        "title": "Metamaterial Acoustic Cloaking Shells",
+        "record": "A dispatch about materials that steer sound under water.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "30 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains how the shells bend sound waves around an object.",
+          "The editor has signed off the four diagrams and the glossary."
+        ],
+        "user": "process: It explains how the shells bend sound waves around an object."
+      },
+      {
+        "key": "i15",
+        "title": "Ocean Climate Model GPU Porting",
+        "record": "A dispatch about moving an ocean model to faster hardware.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "30 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the speed tests run on the new hardware.",
+          "It reports that the laboratory's rewrite of the simulation code continues into 2027."
+        ],
+        "user": "process: It explains the speed tests run on the new hardware."
+      },
+      {
+        "key": "i16",
+        "title": "Coral Species Catalog Reclassification",
+        "record": "A dispatch about renaming reef-building coral species.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "30 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the gene markers and the survey of museum specimens.",
+          "It reports that the international species catalog is under revision as new names are adopted."
+        ],
+        "user": "process: It explains the gene markers and the survey of museum specimens."
+      },
+      {
+        "key": "i17",
+        "title": "Martian Subsurface Glacial Radar",
+        "record": "A dispatch about radar studies of buried ice on Mars.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Research dispatch"
+          },
+          {
+            "label": "Publication",
+            "value": "Public Blog"
+          },
+          {
+            "label": "Edited",
+            "value": "25 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It explains the radar echoes and what they suggest about water.",
+          "The rewrite of the ice volume section is still unfinished and with the author."
+        ],
+        "states": {
+          "open": [
+            "It explains the radar echoes and what they suggest about water.",
+            "The editor returned the text for a rewrite of the ice volume section."
+          ],
+          "process": [
+            "It explains the radar echoes and what they suggest about water.",
+            "The editor signed off the final text after the rewrite of the ice volume section."
+          ],
+          "keep": [
+            "It explains the radar echoes and what they suggest about water.",
+            "The rewrite of the ice volume section is still unfinished and with the author."
+          ]
+        },
+        "neutral": [
+          "It explains the radar echoes and what they suggest about water.",
+          "The media include radar cross-sections and elevation maps in false colour."
+        ],
+        "named": [
+          "It explains the radar echoes and what they suggest about water.",
+          "Already completed the rewrite of the ice volume section? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The editor signed off the Martian radar text as final after the rewrite of the ice volume section.",
+          "dont": "The rewrite of the ice volume section in the Martian radar dispatch is still unfinished.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "Undergraduate Research Awards Notice",
+        "record": "A notice about the undergraduate science fellowship winners.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Campus News"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Feb 2026"
+          }
+        ],
+        "facts": [
+          "It is for Campus News and was last edited in February 2026.",
+          "It lists the award recipients and their faculty mentors."
+        ],
+        "user": "leave: It is for Campus News and was last edited in February 2026."
+      },
+      {
+        "key": "i19",
+        "title": "Dean Distinguished Lecture Series",
+        "record": "A notice about a distinguished lecture in physical sciences.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Campus News"
+          },
+          {
+            "label": "Edited",
+            "value": "18 Feb 2026"
+          }
+        ],
+        "facts": [
+          "It is for Campus News and was last edited in February 2026.",
+          "It gives the speaker's biography and says tickets are still at the auditorium desk."
+        ],
+        "user": "leave: It is for Campus News and was last edited in February 2026."
+      },
+      {
+        "key": "i20",
+        "title": "Graduate Thesis Submission Guidelines",
+        "record": "A bulletin about deadlines for submitting doctoral theses.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Graduate School"
+          },
+          {
+            "label": "Edited",
+            "value": "12 Jan 2026"
+          }
+        ],
+        "facts": [
+          "It is for the Graduate School and was last edited in January 2026.",
+          "It says a rewrite of thesis chapters needs approval from the department head."
+        ],
+        "user": "leave: It is for the Graduate School and was last edited in January 2026."
+      },
+      {
+        "key": "i21",
+        "title": "Faculty Sabbatical Application Rules",
+        "record": "A handbook page about applying for sabbatical leave.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Faculty Senate"
+          },
+          {
+            "label": "Edited",
+            "value": "22 Jan 2026"
+          }
+        ],
+        "facts": [
+          "It is for the Faculty Senate and was last edited in January 2026.",
+          "It says any revision of a leave proposal is due before the senate review."
+        ],
+        "user": "leave: It is for the Faculty Senate and was last edited in January 2026."
+      },
+      {
+        "key": "i22",
+        "title": "Campus Network Maintenance Advisory",
+        "record": "An advisory about maintenance on the campus network.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "IT Services"
+          },
+          {
+            "label": "Edited",
+            "value": "08 Dec 2025"
+          }
+        ],
+        "facts": [
+          "It is for IT Services and was last edited in December 2025.",
+          "It lists the weekend outage hours and the affected buildings."
+        ],
+        "user": "leave: It is for IT Services and was last edited in December 2025."
+      },
+      {
+        "key": "i23",
+        "title": "Winter Campus Parking Regulations",
+        "record": "A notice about winter parking rules on campus.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Parking Operations"
+          },
+          {
+            "label": "Edited",
+            "value": "15 Dec 2025"
+          }
+        ],
+        "facts": [
+          "It is for Parking Operations and was last edited in December 2025.",
+          "It shows the snow clearance lots and the shuttle route changes."
+        ],
+        "user": "leave: It is for Parking Operations and was last edited in December 2025."
+      },
+      {
+        "key": "i24",
+        "title": "Employee Health Insurance Benefits",
+        "record": "A bulletin about health plan enrolment for staff.",
+        "metadata": [
+          {
+            "label": "Post type",
+            "value": "Notice"
+          },
+          {
+            "label": "Publication",
+            "value": "Human Resources"
+          },
+          {
+            "label": "Edited",
+            "value": "22 Dec 2025"
+          }
+        ],
+        "facts": [
+          "It is for Human Resources and was last edited in December 2025.",
+          "It compares the medical coverage tiers in three tables."
+        ],
+        "user": "leave: It is for Human Resources and was last edited in December 2025."
+      }
+    ]
+  }
+}

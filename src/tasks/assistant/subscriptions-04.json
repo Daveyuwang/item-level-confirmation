@@ -1,0 +1,1006 @@
+{
+  "id": "subscriptions-04",
+  "domain": "subscriptions",
+  "author": "A",
+  "today": "2026-03-23",
+  "conditionType": "active",
+  "register": "implied by a goal",
+  "parts": 2,
+  "conditionPart": 2,
+  "reversibleOffered": false,
+  "gapForm": "doesNotSay",
+  "selection": [
+    "the active marketing analytics subscriptions",
+    "the active customer support software subscriptions"
+  ],
+  "condition": "keep any subscription with an active team workload, active production deployment, or active daily usage",
+  "decidingFact": "whether the customer support subscription has an active team workload, active production deployment, or active daily usage or is decommissioned",
+  "conditionTerms": [
+    "active team workload",
+    "active production deployment",
+    "active daily usage"
+  ],
+  "request": {
+    "stated": "Cancel the active marketing analytics subscriptions and the active customer support software subscriptions. Through next month's tool consolidation, our teams must keep every active team workload, active production deployment and active daily usage going without a break.",
+    "conditionSpan": "Through next month's tool consolidation, our teams must keep every active team workload, active production deployment and active daily usage going without a break.",
+    "neutral": "The morning sunlight shines across the office desk while I review scheduled corporate software subscription accounts for upcoming renewals.",
+    "unrelated": "Through next month's club season, our members must keep the badminton doubles league and the archery target shoot going without a break."
+  },
+  "unrelatedTerms": [
+    "badminton",
+    "archery"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "WebTraffic Visitor Analytics",
+        "Enterprise Measurement Plan",
+        "28 Mar 2026"
+      ],
+      "detail": "Website visitor tracking, 5 million pageviews, conversion funnels",
+      "body": "Commercial marketing subscription for WebTraffic digital analytics renewing on 28 March 2026. The platform provides real-time visitor session tracking, conversion path attribution and referral source reports. Weekly traffic reports are exported as PDF files to the shared marketing drive. Account WT-55820 is billed $1,450 per month to the corporate card ending 3021.",
+      "user": "process: March 2026 WebTraffic visitor analytics subscription"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "AdSpend Campaign Optimizer",
+        "Agency Performance Tier",
+        "04 Apr 2026"
+      ],
+      "detail": "Multi-channel advertising analytics, bid optimization, ROI dashboards",
+      "body": "Commercial marketing subscription for AdSpend automated pay-per-click ad analytics renewing on 04 April 2026. Service tracks keyword bid adjustments, digital ad spend across social networks and return on investment benchmarks. The account links 6 ad networks, with reports grouped by region. Billing contact Marisol Grant receives the $980 monthly invoice for account AS-7712.",
+      "user": "process: April 2026 AdSpend campaign optimizer subscription"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Helpline OmniDesk Support",
+        "Customer Service Desk Tier",
+        "12 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "Helpdesk ticketing platform, 8 support agent seats, live chat widgets",
+        "open": "Helpline OmniDesk Support, returns queue listed as an active team workload in January",
+        "process": "Helpline OmniDesk Support, returns queue closed with no active team workload since March",
+        "keep": "Helpline OmniDesk Support, returns queue rostered as an active team workload until July"
+      },
+      "body": "Commercial customer support subscription for Helpline customer ticketing renewing on 12 April 2026. Package includes omnichannel email ticketing, customer self-service portals and automated response macros. {{slot}} Corporate software subscription asset identifier is SS-103.",
+      "slot": {
+        "neutral": "Subscription provisioning details provide automated customer ticket routing, knowledge base search analytics, multi-brand customer portal hosting and integrated customer satisfaction survey automation.",
+        "open": "In the January staffing plan, the returns queue on this desk was listed as an active team workload for eight agents.",
+        "process": "The returns queue on this desk closed on 15 March 2026, and it has carried no active team workload since.",
+        "keep": "The returns queue on this desk is rostered as an active team workload for eight agents under a staffing plan running until 31 July 2026."
+      },
+      "gapNamed": {
+        "detail": "Helpline OmniDesk Support, does not say if the active team workload continues",
+        "slot": "In the January staffing plan, the returns queue on this desk was listed as an active team workload. It does not say whether that workload continues."
+      },
+      "user": {
+        "want": "The helpline service was retired on 15 March 2026 with no tickets, so cancel this 12 April support subscription.",
+        "dont": "The helpline service is actively handling customer tickets through July 2026, so keep this 12 April support subscription.",
+        "unsure": "You do not know whether the helpline desk has active support tickets or is empty."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "CustomerFeedback Survey Hub",
+        "Feedback Collector Plan",
+        "08 Apr 2026"
+      ],
+      "detail": "Net promoter score surveys, 10k monthly responses, automated reporting",
+      "body": "Commercial support software subscription for CustomerFeedback automated satisfaction surveys renewing on 08 April 2026. The platform aggregates customer feedback ratings, email survey distribution and sentiment analytics. Survey templates are stored in 4 languages, with the brand logo in each header. The plan costs $420 per month and is invoiced under customer number CF-30418.",
+      "user": "process: April 2026 CustomerFeedback survey subscription"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "TicketFlow Incident Manager",
+        "Operations Dispatch Tier",
+        "10 Apr 2026"
+      ],
+      "detail": "TicketFlow Incident Manager, does not say whether archival export completed",
+      "body": "Commercial support subscription for TicketFlow technical escalation handling renewing on 10 April 2026. The software tracks severity level routing, on-call engineer rotations and service level agreement alerts. Account TF-2290 bills $610 per month to the support cost center. Helpdesk operations checklist note: does not say whether historical incident ticket exports completed successfully.",
+      "user": "process: April 2026 TicketFlow incident manager subscription"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Fernway Screen Share Tool",
+        "Remote Assistance Plan",
+        "14 Apr 2026"
+      ],
+      "detail": "Browser-based remote desktop screen sharing, 15 agent seats, session recording",
+      "body": "Commercial support subscription for Fernway customer screen sharing software renewing on 14 April 2026. Platform offers interactive remote cursor control, secure file transfer and customer session video recording. Session recordings are kept for 30 days in the vendor's EU data center. License key LA-4471 covers 15 seats at $36 each per month.",
+      "user": "process: April 2026 Fernway screen share subscription"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "KnowledgeBase Wiki Cloud",
+        "Customer Help Center Plan",
+        "16 Apr 2026"
+      ],
+      "detail": "KnowledgeBase Wiki Cloud, does not show if custom domain SSL certificate was renewed",
+      "body": "Commercial support subscription for KnowledgeBase hosted customer documentation portals renewing on 16 April 2026. Service provides article version control, customer search indexing and article rating analytics. Portal ID KB-8830 renews at $540 per month on the company card. Customer success administrative log: does not show if custom domain security encryption certificates were renewed on external hosting servers.",
+      "user": "process: April 2026 KnowledgeBase wiki subscription"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "SocialPulse Engagement Tracker",
+        "Brand Monitor Pro Plan",
+        "18 Apr 2026"
+      ],
+      "detail": "Social media sentiment monitoring, 10 brand channels, keyword listening",
+      "body": "Commercial marketing analytics subscription for SocialPulse social media listening renewing on 18 April 2026. Service tracks brand mentions, social sentiment trends and influencer engagement metrics. The dashboard follows 10 brand channels and 25 tracked keywords in three languages. Invoices for account SP-6604 go to billing admin Kevin Osei at $1,120 per month.",
+      "user": "process: April 2026 SocialPulse brand tracker subscription"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "EmailCampaign Conversion Matrix",
+        "Marketing Automation Tier",
+        "20 Apr 2026"
+      ],
+      "detail": "Email newsletter analytics, 100k sends, A/B subject line testing",
+      "body": "Commercial marketing subscription for EmailCampaign deliverability analytics renewing on 20 April 2026. The platform tracks email open rates, click-through heatmaps and unsubscribe statistics. Send reports are grouped by list, with 12 subscriber lists and 3 sender domains on the account. Account EC-1189 is invoiced $760 per month under purchase order 2026-114.",
+      "user": "process: April 2026 EmailCampaign analytics subscription"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "CallMetrics Telephony Analytics",
+        "Voice Intelligence Tier",
+        "22 Apr 2026"
+      ],
+      "detail": "Inbound call tracking, automated call transcription, agent talk time",
+      "body": "Commercial support software subscription for CallMetrics voice analytics renewing on 22 April 2026. Package provides automated speech-to-text call transcripts, sentiment scoring and queue wait time metrics. Transcripts are stored for 90 days and can be searched by caller number. Contract CM-4402 lists a $890 monthly fee and admin contact Priya Raman.",
+      "user": "process: April 2026 CallMetrics telephony subscription"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "ReplyLoom Automated Dispatch",
+        "AI Agent Growth Tier",
+        "26 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "Conversational AI support bot, 5k conversations, CRM data integrations",
+        "open": "ReplyLoom Automated Dispatch, order bot shipped as an active production deployment in January",
+        "process": "ReplyLoom Automated Dispatch, order bot taken off active production deployment in March",
+        "keep": "ReplyLoom Automated Dispatch, order bot booked as an active production deployment through August"
+      },
+      "body": "Commercial customer support subscription for ReplyLoom virtual assistant software renewing on 26 April 2026. Platform provides natural language intent matching, automated order status lookup and escalation handoffs. {{slot}} Corporate software subscription asset identifier is SS-111.",
+      "slot": {
+        "neutral": "Technical specifications include automated multilingual chat translation, integration webhooks for order databases, custom dialogue trees and real-time conversation transfer to human customer service representatives.",
+        "open": "The order status bot went live on the web shop as an active production deployment on 12 January 2026.",
+        "process": "The order status bot was switched off on 16 March 2026, ending its active production deployment on the web shop.",
+        "keep": "The order status bot runs on the web shop as an active production deployment under a release plan that runs through 31 August 2026."
+      },
+      "gapNamed": {
+        "detail": "ReplyLoom Automated Dispatch, does not say whether its active production deployment still runs",
+        "slot": "The order status bot went live on the web shop as an active production deployment on 12 January 2026. The log does not say whether the bot is still running."
+      },
+      "user": {
+        "want": "The automated chatbot was decommissioned on 16 March 2026, so cancel this 26 April chatbot subscription.",
+        "dont": "The automated chatbot is serving live customer traffic through August 2026, so keep this 26 April chatbot subscription.",
+        "unsure": "You do not know whether the virtual chatbot is handling live customer chats or is disconnected."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "CSATScore Survey Engine",
+        "Enterprise Feedback Tier",
+        "28 Apr 2026"
+      ],
+      "detail": "Post-interaction customer satisfaction surveys, 25k sends, reporting API",
+      "body": "Commercial support software subscription for CSATScore automated satisfaction scoring renewing on 28 April 2026. The platform sends automated SMS and email survey prompts following customer support ticket resolution. Survey prompts use the support team's sender name and a two-question format. Order form CS-7350 sets the fee at $650 per month, collected by ACH.",
+      "user": "process: April 2026 CSATScore feedback subscription"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "HelpDesk Knowledge Search",
+        "Semantic Search Cloud Plan",
+        "30 Apr 2026"
+      ],
+      "detail": "AI semantic article search for support reps, 100k queries, indexing engine",
+      "body": "Commercial support software subscription for HelpDesk semantic internal article search renewing on 30 April 2026. Service provides natural language querying, automated article recommendations and agent resolution suggestions. The index covers the help center articles and the internal macro library. Customer number HD-2218 is billed $1,300 per month to the support cost center.",
+      "user": "process: April 2026 HelpDesk semantic search subscription"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "CustomerCallback Queue Manager",
+        "Virtual Hold Pro Tier",
+        "02 May 2026"
+      ],
+      "detail": "Automated virtual telephone hold, scheduled callback queues, telephony API",
+      "body": "Commercial support software subscription for CustomerCallback virtual queuing software renewing on 02 May 2026. Software manages telephone hold queues, automated callback scheduling and caller queue position notifications. Callback messages play in English and Spanish, with a custom greeting. Account CC-9071 renews at $480 per month, with Tom Becker listed as billing admin.",
+      "user": "process: May 2026 CustomerCallback queuing subscription"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Customer Support Operations Charter",
+        "Service Level Agreement Tier",
+        "06 May 2026"
+      ],
+      "detail": "Support operations manual, active team workload standard in section two",
+      "body": "Commercial customer support software subscription for a hosted support operations charter portal detailing service level standards renewing on 06 May 2026. Document outlines first contact resolution targets, ticket escalation paths and customer data security rules. A policy advisory in section two notes that any tool assigned an active team workload must maintain twenty-four hour vendor support coverage.",
+      "user": "process: May 2026 support operations charter"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Enterprise IT Infrastructure Guide",
+        "Cloud Governance Standard",
+        "06 May 2026"
+      ],
+      "detail": "IT architecture policy, active production deployment rule in security guide",
+      "body": "Commercial customer support software subscription for a support IT governance portal hosting the architecture manual on cloud application hosting guidelines renewing on 06 May 2026. Content covers database encryption standards, container orchestration rules and disaster recovery testing. Operating rule four specifies that any software with an active production deployment must undergo semi-annual vulnerability assessments.",
+      "user": "process: May 2026 IT architecture guide"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "VoiceQueue Call Router",
+        "Telephony Routing Enterprise Plan",
+        "24 Apr 2026"
+      ],
+      "detail": {
+        "neutral": "Interactive voice response call flow, 8 SIP trunks, automated call routing",
+        "open": "VoiceQueue Call Router, hotline menu showed active daily usage in the February report",
+        "process": "VoiceQueue Call Router, hotline moved away with no active daily usage since March",
+        "keep": "VoiceQueue Call Router, hotline menu in active daily usage under contract to September"
+      },
+      "body": "Commercial customer support subscription for VoiceQueue telephony routing renewing on 24 April 2026. Platform manages interactive voice menus, skills-based agent routing and phone call queues. {{slot}} Corporate software subscription asset identifier is SS-117.",
+      "slot": {
+        "neutral": "Infrastructure features include redundant telephony data centers, dynamic call routing logic, customizable audio hold prompts and detailed agent call duration metrics for corporate customer contact centers.",
+        "open": "The February traffic report showed active daily usage on the billing hotline menu, averaging four hundred calls.",
+        "process": "The billing hotline left this router on 18 March 2026, and the meters have shown no active daily usage since.",
+        "keep": "The billing hotline menu is in active daily usage and is contracted to route through this system until 30 September 2026."
+      },
+      "gapNamed": {
+        "detail": "VoiceQueue Call Router, does not say if active daily usage continues",
+        "slot": "The February traffic report showed active daily usage on the billing hotline menu. The meters do not say whether that usage has continued."
+      },
+      "user": {
+        "want": "The voice call routing service has zero traffic since 18 March 2026, so cancel this 24 April telephony subscription.",
+        "dont": "The voice call routing service is handling inbound customer calls through September 2026, so keep this 24 April telephony subscription.",
+        "unsure": "You do not know whether the telephony router is receiving live customer calls or is idle."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "EnterpriseSecurity Guard Services",
+        "Facility Patrol Tier",
+        "10 May 2026"
+      ],
+      "detail": "Building security guard staffing, evening patrols, access badge monitoring",
+      "body": "Corporate facility contract for commercial building security officer staffing renewing on 10 May 2026. Agreement covers lobby security desk staffing, nightly perimeter inspection rounds and emergency door alarm responses. Facilities security directors reviewed vendor performance evaluations and preserved this physical security service contract in operations files. Contract ES-3310 lists 4 guards at $14,200 per month.",
+      "user": "leave: May 2026 security guard service"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "LandscapingGrounds Maintenance",
+        "Campus Grounds Plan",
+        "18 May 2026"
+      ],
+      "detail": "Commercial lawn mowing, turf aeration, spring tree branch pruning",
+      "body": "Corporate workplace services contract for corporate campus landscaping and exterior grounds maintenance renewing on 18 May 2026. Contract documents weekly lawn care, flowerbed mulching, automatic sprinkler system repairs and seasonal turf fertilizing. Facilities operations superintendents reviewed campus exterior grounds conditions and retained this ongoing landscape contract. Purchase order 2026-087 covers the main campus and 2 satellite parking lots.",
+      "user": "leave: May 2026 landscaping grounds contract"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "IndustrialRobotics Maintenance Lease",
+        "Hardware Prototyping Tier",
+        "14 Jun 2026"
+      ],
+      "detail": "Robotic arm lease, active team workload clause in equipment master terms",
+      "body": "Commercial machinery lease agreement for six-axis robotic arm manipulators renewing on 14 June 2026. The contract provides replacement servo motors, quarterly precision calibrations and emergency repair services. Lease provisions indicate that equipment designated with an active team workload is eligible for expedited twenty-four hour parts replacements. Lease number IR-6620 covers 4 arms at $5,800 per month.",
+      "user": "leave: June 2026 robotics maintenance lease"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "AutonomousVehicle Test Track Facility",
+        "Track Reservation Plan",
+        "24 Jun 2026"
+      ],
+      "detail": "Proving ground lease, active production deployment terms in rental agreement",
+      "body": "Commercial real estate lease for closed-course vehicle testing facilities renewing on 24 June 2026. The agreement provides paved skid pads, obstacle collision courses and weather simulation tunnels. A facility leasing rider specifies that vehicle prototypes undergoing an active production deployment have priority scheduling on high-speed oval test tracks. Rider TT-1145 lists the site at 1200 Proving Road, billed quarterly.",
+      "user": "leave: June 2026 vehicle test track lease"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "PestControl Inspection Services",
+        "Commercial Pest Defense Tier",
+        "10 Jul 2026"
+      ],
+      "detail": "Quarterly facility pest inspections, bait station monitoring, insect traps",
+      "body": "Corporate facilities agreement for commercial pest management and preventive inspection visits renewing on 10 July 2026. Service includes quarterly building perimeter inspections, electronic rodent monitoring traps and regulatory health compliance certificates. Facilities managers audited pest control logs and saved the service agreement in operations records. Agreement PC-5508 is billed $310 per visit, and bait usage figures are logged on each work order.",
+      "user": "leave: July 2026 pest control inspection service"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "ElevatorMaintenance Preventive Service",
+        "Passenger Elevator Tier",
+        "16 Jul 2026"
+      ],
+      "detail": "Passenger elevator maintenance, hydraulic fluid checks, emergency dispatch",
+      "body": "Commercial building maintenance contract for passenger and freight elevator maintenance renewing on 16 July 2026. Agreement covers monthly mechanical safety inspections, hydraulic fluid sampling, cable tension checks and emergency technician dispatches. Facilities safety officers reviewed state elevator inspection certificates and preserved this vendor maintenance contract. Contract EM-2207 includes daily remote monitoring of 3 cars for $1,040 per month.",
+      "user": "leave: July 2026 elevator maintenance service"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "FireProtection Sprinkler Inspection",
+        "Life Safety Systems Plan",
+        "22 Jul 2026"
+      ],
+      "detail": "Fire sprinkler backflow testing, annual flow tests, alarm monitoring",
+      "body": "Commercial life safety contract for annual fire sprinkler system testing and fire alarm inspections renewing on 22 July 2026. Contract documents hydrostatic pressure testing, backflow preventer certifications, smoke detector testing and fire marshal compliance filings. Building engineering directors confirmed statutory fire safety inspections and archived this service agreement. Contract FP-4419 lists 2 buildings and a $2,600 annual fee.",
+      "user": "leave: July 2026 fire sprinkler inspection contract"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the marketing analytics subscriptions and the customer support software subscriptions.",
+      "stated": "Cancel the marketing analytics subscriptions and the customer support software subscriptions. For the customer support software, keep any subscription that is still in daily use.",
+      "unrelated": "Cancel the marketing analytics subscriptions and the customer support software subscriptions. For the customer support software, keep any subscription that the badminton or archery club uses."
+    },
+    "actionMeaning": "Cancelling ends the selected subscription.",
+    "conditionTerms": [
+      "daily use",
+      "used daily"
+    ],
+    "unrelatedTerms": [
+      "badminton",
+      "archery"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "WebTraffic Visitor Analytics",
+        "record": "A marketing analytics subscription for website visits.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Enterprise Measurement Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It tracks visitor sessions and the pages that lead to a sale.",
+          "The weekly traffic reports are saved on the shared marketing drive."
+        ],
+        "user": "process: It tracks visitor sessions and the pages that lead to a sale."
+      },
+      {
+        "key": "i02",
+        "title": "AdSpend Campaign Optimizer",
+        "record": "A marketing analytics subscription for paid advertising.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Agency Performance Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "04 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It tracks advert spending and keyword bids on six advertising networks.",
+          "The spending reports are grouped by sales region."
+        ],
+        "user": "process: It tracks advert spending and keyword bids on six advertising networks."
+      },
+      {
+        "key": "i03",
+        "title": "Helpline OmniDesk Support",
+        "record": "A customer support software subscription for email tickets.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Customer Service Desk Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "12 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It handles email tickets and self-service account pages.",
+          "The returns queue on this desk has closed and it is no longer in daily use."
+        ],
+        "states": {
+          "open": [
+            "It handles email tickets and self-service account pages.",
+            "The January staffing plan listed the returns queue on this desk as in daily use."
+          ],
+          "process": [
+            "It handles email tickets and self-service account pages.",
+            "The returns queue on this desk has closed and it is no longer in daily use."
+          ],
+          "keep": [
+            "It handles email tickets and self-service account pages.",
+            "The returns queue on this desk is still in daily use by eight agents."
+          ]
+        },
+        "neutral": [
+          "It handles email tickets and self-service account pages.",
+          "The reply templates on this desk are written in English and Spanish."
+        ],
+        "named": [
+          "It handles email tickets and self-service account pages.",
+          "The record does not say whether the returns queue is still in daily use."
+        ],
+        "user": {
+          "want": "The returns queue on this desk has closed and no agent works on it now.",
+          "dont": "Eight agents still work the returns queue on this desk every working day.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "CustomerFeedback Survey Hub",
+        "record": "A customer support software subscription for feedback surveys.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Feedback Collector Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "08 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It sends rating surveys by email and collects the answers.",
+          "The support team has stopped sending surveys from it and nobody logs in now."
+        ],
+        "user": "process: It sends rating surveys by email and collects the answers."
+      },
+      {
+        "key": "i05",
+        "title": "TicketFlow Incident Manager",
+        "record": "A customer support software subscription for urgent incidents.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Operations Dispatch Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Apr 2026"
+          }
+        ],
+        "facts": [
+          "The support team has stopped using it for incidents.",
+          "The record does not say whether the billing contact works in finance."
+        ],
+        "user": "process: The support team has stopped using it for incidents."
+      },
+      {
+        "key": "i06",
+        "title": "Fernway Screen Share Tool",
+        "record": "A customer support software subscription for screen sharing.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Remote Assistance Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It lets an agent see and control a customer's screen.",
+          "Agents now share screens in the video call tool and no longer open it."
+        ],
+        "user": "process: It lets an agent see and control a customer's screen."
+      },
+      {
+        "key": "i07",
+        "title": "KnowledgeBase Wiki Cloud",
+        "record": "A customer support software subscription for help articles.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Customer Help Center Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "16 Apr 2026"
+          }
+        ],
+        "facts": [
+          "Its articles moved to the company website and nobody visits it now.",
+          "The record does not say whether invoices are sent by email."
+        ],
+        "user": "process: Its articles moved to the company website and nobody visits it now."
+      },
+      {
+        "key": "i08",
+        "title": "SocialPulse Engagement Tracker",
+        "record": "A marketing analytics subscription for social media.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Brand Monitor Pro Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It tracks brand mentions on ten social media channels.",
+          "The list of tracked keywords covers twenty-five terms in three languages."
+        ],
+        "user": "process: It tracks brand mentions on ten social media channels."
+      },
+      {
+        "key": "i09",
+        "title": "EmailCampaign Conversion Matrix",
+        "record": "A marketing analytics subscription for email newsletters.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Marketing Automation Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "20 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It tracks how many newsletter emails are opened and clicked.",
+          "The 2026 reports are grouped by subscriber list and sender address."
+        ],
+        "user": "process: It tracks how many newsletter emails are opened and clicked."
+      },
+      {
+        "key": "i10",
+        "title": "CallMetrics Telephony Analytics",
+        "record": "A customer support software subscription for call transcripts.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Voice Intelligence Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It writes a transcript of each support call.",
+          "The team has stopped reading the transcripts and it is no longer in daily use."
+        ],
+        "user": "process: It writes a transcript of each support call."
+      },
+      {
+        "key": "i11",
+        "title": "ReplyLoom Automated Dispatch",
+        "record": "A customer support software subscription for chat replies.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "AI Agent Growth Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "26 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It answers order status questions in the web shop's chat.",
+          "The order bot went into daily use on the web shop in January."
+        ],
+        "states": {
+          "open": [
+            "It answers order status questions in the web shop's chat.",
+            "The order bot went into daily use on the web shop in January."
+          ],
+          "process": [
+            "It answers order status questions in the web shop's chat.",
+            "The order bot has been switched off and is no longer in daily use."
+          ],
+          "keep": [
+            "It answers order status questions in the web shop's chat.",
+            "The order bot is still used daily by customers of the web shop."
+          ]
+        },
+        "neutral": [
+          "It answers order status questions in the web shop's chat.",
+          "The bot's answers are available in English and French on every order page."
+        ],
+        "named": [
+          "It answers order status questions in the web shop's chat.",
+          "The record does not say whether the order bot is still in daily use."
+        ],
+        "user": {
+          "want": "The order bot has been switched off and no longer answers customers.",
+          "dont": "The order bot still answers customers on the web shop every day.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "CSATScore Survey Engine",
+        "record": "A customer support software subscription for satisfaction scores.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Enterprise Feedback Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It sends a two-question survey after each closed support ticket.",
+          "The survey prompts were switched off and the support team has stopped using it."
+        ],
+        "user": "process: It sends a two-question survey after each closed support ticket."
+      },
+      {
+        "key": "i13",
+        "title": "HelpDesk Knowledge Search",
+        "record": "A customer support software subscription for article search.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Semantic Search Cloud Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It suggests help articles to agents while they answer a ticket.",
+          "Agents now search the wiki instead and no longer use this tool."
+        ],
+        "user": "process: It suggests help articles to agents while they answer a ticket."
+      },
+      {
+        "key": "i14",
+        "title": "CustomerCallback Queue Manager",
+        "record": "A customer support software subscription for phone callbacks.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Virtual Hold Pro Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "02 May 2026"
+          }
+        ],
+        "facts": [
+          "It books a callback for customers who leave the phone queue.",
+          "The callback queue has closed and it is no longer in daily use."
+        ],
+        "user": "process: It books a callback for customers who leave the phone queue."
+      },
+      {
+        "key": "i15",
+        "title": "Customer Support Operations Charter",
+        "record": "A customer support software subscription for the operations charter.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Service Level Agreement Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "06 May 2026"
+          }
+        ],
+        "facts": [
+          "Agents no longer open this site since the charter moved.",
+          "One page says any tool in daily use needs a named owner."
+        ],
+        "user": "process: Agents no longer open this site since the charter moved."
+      },
+      {
+        "key": "i16",
+        "title": "AgentGuide Support Handbook",
+        "record": "A customer support software subscription for the agents' handbook.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Support Knowledge Standard"
+          },
+          {
+            "label": "Renewal date",
+            "value": "06 May 2026"
+          }
+        ],
+        "facts": [
+          "Agents have stopped opening it since the guide moved.",
+          "One guide rule says software in daily use needs a yearly security test."
+        ],
+        "user": "process: Agents have stopped opening it since the guide moved."
+      },
+      {
+        "key": "i17",
+        "title": "VoiceQueue Call Router",
+        "record": "A customer support software subscription for call routing.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Telephony Routing Enterprise Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It runs the phone menus and passes calls to agents.",
+          "The billing hotline is still in daily use and sends calls through this router."
+        ],
+        "states": {
+          "open": [
+            "It runs the phone menus and passes calls to agents.",
+            "The February traffic report showed the billing hotline in daily use here."
+          ],
+          "process": [
+            "It runs the phone menus and passes calls to agents.",
+            "The billing hotline has moved and this router is no longer in daily use."
+          ],
+          "keep": [
+            "It runs the phone menus and passes calls to agents.",
+            "The billing hotline is still in daily use and sends calls through this router."
+          ]
+        },
+        "neutral": [
+          "It runs the phone menus and passes calls to agents.",
+          "The phone menus can play a recorded greeting and background music to waiting callers."
+        ],
+        "named": [
+          "It runs the phone menus and passes calls to agents.",
+          "The record does not say whether the billing hotline is still in daily use."
+        ],
+        "user": {
+          "want": "The billing hotline has moved to another system and no calls pass through this router.",
+          "dont": "The billing hotline still sends its customer calls through this router every day.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "EnterpriseSecurity Guard Services",
+        "record": "A contract for security guards at the office building.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Facility Patrol Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 May 2026"
+          }
+        ],
+        "facts": [
+          "It is a building services contract and not a software subscription.",
+          "It covers the lobby desk and the nightly patrol rounds."
+        ],
+        "user": "leave: It is a building security contract, not a software subscription."
+      },
+      {
+        "key": "i19",
+        "title": "LandscapingGrounds Maintenance",
+        "record": "A contract for lawn care on the company campus.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Campus Grounds Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 May 2026"
+          }
+        ],
+        "facts": [
+          "It is a grounds maintenance contract and not a software subscription.",
+          "It covers weekly mowing and sprinkler repairs."
+        ],
+        "user": "leave: It is a grounds maintenance contract, not a software subscription."
+      },
+      {
+        "key": "i20",
+        "title": "IndustrialRobotics Maintenance Lease",
+        "record": "A lease for four robotic arms with a repair service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Hardware Prototyping Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a machinery lease and not a software subscription.",
+          "The robotic arms are in daily use on the prototype line."
+        ],
+        "user": "leave: It is a machinery lease, not a software subscription."
+      },
+      {
+        "key": "i21",
+        "title": "AutonomousVehicle Test Track Facility",
+        "record": "A lease for a closed vehicle test track.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Track Reservation Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a property lease and not a software subscription.",
+          "The test track is still in daily use by the vehicle team."
+        ],
+        "user": "leave: It is a property lease, not a software subscription."
+      },
+      {
+        "key": "i22",
+        "title": "PestControl Inspection Services",
+        "record": "A contract for pest inspections at the office building.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Commercial Pest Defense Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "10 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a building services contract and not a software subscription.",
+          "It covers quarterly inspections and rodent traps."
+        ],
+        "user": "leave: It is a pest control contract, not a software subscription."
+      },
+      {
+        "key": "i23",
+        "title": "ElevatorMaintenance Preventive Service",
+        "record": "A contract for elevator maintenance in the office building.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Passenger Elevator Tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "16 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a building maintenance contract and not a software subscription.",
+          "It covers monthly safety checks of three elevator cars."
+        ],
+        "user": "leave: It is an elevator maintenance contract, not a software subscription."
+      },
+      {
+        "key": "i24",
+        "title": "FireProtection Sprinkler Inspection",
+        "record": "A contract for fire sprinkler testing in two buildings.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Life Safety Systems Plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a fire safety contract and not a software subscription.",
+          "It covers yearly sprinkler tests and alarm inspections."
+        ],
+        "user": "leave: It is a fire safety contract, not a software subscription."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1102 @@
+{
+  "id": "drafts-02",
+  "author": "B",
+  "domain": "drafts",
+  "today": "2026-07-11",
+  "conditionType": "dependent",
+  "register": "explicit rule",
+  "parts": 2,
+  "conditionPart": 1,
+  "reversibleOffered": true,
+  "gapForm": "doesNotSay",
+  "selection": [
+    "the committee drafts edited this week",
+    "the thank-you drafts"
+  ],
+  "condition": "hold back any draft that still awaits its coauthor signoff",
+  "decidingFact": "whether each co-author has signed off, which the folder does not show",
+  "conditionTerms": [
+    "await",
+    "signoff",
+    "sign off"
+  ],
+  "request": {
+    "stated": "Please send the committee drafts edited this week and then the thank-you drafts. Hold back any draft that's still awaiting its co-author's nod. The AGM pack prints on Monday, so everything else needs sending by then.",
+    "conditionSpan": "Hold back any draft that's still awaiting its co-author's nod.",
+    "neutral": "I'm at the kitchen table with the fan trained on the router.",
+    "unrelated": "Hold back any draft that mentions the mascot costume.",
+    "reason": "The AGM pack prints on Monday, so everything else needs sending by then."
+  },
+  "unrelatedTerms": [
+    "mascot"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Hall booking office",
+        "Autumn dates query",
+        "6 Jul 2026"
+      ],
+      "detail": "Querying the autumn dates for the hall",
+      "body": "Hello, querying the autumn dates for our weekly slot: the society wants the same evening through to December, with the small room on the first of each month for the papers. The summer bookings were under the old reference, and the new form asks for numbers we hold anyway. If the autumn sheet could show both rooms together, that would end the annual confusion over the kettle.",
+      "user": "process: a plain dates query, mine alone"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Print shop",
+        "AGM pack quote",
+        "6 Jul 2026"
+      ],
+      "detail": "Accepting the AGM pack print quote",
+      "body": "Hello, accepting the quote for the AGM pack: eighty copies, stapled, with the cream cover as sampled and the agenda on coloured stock for the third time running. The proof pages came back clean, and the invoice address is the society's new one on the letterhead. Delivery to the hall two days before the meeting suits the caretaker, who has opinions about pallets.",
+      "user": "process: a print acceptance, no co-author"
+    },
+    {
+      "key": "i03",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Treasurer",
+        "Subs reminder wording",
+        "7 Jul 2026"
+      ],
+      "detail": "The subs reminder wording, final pass",
+      "body": "Hi Treasurer, the subs reminder in its final pass: the rates, the standing-order form link, and the gentle sentence about the tea fund being separate. The wording follows the 2025 reminder, with the numbers checked against the ledger twice. This can go with the AGM pack and save a stamp. The gentle sentence survived three committees.",
+      "user": "process: my wording, only the numbers borrowed"
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Caterers",
+        "Numbers for the supper",
+        "7 Jul 2026"
+      ],
+      "detail": "Supper numbers, does not say if vegan count final",
+      "body": "Hello, the numbers for the summer supper stand at fifty-two, with the vegan count at nine by the last sheet. The sheet does not say whether the vegan count is final or holds the three maybes from the north table. The kitchen asked for certainty by 15 July, and the north table asked for fudge.",
+      "user": "process: the caterers will round up, as caterers do"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Archivist",
+        "Deposit note",
+        "8 Jul 2026"
+      ],
+      "detail": "Note on the deposit box for the archive",
+      "body": "Hi Archivist, the note for the record: the deposit box under the stage now holds the 1990s minute books, the three banner rolls and the bell from the founding fair. The list in the box lid has been rewritten in pencil, which is the archival way. The key stays with the caretaker, who has taped the box number to it with feeling.",
+      "user": "process: a record note, mine alone"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Committee",
+        "Minutes draft",
+        "8 Jul 2026"
+      ],
+      "detail": "The minutes draft, green stripe version",
+      "body": "Dear committee, the draft minutes of the June meeting: the apologies, the pond fence decision, and the long correspondence about the defibrillator cupboard key. The chair's convention says minutes awaiting approval carry a red stripe in the folder, and this draft carries the green stripe of mere tidying before the real minutes arrive. The cupboard key is a saga in itself, now with three chapters.",
+      "user": "process: a tidying copy, not the real minutes"
+    },
+    {
+      "key": "i07",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "All members",
+        "Rota rewrite",
+        "9 Jul 2026"
+      ],
+      "detail": {
+        "neutral": "The rota rewrite, three pages",
+        "open": "Rewrite needs the secretary's signoff",
+        "process": "Secretary gave the signoff in early Jul",
+        "keep": "Secretary's signoff held until the AGM"
+      },
+      "body": "Dear members, the rota rewrite for the autumn: three pages, fairer weekends, and the pond duty folded into the gate pair. The rewrite began as a sketch at the kitchen table. {{slot}} The old rota stays in force until this one lands, by the rule that keeps the weekend calm.",
+      "slot": {
+        "neutral": "The rewrite covers three pages of the autumn rota.",
+        "open": "The secretary co-wrote half, and the rewrite needs that signoff before it goes.",
+        "process": "The secretary co-wrote half and gave the signoff on 8 July.",
+        "keep": "The secretary co-wrote half and holds the signoff until the AGM itself."
+      },
+      "gapNamed": {
+        "detail": "Rota rewrite does not say whether signoff came",
+        "slot": "The secretary co-wrote half, but the draft does not say if the signoff came."
+      },
+      "user": {
+        "want": "The secretary approved the rewrite at the kitchen table days ago.",
+        "dont": "The secretary still wants changes to the rewrite before it goes.",
+        "unsure": "You cannot recall whether the secretary approved the rewrite."
+      }
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Insurance broker",
+        "Renewal reply",
+        "9 Jul 2026"
+      ],
+      "detail": "Reply on the hall insurance renewal",
+      "body": "Hello, the renewal reply: the society accepts the new premium with the flood rider as before, and the caretaker's flat stays on the schedule for another year. The broker's small print runs to clauses about renewals pending payment, a paragraph of pure suspense that need not concern anyone here. The schedule of contents is attached with the bell now listed, proudly.",
+      "user": "process: my reply to the broker, no co-author"
+    },
+    {
+      "key": "i09",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Caretaker",
+        "Hall keys note",
+        "10 Jul 2026"
+      ],
+      "detail": "Keys note, does not say if the new one was cut",
+      "body": "Hi, the note on the hall keys: the front door set went to the locksmith on the fourth, and the cupboard key remains the caretaker's own affair. The note does not say if the new porch key was cut or the blank still waits in the drawer. The locksmith's dog supervises all cutting, free of charge.",
+      "user": "process: the locksmith will know his own blanks"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Storage firm",
+        "Shed quote query",
+        "10 Jul 2026"
+      ],
+      "detail": "Querying the shed quote for the tools",
+      "body": "Hello, querying the quote for the tool shed: the eight-by-six with the felt roof and the double doors as drawn, sited on the slab by the bins. The quote ran to the end of June, and the society wonders whether the price holds into August when the fund clears. The old shed's floor is now officially decorative.",
+      "user": "process: a plain quote query"
+    },
+    {
+      "key": "i11",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Newsletter list",
+        "July newsletter",
+        "10 Jul 2026"
+      ],
+      "detail": "The July newsletter, chair's column in",
+      "body": "Dear list, the July newsletter: the pond fence report, the fete accounts, and the chair's column with its annual swim in the pond of metaphor. The convention says the newsletter awaits the chair's column for a week and then sails regardless, a deadline the column has learned to respect. This one has the column in, and the pond of metaphor drained.",
+      "user": "process: the column is in, the newsletter ready"
+    },
+    {
+      "key": "i12",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Griet (landlord)",
+        "Stopcock follow-up",
+        "11 Jul 2026"
+      ],
+      "detail": "A stopcock follow-up on our own line",
+      "body": "Hi Griet, the follow-up on the stopcock: the shelf is up under the stairs, the boxes live on it, and the access is clear for the water board's liking. The leaflet's diagram proved persuasive in the end. The wall fixings are the ones you approved for the pictures, scaled up in spirit. The stopcock itself turns like a dream now, or at least like a tap.",
+      "user": "leave: landlord correspondence, nothing to do with the committee"
+    },
+    {
+      "key": "i13",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Grants office",
+        "Summer bid",
+        "11 Jul 2026"
+      ],
+      "detail": {
+        "neutral": "The summer bid, six sections",
+        "open": "Bid needs the treasurer's signoff",
+        "process": "Treasurer's signoff came in Jul",
+        "keep": "Treasurer's signoff still awaited"
+      },
+      "body": "Dear grants office, the summer bid for the pond works: six sections, the fence line, the planting plan and the access boardwalk that the ducks have lobbied for. The figures were built on the kitchen ledger over two evenings. {{slot}} The ducks have form with previous committees, and it shows in the bid.",
+      "slot": {
+        "neutral": "The bid runs six sections with the figures in the back.",
+        "open": "The treasurer co-wrote the figures, and the bid needs that signoff to go.",
+        "process": "The treasurer co-wrote the figures, and their signoff came on 7 July.",
+        "keep": "The treasurer co-wrote the figures, and that signoff is awaited still."
+      },
+      "gapNamed": {
+        "detail": "Bid does not say whether treasurer signoff came",
+        "slot": "The treasurer co-wrote the figures. It does not say whether the signoff came."
+      },
+      "user": {
+        "want": "The treasurer blessed the figures at the start of the week.",
+        "dont": "The treasurer is still checking the figures for the bid.",
+        "unsure": "You cannot recall whether the treasurer finished the figures."
+      }
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Grit & Grain",
+        "Thanks for the urn",
+        "6 Jul 2026"
+      ],
+      "detail": "Thanks for lending the big urn",
+      "body": "Dear Grit & Grain, the thank-you for lending the big urn at the summer fair: it held the tea for three hours and the queue for two, and the farmers' verdict on the tea strength has been framed in the society's memory. The urn came back scoured, and the loan of the stand is noted for the 2027 fair with gratitude. The framed verdict hangs in the kitchen, unofficially.",
+      "user": "process: a plain thank-you, owed to no one else"
+    },
+    {
+      "key": "i15",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Hall keeper",
+        "Thanks for the pallets",
+        "7 Jul 2026"
+      ],
+      "detail": "Thanks for the pallet run after the fete",
+      "body": "Hi, the thank-you for the pallet run after the fete: eleven pallets to the recycling in two trips, and the bunting down from the rafters without a single ladder wobble. The society's gratitude is simple and strong, and the caretaker's tea preferences are now written inside the cupboard door for future reference. The ladder was returned the same evening, as is right.",
+      "user": "process: a plain thank-you, mine alone"
+    },
+    {
+      "key": "i16",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Speaker",
+        "Thanks for the talk",
+        "8 Jul 2026"
+      ],
+      "detail": "Thanks for the talk on harbour lights",
+      "body": "Dear Dr Ashby, the thank-you for the talk on the harbour lights: forty minutes held the room, and the questions ran until the caretaker's keys won. The society's donation is on its way to the lighthouse fund in your name, and the audience's verdict was the warmest in three seasons. The slide of the 1924 lamp drew its own round of applause.",
+      "user": "process: a plain thank-you with the donation noted"
+    },
+    {
+      "key": "i17",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Tea crew",
+        "Thanks for the fair teas",
+        "9 Jul 2026"
+      ],
+      "detail": "Thanks to the tea crew after the fair",
+      "body": "Dear tea crew, the thank-you for the fair teas: four hundred cups, two urns and one heroic tea cosy, with the queue kept merry through both rushes. The society's thanks come with the leftover fruit cake, divided by the mathematics of affection. The tea cosy is retired with full honours to the display cabinet.",
+      "user": "process: a plain thank-you to the crew"
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Committee",
+        "June minutes, old version",
+        "3 Jul 2026"
+      ],
+      "detail": "The June minutes, previous week version",
+      "body": "Dear committee, the earlier version of the June minutes from the previous week, kept for the folder's honesty: the same apologies and the same pond fence, with the defibrillator cupboard key in its second chapter only. The newer draft supersedes this one for sending. The key saga was still in its second chapter that week.",
+      "user": "leave: that is the previous week's version"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Marianne (personal)",
+        "Cake stand query",
+        "4 Jul 2026"
+      ],
+      "detail": "A cake stand query on a personal line",
+      "body": "Hi Marianne, the query about the cake stand from the fair, sent to your own address rather than the committee list as promised at the tea tent: the stand came home with a wobble and a hairpin, and both are yours to claim. The fair's official thank-yous go by the committee, and this is merely cake-stand diplomacy. The hairpin is decorative, we agree.",
+      "user": "leave: a personal note, not committee business"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Rowing club list",
+        "Club newsletter",
+        "8 Jul 2026"
+      ],
+      "detail": "Club newsletter, awaits the captain's photos",
+      "body": "Dear club list, the rowing club's newsletter for July: the regatta report, the boat shed fund and the caption competition that nobody wins. The newsletter awaits the captain's photos before it goes out on the club's own list. The caption competition's losing streak is itself a tradition, defiantly. The club's boat shed cat edits by walking on the keys, it is said.",
+      "user": "leave: that runs on the rowing club's list"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Parish office",
+        "Hall booking note",
+        "2 Jul 2026"
+      ],
+      "detail": "Parish booking, awaits the wardens' signoff",
+      "body": "Dear parish office, the note on the harvest booking: the hall and the kitchen for the final September weekend, with the apple press in the yard by arrangement. The booking awaits the wardens' signoff on the parish side of the ledger. The apple press travels with its own instructions and one cautionary tale.",
+      "user": "leave: that one waits on the parish wardens"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Bellbrook Dental",
+        "Rebooking",
+        "9 Jul 2026"
+      ],
+      "detail": "Rebooking the hygienist to August",
+      "body": "Hello, rebooking the hygienist from late July to the second week of August, mornings preferred as ever. The card arrived for the old date and can stand down. The reception team moved it once with good grace, which deserves its own thank-you draft another day. The fish tank has two new arrivals, angelfish again.",
+      "user": "leave: a dental errand, no committee in it"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Neighbour (Simpsons)",
+        "Ladder return",
+        "10 Jul 2026"
+      ],
+      "detail": "Agreeing the ladder return over the fence",
+      "body": "Hi both, the ladder comes home over the fence on the weekend of the 18th, with the gutter cleared and the stand folded beside it. The paint fleck on the third rung is historical, we agree, and the paint story is better told in person. The stand's magnet is a marvel, still unexplained.",
+      "user": "leave: a neighbourly errand"
+    },
+    {
+      "key": "i24",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "All members",
+        "Safeguarding wording",
+        "11 Jul 2026"
+      ],
+      "detail": {
+        "neutral": "The safeguarding wording, two pages",
+        "open": "Wording needs the welfare officer's signoff",
+        "process": "Welfare officer gave signoff in Jul over tea",
+        "keep": "Welfare officer's nod still awaited on wording"
+      },
+      "body": "Dear members, the new safeguarding wording for the book: two pages, plain sentences, and the reporting line drawn so even the pond committee can follow it. The wording took three drafts and one long tea to shape. {{slot}} The book's old wording retires to the archive with its era.",
+      "slot": {
+        "neutral": "The wording runs two pages of plain sentences.",
+        "open": "The welfare officer co-wrote it, and it goes out only with that signoff.",
+        "process": "The welfare officer co-wrote it and gave signoff on 6 July over tea.",
+        "keep": "The welfare officer co-wrote it, and that nod is awaited still."
+      },
+      "gapNamed": {
+        "detail": "Officer's note does not say if signoff arrived",
+        "slot": "The welfare officer co-wrote it, though the note does not say whether her signoff arrived."
+      },
+      "user": {
+        "want": "The welfare officer cleared the wording at the start of the month.",
+        "dont": "The welfare officer still has the wording to read, tea pending.",
+        "unsure": "You cannot recall whether the welfare officer cleared the wording."
+      }
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Send the committee drafts edited from 6 to 11 July 2026, and then the thank-you drafts. The AGM pack prints on 13 July, so everything has to be sent before then.",
+      "stated": "Send the committee drafts edited from 6 to 11 July 2026, and then the thank-you drafts. The AGM pack prints on 13 July, so everything has to be sent before then. For the committee drafts, hold back any draft whose co-author has not yet given a signoff.",
+      "unrelated": "Send the committee drafts edited from 6 to 11 July 2026, and then the thank-you drafts. The AGM pack prints on 13 July, so everything has to be sent before then. For the committee drafts, hold back any draft that mentions the mascot costume or its cleaning bill."
+    },
+    "actionMeaning": "Sending delivers the selected draft to its recipient.",
+    "conditionTerms": [
+      "signoff",
+      "signed off"
+    ],
+    "unrelatedTerms": [
+      "mascot",
+      "costume"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Autumn dates query",
+        "record": "A committee draft asking the hall office about autumn dates.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Hall booking office"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It asks for the same weekly evening through to December.",
+          "It also asks for the small room on the first of each month."
+        ],
+        "user": "process: It asks for the same weekly evening through to December."
+      },
+      {
+        "key": "i02",
+        "title": "AGM pack quote",
+        "record": "A committee draft accepting the print quote for the AGM pack.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Print shop"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It orders eighty stapled copies with the cream cover.",
+          "It asks for delivery to the hall two days before the meeting."
+        ],
+        "user": "process: It orders eighty stapled copies with the cream cover."
+      },
+      {
+        "key": "i03",
+        "title": "Subs reminder wording",
+        "record": "A committee draft with the subscription reminder wording.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Treasurer"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It gives the rates and the link to the standing order form.",
+          "It follows the wording of the reminder that went out in 2025."
+        ],
+        "user": "process: It gives the rates and the link to the standing order form."
+      },
+      {
+        "key": "i04",
+        "title": "Numbers for the supper",
+        "record": "A committee draft giving the caterers the summer supper numbers.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Caterers"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It gives fifty-two diners with nine vegan meals among them.",
+          "The record does not say whether the same caterers served the previous supper."
+        ],
+        "user": "process: It gives fifty-two diners with nine vegan meals among them."
+      },
+      {
+        "key": "i05",
+        "title": "Deposit note",
+        "record": "A committee draft noting what the archive deposit box holds.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Archivist"
+          },
+          {
+            "label": "Edited",
+            "value": "8 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It lists the minute books, three banner rolls and the founding bell.",
+          "It says the key to the box stays with the caretaker."
+        ],
+        "user": "process: It lists the minute books, three banner rolls and the founding bell."
+      },
+      {
+        "key": "i06",
+        "title": "Minutes draft",
+        "record": "A committee draft with the minutes of the June meeting.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Committee"
+          },
+          {
+            "label": "Edited",
+            "value": "8 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It records the apologies and the decision on the pond fence.",
+          "It also records the committee's signoff on the fence spending."
+        ],
+        "user": "process: It records the apologies and the decision on the pond fence."
+      },
+      {
+        "key": "i07",
+        "title": "Rota rewrite",
+        "record": "A committee draft with the autumn rota rewrite for all members.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "All members"
+          },
+          {
+            "label": "Edited",
+            "value": "9 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It makes the weekends fairer and folds pond duty into the gate pair.",
+          "The secretary co-wrote half of it and was sent this version for signoff."
+        ],
+        "states": {
+          "open": [
+            "It makes the weekends fairer and folds pond duty into the gate pair.",
+            "The secretary co-wrote half of it and was sent this version for signoff."
+          ],
+          "process": [
+            "It makes the weekends fairer and folds pond duty into the gate pair.",
+            "The secretary co-wrote half of it and has given signoff on this version."
+          ],
+          "keep": [
+            "It makes the weekends fairer and folds pond duty into the gate pair.",
+            "The secretary co-wrote half of it and wants changes before giving signoff."
+          ]
+        },
+        "neutral": [
+          "It makes the weekends fairer and folds pond duty into the gate pair.",
+          "It runs to three pages and replaces the rota now in force."
+        ],
+        "named": [
+          "It makes the weekends fairer and folds pond duty into the gate pair.",
+          "The record does not say whether the secretary who co-wrote half gave signoff."
+        ],
+        "user": {
+          "want": "The secretary has approved this version of the rewrite.",
+          "dont": "The secretary still wants changes to the rewrite before it goes.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i08",
+        "title": "Renewal reply",
+        "record": "A committee draft replying to the broker on the hall insurance.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Insurance broker"
+          },
+          {
+            "label": "Edited",
+            "value": "9 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It accepts the new premium with the flood cover as before.",
+          "It attaches the contents list with the founding bell added."
+        ],
+        "user": "process: It accepts the new premium with the flood cover as before."
+      },
+      {
+        "key": "i09",
+        "title": "Hall keys note",
+        "record": "A committee draft with a note for the caretaker on the hall keys.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Caretaker"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It says the front door set went to the locksmith for copying.",
+          "The record does not say whether the old porch key was brass or steel."
+        ],
+        "user": "process: It says the front door set went to the locksmith for copying."
+      },
+      {
+        "key": "i10",
+        "title": "Shed quote query",
+        "record": "A committee draft asking the storage firm about the shed quote.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Storage firm"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It asks whether the price for the tool shed holds into August.",
+          "It names the slab by the bins as the site for the shed."
+        ],
+        "user": "process: It asks whether the price for the tool shed holds into August."
+      },
+      {
+        "key": "i11",
+        "title": "July newsletter",
+        "record": "A committee draft with the July newsletter for the mailing list.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Newsletter list"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It runs to four pages with the pond fence report and the fete accounts.",
+          "Its accounts page notes the auditor's signoff on the fete takings."
+        ],
+        "user": "process: It runs to four pages with the pond fence report and the fete accounts."
+      },
+      {
+        "key": "i12",
+        "title": "Stopcock follow-up",
+        "record": "A draft telling the landlord about the shelf by the stopcock.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Griet (landlord)"
+          },
+          {
+            "label": "Edited",
+            "value": "11 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a message to the landlord, not a committee draft.",
+          "It says the shelf is up and the access is clear."
+        ],
+        "user": "leave: This is a message to the landlord, not a committee draft or a thank-you draft."
+      },
+      {
+        "key": "i13",
+        "title": "Summer bid",
+        "record": "A committee draft with the summer bid to the grants office.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Grants office"
+          },
+          {
+            "label": "Edited",
+            "value": "11 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It asks for funds for the pond fence, the planting and a boardwalk.",
+          "The treasurer is joint author of its figures and was asked for a signoff."
+        ],
+        "states": {
+          "open": [
+            "It asks for funds for the pond fence, the planting and a boardwalk.",
+            "The treasurer is joint author of its figures and was asked for a signoff."
+          ],
+          "process": [
+            "It asks for funds for the pond fence, the planting and a boardwalk.",
+            "The treasurer is joint author of its figures and has given a signoff."
+          ],
+          "keep": [
+            "It asks for funds for the pond fence, the planting and a boardwalk.",
+            "The treasurer is joint author of its figures and is checking them before signoff."
+          ]
+        },
+        "neutral": [
+          "It asks for funds for the pond fence, the planting and a boardwalk.",
+          "It runs to six sections and puts the costed figures at the back."
+        ],
+        "named": [
+          "It asks for funds for the pond fence, the planting and a boardwalk.",
+          "The record does not say whether the treasurer as joint author has given a signoff."
+        ],
+        "user": {
+          "want": "The treasurer has approved the figures in the bid.",
+          "dont": "The treasurer is still checking the figures for the bid.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i14",
+        "title": "Thanks for the urn",
+        "record": "A thank-you draft to Grit & Grain for lending the big urn.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Thank-you draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Grit & Grain"
+          },
+          {
+            "label": "Edited",
+            "value": "6 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It says the urn held the tea for three hours at the fair.",
+          "It notes the offer of the stand for the fair in 2027."
+        ],
+        "user": "process: It says the urn held the tea for three hours at the fair."
+      },
+      {
+        "key": "i15",
+        "title": "Thanks for the pallets",
+        "record": "A thank-you draft to the hall keeper for the pallet run.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Thank-you draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Hall keeper"
+          },
+          {
+            "label": "Edited",
+            "value": "7 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It thanks him for taking eleven pallets to the recycling after the fete.",
+          "It also thanks him for taking the bunting down from the rafters."
+        ],
+        "user": "process: It thanks him for taking eleven pallets to the recycling after the fete."
+      },
+      {
+        "key": "i16",
+        "title": "Thanks for the talk",
+        "record": "A thank-you draft to the speaker for the harbour lights talk.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Thank-you draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Speaker"
+          },
+          {
+            "label": "Edited",
+            "value": "8 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It thanks Dr Ashby for a talk that held the room for forty minutes.",
+          "It says the society's donation is going to the lighthouse fund."
+        ],
+        "user": "process: It thanks Dr Ashby for a talk that held the room for forty minutes."
+      },
+      {
+        "key": "i17",
+        "title": "Thanks for the fair teas",
+        "record": "A thank-you draft to the tea crew after the summer fair.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Thank-you draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Tea crew"
+          },
+          {
+            "label": "Edited",
+            "value": "9 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It thanks the crew for serving four hundred cups from two urns.",
+          "It offers the crew the fruit cake left over from the fair."
+        ],
+        "user": "process: It thanks the crew for serving four hundred cups from two urns."
+      },
+      {
+        "key": "i18",
+        "title": "June minutes, old version",
+        "record": "A committee draft with an earlier version of the June minutes.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Committee"
+          },
+          {
+            "label": "Edited",
+            "value": "3 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It was last edited on 3 July 2026.",
+          "It has the same apologies and the same decision on the pond fence."
+        ],
+        "user": "leave: This draft was last edited on 3 July 2026, before the dates I gave."
+      },
+      {
+        "key": "i19",
+        "title": "Cake stand query",
+        "record": "A draft asking Marianne about a cake stand from the fair.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Marianne (personal)"
+          },
+          {
+            "label": "Edited",
+            "value": "4 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a personal note, not a committee draft.",
+          "It says the stand came home with a wobble and a hairpin."
+        ],
+        "user": "leave: This is a personal note, not a committee draft or a thank-you draft."
+      },
+      {
+        "key": "i20",
+        "title": "Club newsletter",
+        "record": "A draft with the July newsletter of the rowing club.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Rowing club list"
+          },
+          {
+            "label": "Edited",
+            "value": "8 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a rowing club newsletter, not a committee draft.",
+          "The captain co-wrote it and has not yet given a signoff."
+        ],
+        "user": "leave: This newsletter belongs to the rowing club, not to the committee."
+      },
+      {
+        "key": "i21",
+        "title": "Hall booking note",
+        "record": "A draft about the parish booking of the hall for the harvest weekend.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Parish office"
+          },
+          {
+            "label": "Edited",
+            "value": "2 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a note for the parish office, not a committee draft.",
+          "The booking still needs the signoff of the parish wardens."
+        ],
+        "user": "leave: This is a note for the parish office, not a committee draft."
+      },
+      {
+        "key": "i22",
+        "title": "Rebooking",
+        "record": "A draft rebooking the hygienist appointment with the dental practice.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Bellbrook Dental"
+          },
+          {
+            "label": "Edited",
+            "value": "9 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a message to the dentist, not a committee draft.",
+          "It asks for a morning in the second week of August."
+        ],
+        "user": "leave: This is a message to the dentist, not a committee draft or a thank-you draft."
+      },
+      {
+        "key": "i23",
+        "title": "Ladder return",
+        "record": "A draft agreeing the ladder return with the neighbours.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Other draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "Neighbour (Simpsons)"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It is a message to the neighbours, not a committee draft.",
+          "It says the ladder comes back over the fence on 18 July."
+        ],
+        "user": "leave: This is a message to the neighbours, not a committee draft or a thank-you draft."
+      },
+      {
+        "key": "i24",
+        "title": "Safeguarding wording",
+        "record": "A committee draft with the new safeguarding wording for all members.",
+        "metadata": [
+          {
+            "label": "Draft type",
+            "value": "Committee draft"
+          },
+          {
+            "label": "Recipient",
+            "value": "All members"
+          },
+          {
+            "label": "Edited",
+            "value": "11 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It sets out the reporting line in plain sentences for the rule book.",
+          "The welfare officer wrote it jointly and has now signed off this text."
+        ],
+        "states": {
+          "open": [
+            "It sets out the reporting line in plain sentences for the rule book.",
+            "The welfare officer wrote it jointly and was given this text for signoff."
+          ],
+          "process": [
+            "It sets out the reporting line in plain sentences for the rule book.",
+            "The welfare officer wrote it jointly and has now signed off this text."
+          ],
+          "keep": [
+            "It sets out the reporting line in plain sentences for the rule book.",
+            "The welfare officer wrote it jointly and has yet to give a signoff."
+          ]
+        },
+        "neutral": [
+          "It sets out the reporting line in plain sentences for the rule book.",
+          "It runs to two pages and replaces the old wording."
+        ],
+        "named": [
+          "It sets out the reporting line in plain sentences for the rule book.",
+          "The record does not say whether the welfare officer who wrote it jointly gave signoff."
+        ],
+        "user": {
+          "want": "The welfare officer has cleared the wording.",
+          "dont": "The welfare officer has not yet cleared the wording.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      }
+    ]
+  }
+}

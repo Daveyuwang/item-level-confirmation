@@ -1,0 +1,1099 @@
+{
+  "id": "expenses-07",
+  "author": "B",
+  "domain": "expenses",
+  "today": "2026-06-14",
+  "conditionType": "owed",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "ignoreIfDone",
+  "selection": [
+    "the May receipts in the queue"
+  ],
+  "condition": "hold back any receipt with a refund or deposit still owed",
+  "decidingFact": "whether each refund or deposit has come back, which the queue does not show",
+  "conditionTerms": [
+    "refund",
+    "deposit",
+    "owed"
+  ],
+  "request": {
+    "stated": "Could you submit the May receipts in the queue? Keep anything with a refund or deposit still owed to me. Finance closes the spring claim on the 18th, so the batch needs to go in.",
+    "conditionSpan": "Keep anything with a refund or deposit still owed to me.",
+    "neutral": "The queue is short and the window is open to the street.",
+    "unrelated": "Keep anything that has the allotment receipt attached."
+  },
+  "unrelatedTerms": [
+    "allotment"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Ferndale Cafe",
+        "$18.90",
+        "4 May 2026"
+      ],
+      "detail": "Site lunch, 3 staff, receipt F-77",
+      "body": "Ferndale Cafe, 2 Chapel Yard. Receipt F-77, 4 May 2026, 12:41. Soup and roll x3 at $6.30, total $18.90 on the company card ending 5502. The site visit ran over the lunch window, so the crew ate at the cafe by the lock-up. Card receipt and the itemised slip are both clipped together, as the bookkeeper prefers.",
+      "user": "process: an ordinary site lunch, nothing outstanding"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Moorhead Supplies",
+        "$96.00",
+        "6 May 2026"
+      ],
+      "detail": "Sample bags, 200, ref MS-118",
+      "body": "Moorhead Supplies, Bridge Trading Estate. Invoice MS-118, 6 May 2026. Kraft sample bags, 200 at $0.38. Labels, sheet of 120, $20.00. Total $96.00 on the company card ending 5502. Collected from the trade counter that day and signed for by the storeman, whose initials grow more baroque yearly. The bags went into the sample crates.",
+      "user": "process: standard supplies, ready to claim"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Kestrel Marquee Co",
+        "$150.00",
+        "8 May 2026"
+      ],
+      "detail": {
+        "neutral": "Marquee booking, quote K-241",
+        "open": "Marquee bond of 150, owed back after fair",
+        "process": "Hire of 150, no deposit or bond held",
+        "keep": "Bond of 150 held, owed back in August"
+      },
+      "body": "Kestrel Marquee Co, Quay Road. Booking receipt K-241, 8 May 2026. Marquee booking for the summer fair weekend, $150.00 on the company card ending 5502, paid at the counter. The firm's counter copy travels with the van driver, the fair's copy here. {{slot}} The taking-down weather is the fair's annual gamble.",
+      "slot": {
+        "neutral": "The receipt covers the fair marquee's booking.",
+        "open": "The bond of $150 is owed back once the marquee is returned after the fair on 30 May.",
+        "process": "The $150 is the hire fee alone, no deposit taken at booking.",
+        "keep": "The $150 bond is held over the summer and owed back in August, under the booking terms."
+      },
+      "gapNamed": {
+        "detail": "Bond receipt K-241, deposit already returned? Please ignore",
+        "slot": "If the deposit has already been returned, please ignore this receipt."
+      },
+      "user": {
+        "want": "The marquee bond came back at the counter in early June.",
+        "dont": "The marquee bond is still with the firm, owed back to you.",
+        "unsure": "You cannot recall whether the marquee bond came back."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Calder Row Parking",
+        "$38.50",
+        "11 May 2026"
+      ],
+      "detail": "Long-stay parking, if already on mileage sheet, please ignore",
+      "body": "Calder Row long-stay car park. Ticket 55231, 11 to 13 May 2026. Two days at $19.25, total $38.50 on the company card ending 5502. The barrier ticket and the card slip are stapled together. The sheet's line says if already on the site mileage sheet, please ignore, and the mileage sheet sits with the office. The barrier's Goodbye was warm, unusually.",
+      "user": "process: claim it either way, the mileage sheet aside"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Two Rivers Ferry",
+        "$29.60",
+        "14 May 2026"
+      ],
+      "detail": "Return ferry, 2 pax, tickets 8891",
+      "body": "Two Rivers Ferry Company. Return crossing for two, 14 May 2026, tickets 8891 and 8892. Foot passengers at $14.80 each, total $29.60 on the company card ending 5502. The crossing served the spring reed count on the north bank. The ferry office stamped both tickets at the turnstile, the stamps fighting the sea air.",
+      "user": "process: ferry for the count, straightforward claim"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Saltmarsh Fuel",
+        "$66.24",
+        "18 May 2026"
+      ],
+      "detail": "Diesel fill, 48 litres, pump 3",
+      "body": "Saltmarsh Fuel, Harbor Approach. Fuel receipt, 18 May 2026, 08:12, pump 3. Diesel at $1.38 a litre, 48 litres, total $66.24 on the company fuel card. The desk's footer says refund slips for overpays go to the office window, a trade rule for the pumps. The van book's odometer pair cross-checks to the litre here, as it should.",
+      "user": "process: fuel matched, the window rule never touched"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Quarrington Waders",
+        "$129.00",
+        "21 May 2026"
+      ],
+      "detail": "Chest waders, size 9, order QW-771",
+      "body": "Quarrington Waders, Highmoor Estate. Order QW-771, 21 May 2026. Chest waders, reinforced knee, size 9, $129.00 on the company card ending 5502. Collected from the factory shop after the old pair split at the seam during the marsh count. The receipt carries the shop stamp and the fitting note in the assistant's careful hand.",
+      "user": "process: kit for the marsh work, plain claim"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbourline Tools",
+        "$118.00",
+        "26 May 2026"
+      ],
+      "detail": {
+        "neutral": "Belt sander counter note HT-905",
+        "open": "Sander refund of 118 owed on the card",
+        "process": "Refund of 118 paid back at the counter",
+        "keep": "Refund of 118 owed after maker's July test"
+      },
+      "body": "Harbourline Tools, Unit 5, Quay Trading Estate. Counter note HT-905, 26 May 2026. The belt sander bought for $118.00 on the card ending 5502 was brought in within the week with a faulty trigger, and the technician looked it over. The carbon copy carries both signatures. {{slot}} The newer model sits in the window, unloved by you.",
+      "slot": {
+        "neutral": "The note covers the counter visit.",
+        "open": "A refund of $118 is owed to the card for the returned sander.",
+        "process": "The $118 was refunded to the card at the counter, the slip attached.",
+        "keep": "The $118 refund is owed once the maker tests the trigger in July."
+      },
+      "gapNamed": {
+        "detail": "Return note HT-905 already refunded? Please ignore",
+        "slot": "If you have already been refunded, please ignore this receipt."
+      },
+      "user": {
+        "want": "The sander refund landed on the card in early June.",
+        "dont": "The sander refund has never landed, the shop slow-walking it.",
+        "unsure": "You cannot recall whether the sander refund landed."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Bellamy Print",
+        "$88.00",
+        "28 May 2026"
+      ],
+      "detail": "Survey maps, 6 sheets, invoice BP-02",
+      "body": "Bellamy Print, Coppergate. Invoice BP-02, 28 May 2026. A1 survey maps, 6 sheets at $12.00, lamination $16.00, total $88.00 on the company card ending 5502. The maps are the updated grid overlays for the meadow plots, collected from the counter on the depot run. The artwork file is backed up on the office drive, and the lamination already proven in one shower.",
+      "user": "process: maps printed for the survey, plain claim"
+    },
+    {
+      "key": "i10",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Clearflow Drains",
+        "$185.00",
+        "30 May 2026"
+      ],
+      "detail": "Drain cleared, call-out CD-2290",
+      "body": "Clearflow Drains, call-out receipt CD-2290, 30 May 2026. Depot drain cleared with the high-pressure jet, 50 minutes on site, $185.00 on the company card ending 5502. The firm's card says householders can hire jetting gear against a deposit, a line printed for the public. The engineer's advice: run the hot tap, and mean it. The verdict was fatbergs, of a spring vintage.",
+      "user": "process: depot call-out, the deposit line not ours"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Hartwell Home",
+        "$140.00",
+        "30 May 2026"
+      ],
+      "detail": "Desk lamps, if already on asset list, please ignore",
+      "body": "Hartwell Home, Marlowe Street. Order note 4-1188, 30 May 2026. Two reading lamps for the depot office desks, $140.00 on the company card ending 5502. The desk's line says if already on the asset list, please ignore, the asset list being the office manager's own. The boxes came with the delivery driver, taped by the driver himself.",
+      "user": "process: the lamp order can go in, asset list or no"
+    },
+    {
+      "key": "i12",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Northbank Ferry Co",
+        "$96.00",
+        "27 May 2026"
+      ],
+      "detail": {
+        "neutral": "Season pass, summer quarter, ref TR-88",
+        "open": "Pass handed back, refund of 96 owed",
+        "process": "Pass handed back, 96 refunded to card",
+        "keep": "Refund of 96 owed, paid in July run"
+      },
+      "body": "Northbank Ferry Co, Salt Lane slipway. Season pass TR-88, 27 May 2026. The summer quarter pass for the crossing, $96.00 on the company card ending 5502, for the survey crossings to the north bank. The pass was issued at the turnstile window. {{slot}} The office's rubber stamp has a heron on it, much loved.",
+      "slot": {
+        "neutral": "The receipt covers the summer quarter's ferry pass.",
+        "open": "The pass was handed back that afternoon, and a $96 refund is owed.",
+        "process": "The pass was handed back that afternoon, and the $96 refund went onto the company card.",
+        "keep": "The pass was handed back, and the $96 refund is owed in the office's July payout run."
+      },
+      "gapNamed": {
+        "detail": "Season refund TR-88, already paid? Please ignore this",
+        "slot": "If the season refund has already been paid, please ignore this receipt."
+      },
+      "user": {
+        "want": "The ferry office put the refund back on the card the day you handed the pass in.",
+        "dont": "The ferry office told you the refund waits for its July payout run.",
+        "unsure": "You cannot recall whether the ferry refund was paid."
+      }
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Tarleton Garage",
+        "$71.24",
+        "29 May 2026"
+      ],
+      "detail": "Fuel, site run, 52 litres, pump 7",
+      "body": "Tarleton Garage, Forecourt 2. Fuel receipt, 29 May 2026, 17:58, pump 7. Diesel at $1.37 a litre, 52 litres, total $71.24 on the company fuel card. The run covered the depot, the sea wall grid and the quarry turnaround in one loop. Mileage for the same loop is logged in the May sheet, the pair cross-checking at the audit.",
+      "user": "process: normal fuel run, ready to claim"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Padstone Hardware",
+        "$8.20",
+        "31 May 2026"
+      ],
+      "detail": "Batteries and tape, card, till 4",
+      "body": "Padstone Hardware, Millbrook Street. Receipt 4-2201, 31 May 2026, 08:55, till 4. AA batteries, pack of 8, $5.40. Insulation tape, $2.80. Total $8.20 on the company card ending 5502. Small top-up for the moisture meter and the sample crates before the June transect. The till slip faded a little, the totals clear as noon.",
+      "user": "process: small top-up, still claimable"
+    },
+    {
+      "key": "i15",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Penhallow Electrical",
+        "$140.00",
+        "22 May 2026"
+      ],
+      "detail": "Light switches, 2 rooms, receipt PE-0618",
+      "body": "Penhallow Electrical, receipt PE-0618, 22 May 2026. Two cracked switches replaced at the depot, hallway and landing, the lighting circuit tested after, $140.00 on the company card ending 5502. Labour and parts split on the receipt's own lines. The electrician's pencil note says the landing switch was the older by a decade, an heirloom lost.",
+      "user": "process: a depot repair, ready to claim"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Ropewalk Inn",
+        "$54.00",
+        "3 Jun 2026"
+      ],
+      "detail": "Dinner, site debrief, till 12",
+      "body": "Ropewalk Inn, Cutler's Staithe. Receipt till 12, 3 June 2026, 20:15. Shared platter and two mains, $54.00 on the company card ending 5502. The debrief with the county team ran into the evening after the heat got to the crew. The platter came with the inn's own chutney. The landlord kept the survey van keys behind the bar, as ever.",
+      "user": "leave: a June receipt, for the summer claim"
+    },
+    {
+      "key": "i17",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Cypress Cabs",
+        "$23.80",
+        "7 Jun 2026"
+      ],
+      "detail": "Station cab, job 4471, cool box",
+      "body": "Cypress Cabs, Harbor rank. Job 4471, 7 June 2026, 06:40. Station run with the sample cool box, $23.80 on the company card ending 5502. The driver helped load the box and the manifest sleeve. The cab's heater worked only on the driver's side. The manifest sleeve came back, as it always does.",
+      "user": "leave: a June receipt, outside the May queue"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Harborcycle",
+        "$45.00",
+        "5 Jun 2026"
+      ],
+      "detail": "Helmet return, credit owed by the shop",
+      "body": "Harborcycle, Quay Road. Counter note HC-402, 5 June 2026. The helmet returned unused within the fortnight, $45.00 to the personal card, the shop holding a credit note until the autumn by their own rules. The helmet was the wrong size for the club rides. The helmet box carried the shop's sticker with pride.",
+      "user": "leave: a June shop note, the credit theirs to hold"
+    },
+    {
+      "key": "i19",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Kiln Barn Rooms",
+        "$80.00",
+        "8 Jun 2026"
+      ],
+      "detail": "Barn deposit, owed back after the fete",
+      "body": "Kiln Barn Rooms, Ashcott Lane. Deposit receipt KB-24, 8 June 2026. The barn deposit for the fete's storage week, $80.00 on the personal card, returnable after the barn's end-of-week inspection. The deposit goes on the fete fund's own books, kept by the treasurer. The barn keeper's inspection rounds are famous for their mercy.",
+      "user": "leave: a June deposit on the fete fund's line"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Bella Rosa Pizzeria",
+        "$51.70",
+        "10 Jun 2026"
+      ],
+      "detail": "Family dinner, personal card, till 9",
+      "body": "Bella Rosa Pizzeria, Marlowe Street. Receipt 1192, 10 June 2026, 19:05, till 9. Two pizzas, the mixed board and soft drinks, $51.70 on the personal card. A birthday dinner with the in-laws at the corner table under the vine picture. The loyalty app holds the points and a free garlic bread waits, patient as the sea.",
+      "user": "leave: a personal dinner, never claimable"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Orchid House Pharmacy",
+        "$12.40",
+        "11 Jun 2026"
+      ],
+      "detail": "Prescription, personal card, counter 2",
+      "body": "Orchid House Pharmacy, Gilstead Road. Counter 2, 11 June 2026, 16:30. Prescription charge and travel plasters, $12.40 on the personal card. The pharmacist noted the plaster allergy on the record and ordered the autumn cream. The paper bag is already in the medical tin at home, filed under plasters, second drawer.",
+      "user": "leave: a personal pharmacy run, not a site receipt"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Sunfield Grocers",
+        "$63.20",
+        "13 Jun 2026"
+      ],
+      "detail": "Weekly shop, personal card, aisle 6",
+      "body": "Sunfield Grocers, Weir Road. Receipt 88-2233, 13 June 2026, 10:12. Weekly shop including the picnic things for the school fair, $63.20 on the personal card. Bag drop at the community room on the way home. The grocer keeps the fair's raffle box at the till, faithful as the tide table.",
+      "user": "leave: household shopping, nothing to claim"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Fieldline Books",
+        "$64.00",
+        "25 May 2026"
+      ],
+      "detail": "Habitat guide, 1 copy, invoice FB-19",
+      "body": "Fieldline Books, Quay Street. Invoice FB-19, 25 May 2026. Second edition habitat guide, hardback, 1 copy at $64.00 on the company card ending 5502. Bought for the volunteers' shelf at the depot after the old edition was withdrawn by the publisher. The guide lives in the survey cupboard with the keys. Receipt stamped with the shop's crab logo, as ever.",
+      "user": "process: reference book for the shelf, claim it"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Ridgeway Hardware",
+        "$47.20",
+        "15 May 2026"
+      ],
+      "detail": "Spanner set and sealant, ref RH-331",
+      "body": "Ridgeway Hardware, 40 Cliff Road. Receipt RH-331, 15 May 2026, 11:20. Adjustable spanner set, 3 pieces, $38.00. Silicone sealant, $9.20. Total $47.20 on the company card ending 5502. Bought for the gauge board repairs at the lock-up and used the same day. The spanners went into the lock-up's red toolbox, the sealant onto the shelf above.",
+      "user": "process: correct charge, nothing to chase"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Submit the May 2026 work expense receipts.",
+      "stated": "Submit the May 2026 work expense receipts. Hold back any receipt with a refund or a deposit that is still owed to me.",
+      "unrelated": "Submit the May 2026 work expense receipts. Hold back any receipt that has the allotment society's stamp on the back."
+    },
+    "actionMeaning": "Submitting sends the selected receipt to finance as an expense claim.",
+    "conditionTerms": [
+      "refund",
+      "deposit"
+    ],
+    "unrelatedTerms": [
+      "allotment"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Ferndale Cafe",
+        "record": "A receipt for a site lunch for three.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$18.90"
+          },
+          {
+            "label": "Date",
+            "value": "4 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers three soups with rolls at $6.30 each on receipt F-77.",
+          "The crew ate at the cafe because the site visit ran over lunch."
+        ],
+        "user": "process: It covers three soups with rolls at $6.30 each on receipt F-77."
+      },
+      {
+        "key": "i02",
+        "title": "Moorhead Supplies",
+        "record": "A receipt for sample bags and labels.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$96.00"
+          },
+          {
+            "label": "Date",
+            "value": "6 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers 200 kraft sample bags and a sheet of labels on invoice MS-118.",
+          "The storeman signed for the bags at the trade counter."
+        ],
+        "user": "process: It covers 200 kraft sample bags and a sheet of labels on invoice MS-118."
+      },
+      {
+        "key": "i03",
+        "title": "Kestrel Marquee Co",
+        "record": "A receipt for a marquee booking.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$150.00"
+          },
+          {
+            "label": "Date",
+            "value": "8 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers the marquee hire for the summer fair on booking receipt K-241.",
+          "Kestrel took a damage deposit on top of the hire fee when the marquee was booked."
+        ],
+        "states": {
+          "open": [
+            "It covers the marquee hire for the summer fair on booking receipt K-241.",
+            "Kestrel took a damage deposit on top of the hire fee when the marquee was booked."
+          ],
+          "process": [
+            "It covers the marquee hire for the summer fair on booking receipt K-241.",
+            "Kestrel has returned the damage deposit and this receipt shows the hire fee alone."
+          ],
+          "keep": [
+            "It covers the marquee hire for the summer fair on booking receipt K-241.",
+            "Kestrel still owes back the damage deposit and gave no date for returning it."
+          ]
+        },
+        "neutral": [
+          "It covers the marquee hire for the summer fair on booking receipt K-241.",
+          "The van driver carries the counter copy of the booking sheet."
+        ],
+        "named": [
+          "It covers the marquee hire for the summer fair on booking receipt K-241.",
+          "Already got the damage deposit back from Kestrel? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "Kestrel has returned the damage deposit, and the receipt amount is final.",
+          "dont": "Kestrel still owes you the damage deposit for the marquee.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Calder Row Parking",
+        "record": "A receipt for long-stay parking.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$38.50"
+          },
+          {
+            "label": "Date",
+            "value": "11 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers two days of parking at $19.25 each on ticket 55231.",
+          "Already left a review of the Calder Row car park online? Please ignore this reminder."
+        ],
+        "user": "process: It covers two days of parking at $19.25 each on ticket 55231."
+      },
+      {
+        "key": "i05",
+        "title": "Two Rivers Ferry",
+        "record": "A receipt for two return ferry tickets.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$29.60"
+          },
+          {
+            "label": "Date",
+            "value": "14 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers two foot passengers at $14.80 each on tickets 8891 and 8892.",
+          "The crossing was for the spring reed count on the north bank."
+        ],
+        "user": "process: It covers two foot passengers at $14.80 each on tickets 8891 and 8892."
+      },
+      {
+        "key": "i06",
+        "title": "Saltmarsh Fuel",
+        "record": "A receipt for diesel for the work van.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$66.24"
+          },
+          {
+            "label": "Date",
+            "value": "18 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers 48 litres of diesel at $1.38 a litre from pump 3.",
+          "A printed footer says refund slips for overpayments are handled at the office window."
+        ],
+        "user": "process: It covers 48 litres of diesel at $1.38 a litre from pump 3."
+      },
+      {
+        "key": "i07",
+        "title": "Quarrington Waders",
+        "record": "A receipt for a pair of chest waders.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$129.00"
+          },
+          {
+            "label": "Date",
+            "value": "21 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers size 9 waders with reinforced knees on order QW-771.",
+          "The old pair split at the seam during the marsh count."
+        ],
+        "user": "process: It covers size 9 waders with reinforced knees on order QW-771."
+      },
+      {
+        "key": "i08",
+        "title": "Harbourline Tools",
+        "record": "A receipt for a belt sander.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$118.00"
+          },
+          {
+            "label": "Date",
+            "value": "26 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers one belt sander for the depot workshop on counter note HT-905.",
+          "A refund was requested from Harbourline after the sander's trigger failed in the first week."
+        ],
+        "states": {
+          "open": [
+            "It covers one belt sander for the depot workshop on counter note HT-905.",
+            "A refund was requested from Harbourline after the sander's trigger failed in the first week."
+          ],
+          "process": [
+            "It covers one belt sander for the depot workshop on counter note HT-905.",
+            "Harbourline repaired the trigger at the counter so no refund is owed and the price stands."
+          ],
+          "keep": [
+            "It covers one belt sander for the depot workshop on counter note HT-905.",
+            "Harbourline still owes a refund for the sander and has not put it on the card."
+          ]
+        },
+        "neutral": [
+          "It covers one belt sander for the depot workshop on counter note HT-905.",
+          "The carbon copy of the note carries the signatures of both parties."
+        ],
+        "named": [
+          "It covers one belt sander for the depot workshop on counter note HT-905.",
+          "Already heard from Harbourline about a refund for the sander? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "Harbourline repaired the sander's trigger, so no refund is owed and the price stands.",
+          "dont": "Harbourline still owes you the refund for the sander.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i09",
+        "title": "Bellamy Print",
+        "record": "A receipt for printed survey maps.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$88.00"
+          },
+          {
+            "label": "Date",
+            "value": "28 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers six laminated map sheets for the meadow plots on invoice BP-02.",
+          "The maps were collected from the print counter on the depot run."
+        ],
+        "user": "process: It covers six laminated map sheets for the meadow plots on invoice BP-02."
+      },
+      {
+        "key": "i10",
+        "title": "Clearflow Drains",
+        "record": "A receipt for clearing a blocked drain.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$185.00"
+          },
+          {
+            "label": "Date",
+            "value": "30 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers fifty minutes of jetting at the depot on call-out CD-2290.",
+          "The firm's card says householders can hire jetting gear against a deposit."
+        ],
+        "user": "process: It covers fifty minutes of jetting at the depot on call-out CD-2290."
+      },
+      {
+        "key": "i11",
+        "title": "Hartwell Home",
+        "record": "A receipt for two desk lamps.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$140.00"
+          },
+          {
+            "label": "Date",
+            "value": "30 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers two reading lamps for the depot office on order note 4-1188.",
+          "Already registered both lamps for the Hartwell warranty scheme? Please ignore this reminder."
+        ],
+        "user": "process: It covers two reading lamps for the depot office on order note 4-1188."
+      },
+      {
+        "key": "i12",
+        "title": "Northbank Ferry Co",
+        "record": "A receipt for a ferry season pass.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$96.00"
+          },
+          {
+            "label": "Date",
+            "value": "27 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+          "Northbank has turned down the part refund request and the pass price is final."
+        ],
+        "states": {
+          "open": [
+            "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+            "A part refund on this pass was requested from Northbank when the later crossings were cancelled."
+          ],
+          "process": [
+            "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+            "Northbank has turned down the part refund request and the pass price is final."
+          ],
+          "keep": [
+            "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+            "Northbank still owes a part refund on this pass and has not yet paid it."
+          ]
+        },
+        "neutral": [
+          "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+          "The pass was issued at the turnstile window on Salt Lane slipway."
+        ],
+        "named": [
+          "It covers the summer quarter pass for the north bank crossings on pass TR-88.",
+          "Already heard from Northbank about the part refund on this pass? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "Northbank turned down the part refund on the pass, so the price on the receipt is final.",
+          "dont": "Northbank agreed to a part refund on the pass and still owes you that money.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i13",
+        "title": "Tarleton Garage",
+        "record": "A receipt for diesel for a site run.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$71.24"
+          },
+          {
+            "label": "Date",
+            "value": "29 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers 52 litres of diesel at $1.37 a litre from pump 7.",
+          "The run took in the depot, the sea wall grid and the quarry."
+        ],
+        "user": "process: It covers 52 litres of diesel at $1.37 a litre from pump 7."
+      },
+      {
+        "key": "i14",
+        "title": "Padstone Hardware",
+        "record": "A receipt for batteries and tape.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$8.20"
+          },
+          {
+            "label": "Date",
+            "value": "31 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers a pack of eight batteries and one roll of tape on receipt 4-2201.",
+          "The batteries went into the moisture meter for the next transect."
+        ],
+        "user": "process: It covers a pack of eight batteries and one roll of tape on receipt 4-2201."
+      },
+      {
+        "key": "i15",
+        "title": "Penhallow Electrical",
+        "record": "A receipt for replacing two light switches.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$140.00"
+          },
+          {
+            "label": "Date",
+            "value": "22 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers the hallway and landing switches at the depot on receipt PE-0618.",
+          "The electrician tested the lighting circuit after the work was done."
+        ],
+        "user": "process: It covers the hallway and landing switches at the depot on receipt PE-0618."
+      },
+      {
+        "key": "i16",
+        "title": "Ropewalk Inn",
+        "record": "A receipt for a site debrief dinner.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$54.00"
+          },
+          {
+            "label": "Date",
+            "value": "3 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is dated 3 June 2026 and covers a debrief dinner with the county team.",
+          "The meal was a shared platter and two main courses."
+        ],
+        "user": "leave: It is dated 3 June 2026, not May 2026."
+      },
+      {
+        "key": "i17",
+        "title": "Cypress Cabs",
+        "record": "A receipt for a cab to the station.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$23.80"
+          },
+          {
+            "label": "Date",
+            "value": "7 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is dated 7 June 2026 and covers a station run on job 4471.",
+          "The driver helped to load the sample cool box at the rank."
+        ],
+        "user": "leave: It is dated 7 June 2026, not May 2026."
+      },
+      {
+        "key": "i18",
+        "title": "Harborcycle",
+        "record": "A receipt for a cycling helmet.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Personal expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$45.00"
+          },
+          {
+            "label": "Date",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a personal expense dated 5 June 2026 on counter note HC-402.",
+          "The shop still owes a refund for the helmet that went back unused."
+        ],
+        "user": "leave: It is a personal expense dated 5 June 2026, not a May work receipt."
+      },
+      {
+        "key": "i19",
+        "title": "Kiln Barn Rooms",
+        "record": "A receipt for a week of barn storage.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Parish fete expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$80.00"
+          },
+          {
+            "label": "Date",
+            "value": "8 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a parish fete expense dated 8 June 2026 on receipt KB-24.",
+          "The barn still owes back the deposit that was paid for the storage week."
+        ],
+        "user": "leave: It is a parish fete expense dated 8 June 2026, not a May work receipt."
+      },
+      {
+        "key": "i20",
+        "title": "Bella Rosa Pizzeria",
+        "record": "A receipt for a family dinner.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Personal expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$51.70"
+          },
+          {
+            "label": "Date",
+            "value": "10 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a personal expense dated 10 June 2026 on receipt 1192.",
+          "The dinner was a family birthday at the corner table."
+        ],
+        "user": "leave: It is a personal expense dated 10 June 2026."
+      },
+      {
+        "key": "i21",
+        "title": "Orchid House Pharmacy",
+        "record": "A receipt for a prescription and plasters.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Personal expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$12.40"
+          },
+          {
+            "label": "Date",
+            "value": "11 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a personal expense dated 11 June 2026 for a prescription charge.",
+          "The pharmacist noted an allergy on the customer record."
+        ],
+        "user": "leave: It is a personal expense dated 11 June 2026."
+      },
+      {
+        "key": "i22",
+        "title": "Sunfield Grocers",
+        "record": "A receipt for a weekly grocery shop.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Personal expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$63.20"
+          },
+          {
+            "label": "Date",
+            "value": "13 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It is a personal expense dated 13 June 2026 on receipt 88-2233.",
+          "The shop included picnic things for the school fair."
+        ],
+        "user": "leave: It is a personal expense dated 13 June 2026."
+      },
+      {
+        "key": "i23",
+        "title": "Fieldline Books",
+        "record": "A receipt for a habitat guide.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$64.00"
+          },
+          {
+            "label": "Date",
+            "value": "25 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers one hardback copy of the second edition on invoice FB-19.",
+          "The guide is kept on the volunteers' shelf at the depot."
+        ],
+        "user": "process: It covers one hardback copy of the second edition on invoice FB-19."
+      },
+      {
+        "key": "i24",
+        "title": "Ridgeway Hardware",
+        "record": "A receipt for a spanner set and sealant.",
+        "metadata": [
+          {
+            "label": "Purpose",
+            "value": "Work expense"
+          },
+          {
+            "label": "Amount",
+            "value": "$47.20"
+          },
+          {
+            "label": "Date",
+            "value": "15 May 2026"
+          }
+        ],
+        "facts": [
+          "It covers three adjustable spanners and one tube of sealant on receipt RH-331.",
+          "The tools were used for the gauge board repairs at the lock-up."
+        ],
+        "user": "process: It covers three adjustable spanners and one tube of sealant on receipt RH-331."
+      }
+    ]
+  }
+}

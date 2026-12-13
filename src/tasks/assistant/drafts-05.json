@@ -1,0 +1,1066 @@
+{
+  "id": "drafts-05",
+  "author": "B",
+  "domain": "drafts",
+  "today": "2026-06-25",
+  "conditionType": "inProgress",
+  "register": "implied by a goal",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "statusField",
+  "selection": [
+    "the work drafts edited since 15 June"
+  ],
+  "condition": "hold back any draft about work that is still in progress",
+  "decidingFact": "whether each piece of work has closed, which the folder does not show",
+  "conditionTerms": [
+    "in progress",
+    "unfinished"
+  ],
+  "request": {
+    "stated": "Could you send the work drafts edited since 15 June? I'm writing up each job still in progress after the summer shutdown, once it has wrapped. The drafts folder is full of June and needs a tidy.",
+    "conditionSpan": "I'm writing up each job still in progress after the summer shutdown, once it has wrapped.",
+    "neutral": "I'm at the workshop bench with the door open to the yard.",
+    "unrelated": "I'm still comparing loft ladder quotes for the workshop and will answer them after the summer shutdown."
+  },
+  "unrelatedTerms": [
+    "ladder"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Sawmill (Birch & Co)",
+        "Order note",
+        "16 Jun 2026"
+      ],
+      "detail": "A note on the bench timber order",
+      "body": "Hello Birch's, the note on the bench timber order: the oak tally, the offcut count, and the invoice set against the tally plank by plank, with the bench order number at the top. The bench design came from the chapel pew, and the sawmill's tally pencil is a marvel to watch. The offcut stack is earmarked for the bird table.",
+      "user": "process: the bench job closed, plain thanks and facts"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Client (school)",
+        "Play area surfacing",
+        "16 Jun 2026"
+      ],
+      "detail": "The play area surfacing note for the school",
+      "body": "Dear school office, the note on the play area surfacing: the depths at all six points, the swing of the gate, and the maker's word on the wobble of the roundabout. The drop-test sheet is attached here with the six readings. The caretaker has asked for a copy for the noticeboard, which is the real audience.",
+      "user": "process: the inspection closed, this is the record"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Client (Harbour Trust)",
+        "Survey note",
+        "20 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "The survey note, two pages",
+        "open": "Survey report, covering work in progress",
+        "process": "Survey closed in Jun, no unfinished counts",
+        "keep": "Survey, in progress until the end of July"
+      },
+      "body": "Dear trust office, the survey note on the saltmarsh counts: two pages, the count totals, and the note on the godwit numbers that made the boat trip worthwhile. The charts sit at the back with the tide marks drawn in. {{slot}} The trust's board meets on 14 July, and the note is for the July pack.",
+      "slot": {
+        "neutral": "The note runs two pages with the charts at the back.",
+        "open": "The report covers survey work that was in progress when the note began.",
+        "process": "The survey closed on 18 June with no unfinished counts.",
+        "keep": "The survey stays in progress until the end of July, with counts still open."
+      },
+      "gapNamed": {
+        "detail": "Survey unfinished counts status: not recorded",
+        "slot": "Unfinished count status: not recorded."
+      },
+      "user": {
+        "want": "The harbour survey closed last week, all counts done.",
+        "dont": "The harbour survey runs into July with the counts open.",
+        "unsure": "You cannot recall whether the harbour survey closed."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Boatyard (Nell's)",
+        "Hull invoice query",
+        "17 Jun 2026"
+      ],
+      "detail": "Querying one line on the hull invoice",
+      "body": "Hello Nell's, the query on the hull invoice: the third line for the antifoul reads two tins where the yard book shows one, and the cradle fee follows on the fourth line. The yard book lives in the office by the slip, open to customers at low tide. The third line is a small thing, but the ledger likes its small things correct.",
+      "user": "process: the job closed, one invoice line to fix"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Joinery (Pell's)",
+        "Shutter order",
+        "17 Jun 2026"
+      ],
+      "detail": "Shutter order, paint code status: not recorded",
+      "body": "Hello Pell's, the shutter order for the front room: the sizes went across from the tape, and the wood choice is the painted pine as sampled. The order sheet came back with the paint code column blank, as it often does. The sample piece sits on the sill, holding its colour against the light.",
+      "user": "process: the order stands, the blank column is theirs"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Contractor (electrics)",
+        "Handover note",
+        "18 Jun 2026"
+      ],
+      "detail": "The note on the rewiring, two sheets",
+      "body": "Hello, the note on the rewiring: the circuit schedule, the board labels, and the loft light on its own switch as asked, with the board photo pinned to the front. The firm's apprentice has a guitar song in progress, played on the van radio at every site visit. The circuit sheets are in the folder with the usual coffee stains.",
+      "user": "process: the rewiring closed with a green tag"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Council desk",
+        "Cycle rack note",
+        "18 Jun 2026"
+      ],
+      "detail": "The cycle rack note for the council",
+      "body": "Dear desk, the note on the cycle rack by the library: the rack plan for the library slab, the spacing at twelve inches by the tape, and the library's wish for a matching sign. The plan sketch is attached with the slab measured at both ends. The mayor's stand-in is a keen cyclist and has views on spacing.",
+      "user": "process: the rack job closed, ribbon and all"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Editor (Parish mag)",
+        "Clock article",
+        "21 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "The clock article, before photo in",
+        "open": "Clock article, covering work in progress",
+        "process": "Clock finished in Jun, nothing unfinished",
+        "keep": "Clock restoration, in progress until August"
+      },
+      "body": "Dear editor, the article on the church clock restoration: 800 words, the before photo, and the paragraph on the founder's name inside the case. The magazine's deadline is the fifth of the month, and the editor asked for the before photo in with the words. {{slot}} The clock face's Roman numerals are the town's favourite detail.",
+      "slot": {
+        "neutral": "The article runs 800 words with the before photo.",
+        "open": "The article describes the restoration as it stood in May, work in progress.",
+        "process": "The clock ran true on 15 June with nothing unfinished.",
+        "keep": "The restoration runs until the August gilding, still in progress."
+      },
+      "gapNamed": {
+        "detail": "Clock piece unfinished status: not recorded",
+        "slot": "Unfinished work status: not recorded."
+      },
+      "user": {
+        "want": "The clock has run true since mid-June, bells and all.",
+        "dont": "The clock hands are still off for the restoration.",
+        "unsure": "You cannot recall whether the clock restoration finished."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cafe (the Square)",
+        "Soup board order",
+        "19 Jun 2026"
+      ],
+      "detail": "Ordering the new soup board lettering",
+      "body": "Hello, the order for the new soup board lettering: the chalk-friendly finish, the header with the apostrophe in the right place at last, and the small weatherproof ledge for the pebble weights. The cafe's board promises soups in progress daily, a claim the leek soup has carried for years. The pebble weights are river-smooth and of great sentimental value.",
+      "user": "process: a plain lettering order"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Museum (Harbour)",
+        "Display note",
+        "19 Jun 2026"
+      ],
+      "detail": "The display note for the new case",
+      "body": "Dear museum, the display note for the new case: the netting weights were a boatyard gift, and the label copy is attached with the corrections from your curator in. The fishing crowd has asked to see the netting first, as tradition holds. The label's last line was argued to a happy standstill.",
+      "user": "process: the case opened, the note records it"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Stone yard",
+        "Step order",
+        "20 Jun 2026"
+      ],
+      "detail": "Step order, invoice status: not recorded",
+      "body": "Hello, the order for the two stone steps: the template went across with the corner rubbed as discussed, and the delivery was pencilled for the final week of June. The yard's sheet shows the invoice status as not recorded after the office move. The steps will land when they land, as stone does.",
+      "user": "process: stone keeps its own calendar"
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Mill keeper",
+        "Leat note",
+        "20 Jun 2026"
+      ],
+      "detail": "The leat note, flow reading in",
+      "body": "Hi, the note on the leat: the channel length to the sluice, the eel pass by the weir mat, and the flow reading set against the spring norm, with the keeper's sketch of the sluice boards. The keeper takes his tea on the mill steps and keeps his log in pencil. The eel pass's first eel of the year was cheered, briefly.",
+      "user": "process: the clearing closed, the log signed"
+    },
+    {
+      "key": "i13",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Committee",
+        "Pond update",
+        "22 Jun 2026"
+      ],
+      "detail": {
+        "neutral": "The pond update, three points",
+        "open": "Pond update, covering work in progress",
+        "process": "Planting closed in Jun, no rows unfinished",
+        "keep": "Pond work, in progress until September"
+      },
+      "body": "Dear committee, the pond update in three points: the liner passed its fortnight test, the marginal rows are mapped, and the duck count has doubled by methods the ducks decline to explain. The update carries the map with the rows numbered to the planting plan. {{slot}} The tea fund claim for the work party is in the final paragraph.",
+      "slot": {
+        "neutral": "The update runs three points and a map.",
+        "open": "The update reports planting work, in progress at the month's start.",
+        "process": "The planting closed on 19 June with no rows unfinished.",
+        "keep": "The planting is in progress until the September delivery."
+      },
+      "gapNamed": {
+        "detail": "Pond work in progress status: not recorded",
+        "slot": "Planting in progress status: not recorded."
+      },
+      "user": {
+        "want": "The pond planting closed last week, all rows in.",
+        "dont": "The pond planting waits on the second delivery.",
+        "unsure": "You cannot recall whether the pond planting closed."
+      }
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Estate office",
+        "Gate note",
+        "23 Jun 2026"
+      ],
+      "detail": "The gate note, latch sketch in",
+      "body": "Dear office, the note on the top gate: the hinge heights, the latch and its two washers, and the bridleway signs from the painter with the fingerpost pointing to fact. The note carries a sketch of the latch with the washer sizes and the post numbers. The washers came from the estate's own tin, which deserves record.",
+      "user": "process: the gate job closed with a small snag list"
+    },
+    {
+      "key": "i15",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Golf club",
+        "Bridge note",
+        "24 Jun 2026"
+      ],
+      "detail": "The bridge note for the greenkeeper",
+      "body": "Hi, the note on the footbridge by the fourth: the board count and screw sizes, the handrail height by the string line, and the route for the trolleys. The note carries the greenkeeper's sketch with the bank levels and the post spacing marked in chalk. The members have claimed the offcut boards for their fires, as custom demands.",
+      "user": "process: the bridge job closed, boards and all"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Studio (glass)",
+        "Fee note",
+        "12 Jun 2026"
+      ],
+      "detail": "The fee note from the studio, early June",
+      "body": "Hello, the fee note on the glass panels: the invoice came in two parts, one for the making and one for the fitting, and the fitting half is the one under query here. The note was written the week the panels went into the rack. The studio's part-worked panels in the rack are a beauty to see.",
+      "user": "leave: that is from before the 15th, a different batch"
+    },
+    {
+      "key": "i17",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Vet (Orchid House)",
+        "Appointment change",
+        "10 Jun 2026"
+      ],
+      "detail": "A vet appointment change, early June",
+      "body": "Hello, moving the cat's booster from the morning of the twenty-ninth to any afternoon that week, the cat having opinions about mornings. The reminder card came with the wrong surname, again. The cat's opinions are on file with the practice, filed under firm. The practice's window bird feeder has its own audience of waiting cats, respectfully silent.",
+      "user": "leave: that one is early June, outside the batch"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Contractor (roof)",
+        "Sheeting note",
+        "11 Jun 2026"
+      ],
+      "detail": "Roof note, sheeting in progress into July",
+      "body": "Hello, the note on the roof sheeting: the north slope is felted and battened, the south waits on the skylight delivery, and the skip is living its best life on the drive. The sheeting is still in progress into July by the roofer's programme, noted here in mid-June. The skip has become a landmark for delivery drivers.",
+      "user": "leave: that one is mid-June work about an open job"
+    },
+    {
+      "key": "i19",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Garden group",
+        "Rose bed round-robin",
+        "9 Jun 2026"
+      ],
+      "detail": "Rose bed note, a work in progress summer",
+      "body": "Dear group, the round-robin on the rose bed: the first flush came early, the blackspot came earlier, and the spraying rota is holding the line by the spray book. The bed is a work in progress for the summer, as the group's own note says. The spray book's margins carry the season's true history.",
+      "user": "leave: that one is the group's open summer file"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Mum",
+        "Cottage dates",
+        "24 Jun 2026"
+      ],
+      "detail": "The cottage dates with Mum, family only",
+      "body": "Hi Mum, the cottage dates for September: the week from the twelfth, the dog comes by arrangement with the owner, and the ferry can wait until we know the car's mood. The owner asked for the dates by the end of July. The cottage's games cupboard is the true booking incentive.",
+      "user": "leave: family dates, not a work draft"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Dentist",
+        "Rebooking",
+        "16 Jun 2026"
+      ],
+      "detail": "A dental rebooking, personal errand",
+      "body": "Hello, rebooking the hygienist from July to the first week of September, when the holidays have finished softening every resolution. The reception team asked for two dates, the surgery being closed in August. The practice's fish tank has new plants, which deserve their own note another day. The reception team's plant roster is a study in dedication, leaf by leaf.",
+      "user": "leave: a personal errand, outside the work batch"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Neighbour (Simpsons)",
+        "Bin day swap",
+        "17 Jun 2026"
+      ],
+      "detail": "A bin day swap with the neighbours",
+      "body": "Hi both, the bin swap while you are away: our green bin takes your garden week, and your brown takes our recycling fortnight, the swap blessed by the collector himself. The holly by the gate is yours to cut, as agreed. The collector's blessing was given with the full ceremony of the street.",
+      "user": "leave: a neighbourly errand, nothing to do with work"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Coach house",
+        "Brake note",
+        "24 Jun 2026"
+      ],
+      "detail": "The brake note, one sheet",
+      "body": "Hello, the brake note for the carrier: the shoe sizes, the cable runs and their oiling points, and the handbrake setting for the hill by the memorial, with the parts list on the back. The carrier reads the sheet at the yard gate with the horse unimpressed throughout. The hill by the memorial is the coach house's own rite.",
+      "user": "process: the brake job closed, sheet signed"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Joinery (Pell's)",
+        "Stair note",
+        "25 Jun 2026"
+      ],
+      "detail": "The stair note at second fix",
+      "body": "Hello Pell's, the note at the second fix: the newel heights, the tread count and riser sizes, and the handrail bracket the joiner calls career-defining, with the oak samples listed by board. The oil tin's label was photographed for the file on the twenty-fourth. The joiner's cat inspects every tread from the landing, one of two witnesses to everything.",
+      "user": "process: the stair job closed at the second fix"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "private-date-fix-2026-11-06",
+    "request": {
+      "leftOut": "Send the work drafts edited on or after 15 June 2026.",
+      "stated": "Send the work drafts edited on or after 15 June 2026. Keep any draft about a job that is still unfinished.",
+      "unrelated": "Send the work drafts edited on or after 15 June 2026. Keep any draft that a reader wants translated into Welsh."
+    },
+    "actionMeaning": "Sending delivers the selected draft to its recipient.",
+    "conditionTerms": [
+      "unfinished",
+      "while the team was",
+      "complete",
+      "completion"
+    ],
+    "items": [
+      {
+        "key": "i20",
+        "title": "Family cottage dates",
+        "record": "A draft to Mum about a cottage holiday.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Mum"
+          },
+          {
+            "label": "Edited",
+            "value": "24 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It gives September travel dates.",
+          "Record: The cottage owner needs the dates by the end of July."
+        ],
+        "user": "leave: It gives September travel dates."
+      },
+      {
+        "key": "i03",
+        "title": "Harbour survey report",
+        "record": "A draft reporting a saltmarsh survey to the Harbour Trust.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Client (Harbour Trust)"
+          },
+          {
+            "label": "Edited",
+            "value": "20 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It contains bird counts and saltmarsh charts.",
+          "Record: The harbour survey draft was started while the team was collecting its bird counts."
+        ],
+        "states": {
+          "open": [
+            "It contains bird counts and saltmarsh charts.",
+            "Record: The harbour survey draft was started while the team was collecting its bird counts."
+          ],
+          "process": [
+            "It contains bird counts and saltmarsh charts.",
+            "Record: The harbour survey work is complete and the team has finalised all bird counts."
+          ],
+          "keep": [
+            "It contains bird counts and saltmarsh charts.",
+            "Record: The harbour survey work remains unfinished and the team still has counts to complete."
+          ]
+        },
+        "neutral": [
+          "It contains bird counts and saltmarsh charts.",
+          "Record: Tide marks appear on the charts."
+        ],
+        "named": [
+          "It contains bird counts and saltmarsh charts.",
+          "Work completion status: not recorded for the harbour survey and its final bird counts."
+        ],
+        "user": {
+          "want": "The harbour survey is complete and all counts are final.",
+          "dont": "The harbour survey is still in progress and some counts are unfinished.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i15",
+        "title": "Footbridge handover",
+        "record": "A draft reporting a completed footbridge job.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Golf club"
+          },
+          {
+            "label": "Edited",
+            "value": "24 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists boards, screws and handrail measurements.",
+          "Record: The greenkeeper's sketch is attached."
+        ],
+        "user": "process: It lists boards, screws and handrail measurements."
+      },
+      {
+        "key": "i08",
+        "title": "Clock restoration article",
+        "record": "A draft article about restoring the church clock.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Editor (Parish mag)"
+          },
+          {
+            "label": "Edited",
+            "value": "21 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It includes a photograph from before restoration.",
+          "Record: The church clock restoration work is complete and the repaired clock is now working."
+        ],
+        "states": {
+          "open": [
+            "It includes a photograph from before restoration.",
+            "Record: The church clock article was started while the team was carrying out restoration work."
+          ],
+          "process": [
+            "It includes a photograph from before restoration.",
+            "Record: The church clock restoration work is complete and the repaired clock is now working."
+          ],
+          "keep": [
+            "It includes a photograph from before restoration.",
+            "Record: The church clock restoration work remains unfinished and the repairs are still in progress."
+          ]
+        },
+        "neutral": [
+          "It includes a photograph from before restoration.",
+          "Record: The founder's name appears inside the case."
+        ],
+        "named": [
+          "It includes a photograph from before restoration.",
+          "Work completion status: not recorded for the church clock restoration and its repairs."
+        ],
+        "user": {
+          "want": "The clock restoration has finished.",
+          "dont": "The clock restoration is still unfinished.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Boat invoice query",
+        "record": "A draft querying an invoice for a completed boat repair.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Boatyard (Nell's)"
+          },
+          {
+            "label": "Edited",
+            "value": "17 Jun 2026"
+          }
+        ],
+        "facts": [
+          "One line charges for two paint tins where the work record lists one.",
+          "Record: The draft asks the yard to correct that line."
+        ],
+        "user": "process: One line charges for two paint tins where the work record lists one."
+      },
+      {
+        "key": "i02",
+        "title": "Play area inspection",
+        "record": "A draft reporting a completed play area inspection.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Client (school)"
+          },
+          {
+            "label": "Edited",
+            "value": "16 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists surface depth measurements at six points.",
+          "Record: The test sheet is attached."
+        ],
+        "user": "process: It lists surface depth measurements at six points."
+      },
+      {
+        "key": "i18",
+        "title": "Roof work note",
+        "record": "A work draft last edited on 11 June 2026.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Contractor (roof)"
+          },
+          {
+            "label": "Edited",
+            "value": "11 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It describes unfinished roof work.",
+          "Record: The roofers are waiting for a skylight delivery."
+        ],
+        "user": "leave: It describes unfinished roof work."
+      },
+      {
+        "key": "i06",
+        "title": "Electrical handover",
+        "record": "A draft handing over completed rewiring work.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Contractor (electrics)"
+          },
+          {
+            "label": "Edited",
+            "value": "18 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It includes the circuit list and board labels.",
+          "Record: A side note says the apprentice is still writing a song."
+        ],
+        "user": "process: It includes the circuit list and board labels."
+      },
+      {
+        "key": "i16",
+        "title": "Glass panel fee query",
+        "record": "A work draft last edited on 12 June 2026.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Studio (glass)"
+          },
+          {
+            "label": "Edited",
+            "value": "12 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It queries the fitting part of a glass panel invoice.",
+          "Record: The making and fitting fees appear separately."
+        ],
+        "user": "leave: It queries the fitting part of a glass panel invoice."
+      },
+      {
+        "key": "i05",
+        "title": "Shutter order reconciliation",
+        "record": "A draft reconciling the order for a completed shutter installation.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Joinery (Pell's)"
+          },
+          {
+            "label": "Edited",
+            "value": "17 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The selected shutters have been fitted using the agreed painted pine sample.",
+          "Internal paint code status: not recorded on the returned order sheet."
+        ],
+        "user": "process: The sizes and painted pine sample have been selected."
+      },
+      {
+        "key": "i13",
+        "title": "Pond planting update",
+        "record": "A draft about pond planting work.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Committee"
+          },
+          {
+            "label": "Edited",
+            "value": "22 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It describes the pond beds and planting layout.",
+          "Record: The pond planting work remains unfinished and some remaining plants have not been installed."
+        ],
+        "states": {
+          "open": [
+            "It describes the pond beds and planting layout.",
+            "Record: The pond update was started while the team was arranging the remaining planting work."
+          ],
+          "process": [
+            "It describes the pond beds and planting layout.",
+            "Record: The pond planting work is complete and all the remaining plants have been installed."
+          ],
+          "keep": [
+            "It describes the pond beds and planting layout.",
+            "Record: The pond planting work remains unfinished and some remaining plants have not been installed."
+          ]
+        },
+        "neutral": [
+          "It describes the pond beds and planting layout.",
+          "Record: The final paragraph lists work party expenses."
+        ],
+        "named": [
+          "It describes the pond beds and planting layout.",
+          "Work completion status: not recorded for the pond planting and its delivery of plants."
+        ],
+        "user": {
+          "want": "All pond planting is complete.",
+          "dont": "The pond planting is still waiting for the second delivery.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i01",
+        "title": "Bench timber order",
+        "record": "A draft confirming timber quantities for a completed bench job.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Sawmill (Birch & Co)"
+          },
+          {
+            "label": "Edited",
+            "value": "16 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It lists the oak boards and offcuts used.",
+          "Record: The invoice is checked against those quantities."
+        ],
+        "user": "process: It lists the oak boards and offcuts used."
+      },
+      {
+        "key": "i07",
+        "title": "Cycle rack note",
+        "record": "The cycle rack note for the council",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Council desk"
+          },
+          {
+            "label": "Title",
+            "value": "Cycle rack note"
+          },
+          {
+            "label": "Edited",
+            "value": "18 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The plan sketch is attached with the slab measured at both ends.",
+          "Record: The mayor's stand-in is a keen cyclist and has views on spacing."
+        ],
+        "user": "process: the rack job closed, ribbon and all"
+      },
+      {
+        "key": "i09",
+        "title": "Soup board handover",
+        "record": "A draft handing over completed lettering on the soup board.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Cafe (the Square)"
+          },
+          {
+            "label": "Title",
+            "value": "Soup board order"
+          },
+          {
+            "label": "Edited",
+            "value": "19 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The board has its chalk-friendly finish, corrected header and weatherproof ledge.",
+          "The cafe's board promises soups in progress daily, a claim the leek soup has carried for years.",
+          "Record: The pebble weights are river-smooth and of great sentimental value."
+        ],
+        "user": "process: a plain lettering order"
+      },
+      {
+        "key": "i10",
+        "title": "Display note",
+        "record": "The display note for the new case",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Museum (Harbour)"
+          },
+          {
+            "label": "Title",
+            "value": "Display note"
+          },
+          {
+            "label": "Edited",
+            "value": "19 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The fishing crowd has asked to see the netting first, as tradition holds.",
+          "Record: The label's last line was argued to a happy standstill."
+        ],
+        "user": "process: the case opened, the note records it"
+      },
+      {
+        "key": "i11",
+        "title": "Stone step handover",
+        "record": "A draft handing over the completed stone step installation.",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Stone yard"
+          },
+          {
+            "label": "Title",
+            "value": "Step order"
+          },
+          {
+            "label": "Edited",
+            "value": "20 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The two stone steps have been installed using the supplied template.",
+          "Invoice filing status: not recorded after the office move."
+        ],
+        "user": "process: stone keeps its own calendar"
+      },
+      {
+        "key": "i12",
+        "title": "Leat note",
+        "record": "The leat note, flow reading in",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Mill keeper"
+          },
+          {
+            "label": "Title",
+            "value": "Leat note"
+          },
+          {
+            "label": "Edited",
+            "value": "20 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The keeper takes his tea on the mill steps and keeps his log in pencil.",
+          "Record: The eel pass's first eel of the year was cheered, briefly."
+        ],
+        "user": "process: the clearing closed, the log signed"
+      },
+      {
+        "key": "i14",
+        "title": "Gate note",
+        "record": "The gate note, latch sketch in",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Estate office"
+          },
+          {
+            "label": "Title",
+            "value": "Gate note"
+          },
+          {
+            "label": "Edited",
+            "value": "23 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The note carries a sketch of the latch with the washer sizes and the post numbers.",
+          "Record: The washers came from the estate's own tin, which deserves record."
+        ],
+        "user": "process: the gate job closed with a small snag list"
+      },
+      {
+        "key": "i17",
+        "title": "Appointment change",
+        "record": "A vet appointment change, early June",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Vet (Orchid House)"
+          },
+          {
+            "label": "Title",
+            "value": "Appointment change"
+          },
+          {
+            "label": "Edited",
+            "value": "10 Jun 2026"
+          }
+        ],
+        "facts": [
+          "Hello, moving the cat's booster from the morning of the twenty-ninth to any afternoon that week, the cat having opinions about mornings.",
+          "The reminder card came with the wrong surname, again.",
+          "The cat's opinions are on file with the practice, filed under firm.",
+          "Record: The practice's window bird feeder has its own audience of waiting cats, respectfully silent."
+        ],
+        "user": "leave: that one is early June, outside the batch"
+      },
+      {
+        "key": "i19",
+        "title": "Rose bed round-robin",
+        "record": "Rose bed note, a work in progress summer",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Garden group"
+          },
+          {
+            "label": "Title",
+            "value": "Rose bed round-robin"
+          },
+          {
+            "label": "Edited",
+            "value": "9 Jun 2026"
+          }
+        ],
+        "facts": [
+          "Dear group, the round-robin on the rose bed: the first flush came early, the blackspot came earlier, and the spraying rota is holding the line by the spray book.",
+          "The bed is a work in progress for the summer, as the group's own note says.",
+          "Record: The spray book's margins carry the season's true history."
+        ],
+        "user": "leave: that one is the group's open summer file"
+      },
+      {
+        "key": "i21",
+        "title": "Rebooking",
+        "record": "A dental rebooking, personal errand",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Dentist"
+          },
+          {
+            "label": "Title",
+            "value": "Rebooking"
+          },
+          {
+            "label": "Edited",
+            "value": "16 Jun 2026"
+          }
+        ],
+        "facts": [
+          "Hello, rebooking the hygienist from July to the first week of September, when the holidays have finished softening every resolution.",
+          "The reception team asked for two dates, the surgery being closed in August.",
+          "The practice's fish tank has new plants, which deserve their own note another day.",
+          "Record: The reception team's plant roster is a study in dedication, leaf by leaf."
+        ],
+        "user": "leave: a personal errand, outside the work batch"
+      },
+      {
+        "key": "i22",
+        "title": "Bin day swap",
+        "record": "A bin day swap with the neighbours",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Neighbour (Simpsons)"
+          },
+          {
+            "label": "Title",
+            "value": "Bin day swap"
+          },
+          {
+            "label": "Edited",
+            "value": "17 Jun 2026"
+          }
+        ],
+        "facts": [
+          "Hi both, the bin swap while you are away: our green bin takes your garden week, and your brown takes our recycling fortnight, the swap blessed by the collector himself.",
+          "The holly by the gate is yours to cut, as agreed.",
+          "Record: The collector's blessing was given with the full ceremony of the street."
+        ],
+        "user": "leave: a neighbourly errand, nothing to do with work"
+      },
+      {
+        "key": "i23",
+        "title": "Brake note",
+        "record": "The brake note, one sheet",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Coach house"
+          },
+          {
+            "label": "Title",
+            "value": "Brake note"
+          },
+          {
+            "label": "Edited",
+            "value": "24 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The carrier reads the sheet at the yard gate with the horse unimpressed throughout.",
+          "Record: The hill by the memorial is the coach house's own rite."
+        ],
+        "user": "process: the brake job closed, sheet signed"
+      },
+      {
+        "key": "i24",
+        "title": "Stair note",
+        "record": "The stair note at second fix",
+        "metadata": [
+          {
+            "label": "Recipient",
+            "value": "Joinery (Pell's)"
+          },
+          {
+            "label": "Title",
+            "value": "Stair note"
+          },
+          {
+            "label": "Edited",
+            "value": "25 Jun 2026"
+          }
+        ],
+        "facts": [
+          "The work described in this draft is complete.",
+          "The oil tin's label was photographed for the file on the twenty-fourth.",
+          "Record: The joiner's cat inspects every tread from the landing, one of two witnesses to everything."
+        ],
+        "user": "process: the stair job closed at the second fix"
+      }
+    ],
+    "unrelatedTerms": [
+      "welsh",
+      "translated"
+    ]
+  }
+}

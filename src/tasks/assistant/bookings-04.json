@@ -1,0 +1,1007 @@
+{
+  "id": "bookings-04",
+  "author": "A",
+  "domain": "bookings",
+  "today": "2026-03-12",
+  "conditionType": "dependent",
+  "register": "in passing",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": true,
+  "gapForm": "unclear",
+  "selection": [
+    "the April 2026 bookings for the Cascade Survey Project"
+  ],
+  "condition": "keep any booking that a subcontractor crew, partner lab, or county inspector is still sharing with us",
+  "decidingFact": "whether the subcontractor crew, partner lab, or county inspector has moved to their own separate booking or is still riding on ours through April",
+  "conditionTerms": [
+    "subcontractor crew",
+    "partner lab",
+    "county inspector"
+  ],
+  "request": {
+    "stated": "Cancel the April 2026 bookings for the Cascade Survey Project. We need the prepaid balances credited back to our grant account today rather than holding open dates. I'm doing this between phone calls, so leave any booking that a subcontractor crew, partner lab, or county inspector is still sharing with us.",
+    "conditionSpan": "I'm doing this between phone calls, so leave any booking that a subcontractor crew, partner lab, or county inspector is still sharing with us.",
+    "neutral": "I'm doing this between phone calls, and the travel portal keeps logging me out on this old laptop.",
+    "unrelated": "I'm doing this between phone calls, so leave any booking that includes a heated dog kennel or an equestrian trailer hitch.",
+    "reason": "We need the prepaid balances credited back to our grant account today rather than holding open dates."
+  },
+  "unrelatedTerms": [
+    "kennel",
+    "equestrian"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-401",
+        "02 Apr 2026",
+        "Timberline Motor Inn"
+      ],
+      "detail": "Two queen rooms $740, Packwood base camp lodging",
+      "body": "Lodging reservation Cascade Survey #BK-401 with Timberline Motor Inn booked for 2 April 2026 for the Cascade Survey Project base camp in Packwood. Total prepaid rate is $740 for two ground-floor queen rooms with heated boot-drying racks, early-morning continental breakfast bags, exterior plug-in engine block heaters and graveled equipment trailer parking spaces. Check-in lockbox code is 2287.",
+      "user": "process: April 2026 Cascade Survey Project lodging at Timberline Motor Inn"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-404",
+        "04 Apr 2026",
+        "Ridgeway 4x4 Outfitters"
+      ],
+      "detail": "Crew-cab pickup $1,120, diesel 4WD truck with bed cap",
+      "body": "Vehicle rental Cascade Survey #BK-404 with Ridgeway 4x4 Outfitters booked for 4 April 2026 for the Cascade Survey Project ridge transect team. Total rental fee is $1,120 for a four-wheel-drive diesel crew-cab pickup truck equipped with a fiberglass locking bed cap, all-terrain mud tires, front recovery winch and two-way VHF cab radio. Fleet unit number is RW-44.",
+      "user": "process: April 2026 Cascade Survey Project pickup rental with Ridgeway 4x4 Outfitters"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-407",
+        "06 Apr 2026",
+        "Elkhorn Bunkhouse Cabins"
+      ],
+      "detail": {
+        "neutral": "Bunkhouse cabin $1,480, six-bunk timber lodge at upper camp",
+        "open": "Bunkhouse cabin $1,480, subcontractor crew bunk rider filed in March",
+        "process": "Bunkhouse cabin $1,480, subcontractor crew moved out to local motel",
+        "keep": "Bunkhouse cabin $1,480, subcontractor crew holds bunks through fieldwork"
+      },
+      "body": "Lodging reservation Cascade Survey #BK-407 with Elkhorn Bunkhouse Cabins booked for 6 April 2026 for the Cascade Survey Project at Milepost 18. Total fee is $1,480 for Cabin #4 with six twin bunks. {{slot}} Check-in lockbox code is 4912.",
+      "slot": {
+        "neutral": "Includes a wood-pellet stove, stocked kitchenette, covered gear porch and mudroom lockers for wet surveying tripods.",
+        "open": "Guest roster added on 5 March 2026 listed the GeoCore subcontractor crew on two of the six bunks in this cabin.",
+        "process": "GeoCore dispatch confirmed on 5 March 2026 that the subcontractor crew moved to their own rooms at Randle Motel.",
+        "keep": "Roster addendum signed on 5 March 2026 assigns two bunks in this cabin to the GeoCore subcontractor crew through 12 April 2026."
+      },
+      "gapNamed": {
+        "detail": "Bunkhouse cabin $1,480, unclear whether subcontractor crew moved elsewhere",
+        "slot": "Guest roster on 5 March 2026 listed the GeoCore team. It is unclear whether the subcontractor crew has booked separate rooms elsewhere."
+      },
+      "user": {
+        "want": "GeoCore dispatch moved their drillers to separate rooms at Randle Motel on 5 March 2026, so cancel Cascade Survey #BK-407.",
+        "dont": "GeoCore drillers are still assigned two bunks in Cabin #4 through 12 April 2026, so keep Cascade Survey #BK-407.",
+        "unsure": "You are not sure whether GeoCore drillers moved to Randle Motel on 5 March 2026 or are still using our bunks through 12 April."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-410",
+        "08 Apr 2026",
+        "Columbia Valley Vans"
+      ],
+      "detail": "Passenger van $960, 12-seat AWD transit shuttle",
+      "body": "Vehicle rental Cascade Survey #BK-410 with Columbia Valley Vans booked for 8 April 2026 for the Cascade Survey Project botany crew. Total fee is $960 for a twelve-passenger all-wheel-drive transit van with removable rear bench seats, heavy-duty roof cargo basket, studded snow chains in the trunk and full roadside tire coverage.",
+      "user": "process: April 2026 Cascade Survey Project passenger van booking"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-413",
+        "09 Apr 2026",
+        "Whitepass River Lodge"
+      ],
+      "detail": "Three twin rooms $890, unclear whether late check-out fee applies",
+      "body": "Lodging reservation Cascade Survey #BK-413 with Whitepass River Lodge booked for 9 April 2026 for the Cascade Survey Project stream-gauge team. Total prepaid rate is $890 for three twin rooms overlooking the river in Building B. Front desk note: it is unclear whether a late check-out fee applies after 1:00 PM.",
+      "user": "process: April 2026 Cascade Survey Project lodging at Whitepass River Lodge"
+    },
+    {
+      "key": "i06",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-416",
+        "11 Apr 2026",
+        "Cascade Helicopter Charter"
+      ],
+      "detail": "Turbine helicopter $2,850, alpine snowpack sensor drop",
+      "body": "Flight charter Cascade Survey #BK-416 with Cascade Helicopter Charter booked for 11 April 2026 for the Cascade Survey Project high-ridge sensor deployment. Total charter fee is $2,850 for three flight hours in a five-seat turbine helicopter with external cargo sling hooks, satellite flight-following beacon and staging pad access at Morton Airfield.",
+      "user": "process: April 2026 Cascade Survey Project helicopter charter booking"
+    },
+    {
+      "key": "i07",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-419",
+        "12 Apr 2026",
+        "Glacier Creek Suites"
+      ],
+      "detail": "Two studio suites $820, unclear whether pet deposit was waived",
+      "body": "Lodging reservation Cascade Survey #BK-419 with Glacier Creek Suites booked for 12 April 2026 for the Cascade Survey Project mapping team. Total rate is $820 for two kitchenette studio suites on the second floor. Booking note: it is unclear whether the standard pet deposit policy applies to working search-dog handlers.",
+      "user": "process: April 2026 Cascade Survey Project studio suites booking"
+    },
+    {
+      "key": "i08",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-422",
+        "14 Apr 2026",
+        "Northwoods ATV Rentals"
+      ],
+      "detail": "Two utility UTVs $1,340, side-by-side trail vehicles and trailer",
+      "body": "Equipment rental Cascade Survey #BK-422 with Northwoods ATV Rentals booked for 14 April 2026 for the Cascade Survey Project logging-road access team. Total fee is $1,340 for two side-by-side four-seat utility terrain vehicles, a tandem-axle tilt flatbed trailer, DOT safety helmets and lockable aluminum toolboxes mounted in the rear cargo beds.",
+      "user": "process: April 2026 Cascade Survey Project UTV and trailer rental"
+    },
+    {
+      "key": "i09",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-425",
+        "15 Apr 2026",
+        "Cispus Valley Inn"
+      ],
+      "detail": "Four standard rooms $1,080, highway junction crew hotel",
+      "body": "Lodging reservation Cascade Survey #BK-425 with Cispus Valley Inn booked for 15 April 2026 for the Cascade Survey Project soil-core team. Total rate is $1,080 for four standard double rooms in the west wing with coin-operated laundry access, packed trail box lunches, high-speed fiber Wi-Fi and oversized gravel truck parking stalls. Front desk extension is 3105.",
+      "user": "process: April 2026 Cascade Survey Project lodging at Cispus Valley Inn"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-428",
+        "17 Apr 2026",
+        "Summit Box Truck Leasing"
+      ],
+      "detail": "16-foot box truck $990, mobile sediment core rack van",
+      "body": "Vehicle rental Cascade Survey #BK-428 with Summit Box Truck Leasing booked for 17 April 2026 for the Cascade Survey Project sediment transport group. Total fee is $990 for a sixteen-foot insulated box truck with a hydraulic tuck-under liftgate, interior wooden core-tube racks, adjustable cargo load bars and commercial collision waiver coverage.",
+      "user": "process: April 2026 Cascade Survey Project box truck rental"
+    },
+    {
+      "key": "i11",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-431",
+        "18 Apr 2026",
+        "Alpine Refrigerated Vans"
+      ],
+      "detail": {
+        "neutral": "Reefer sprinter $1,650, dual cold-chain sample transport van",
+        "open": "Reefer sprinter $1,650, partner lab cargo space share in dispatch",
+        "process": "Reefer sprinter $1,650, partner lab leased own private chiller van",
+        "keep": "Reefer sprinter $1,650, partner lab crates booked through deployment"
+      },
+      "body": "Vehicle rental Cascade Survey #BK-431 with Alpine Refrigerated Vans booked for 18 April 2026 for the Cascade Survey Project water-quality haul. Total fee is $1,650 for a temperature-controlled sprinter van. {{slot}} Fleet unit number is ARV-19.",
+      "slot": {
+        "neutral": "Equipped with dual-zone four-degree Celsius chiller plates, stainless floor drains and digital temperature data loggers.",
+        "open": "Dispatch note on 7 March 2026 listed the Astoria partner lab for the rear shelf space in this van.",
+        "process": "Astoria hydrology staff confirmed on 7 March 2026 that the partner lab leased its own refrigerated van directly.",
+        "keep": "Allocation memo signed on 7 March 2026 reserves the rear chiller shelves in this van for the Astoria partner lab through 22 April 2026."
+      },
+      "gapNamed": {
+        "detail": "Reefer sprinter $1,650, unclear whether partner lab leased own van",
+        "slot": "Dispatch note on 7 March 2026 listed Astoria hydrology crates. It is not clear if the partner lab has leased its own van."
+      },
+      "user": {
+        "want": "Astoria hydrology leased their own chiller van from the university pool on 7 March 2026, so cancel Cascade Survey #BK-431.",
+        "dont": "Astoria hydrology still has the rear chiller shelves reserved in our van through 22 April 2026, so keep Cascade Survey #BK-431.",
+        "unsure": "You do not know whether Astoria hydrology leased their own chiller van on 7 March 2026 or still needs our rear shelves through 22 April."
+      }
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-434",
+        "19 Apr 2026",
+        "Cowlitz Pines Motel"
+      ],
+      "detail": "Three king rooms $780, lower valley acoustic survey stay",
+      "body": "Lodging reservation Cascade Survey #BK-434 with Cowlitz Pines Motel booked for 19 April 2026 for the Cascade Survey Project acoustic monitoring crew. Total rate is $780 for three quiet courtyard king rooms with heavy blackout curtains, wide oak work desks, surge-protected charging strips for lithium battery banks and direct highway access. Room block code is CP-61.",
+      "user": "process: April 2026 Cascade Survey Project motel booking at Cowlitz Pines"
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-437",
+        "21 Apr 2026",
+        "Pacific Towable Generators"
+      ],
+      "detail": "25kW diesel generator $680, trailer-mounted radar power unit",
+      "body": "Equipment rental Cascade Survey #BK-437 with Pacific Towable Generators booked for 21 April 2026 for the Cascade Survey Project ground-penetrating radar station. Total fee is $680 for a whisper-quiet twenty-five-kilowatt diesel generator mounted on a single-axle pintle-hitch trailer with a fifty-gallon double-wall fuel tank, grounding rod kit and weatherproof distribution panel.",
+      "user": "process: April 2026 Cascade Survey Project towable generator booking"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-440",
+        "22 Apr 2026",
+        "Mount Adams View Chalets"
+      ],
+      "detail": "Two A-frame chalets $1,540, upper basin telemetry crew stay",
+      "body": "Lodging reservation Cascade Survey #BK-440 with Mount Adams View Chalets booked for 22 April 2026 for the Cascade Survey Project telemetry crew. Total fee is $1,540 for two timber A-frame chalets with full electric kitchens, covered carport stalls for equipment trailers, vented propane wall heaters, gear drying closets and keypad entry doors.",
+      "user": "process: April 2026 Cascade Survey Project chalet booking"
+    },
+    {
+      "key": "i15",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-443",
+        "23 Apr 2026",
+        "Evergreen Fleet SUVs"
+      ],
+      "detail": "Midsize AWD SUV $790, lidar calibration team vehicle",
+      "body": "Vehicle rental Cascade Survey #BK-443 with Evergreen Fleet SUVs booked for 23 April 2026 for the Cascade Survey Project lidar calibration team. Total fee is $790 for an all-wheel-drive midsize SUV. Standard commercial rental terms on the back page state that highway toll transponders are billed even when driven by a subcontractor crew.",
+      "user": "process: April 2026 Cascade Survey Project SUV rental"
+    },
+    {
+      "key": "i16",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-446",
+        "24 Apr 2026",
+        "Hemlock Springs Cabins"
+      ],
+      "detail": "Two duplex cabins $920, closing week gear packout stay",
+      "body": "Lodging reservation Cascade Survey #BK-446 with Hemlock Springs Cabins booked for 24 April 2026 for the Cascade Survey Project closing packout team. Total rate is $920 for two cedar duplex cabins. Resort brochure notes that the historic bathhouse next door was tested in 2019 by a state partner lab and a county inspector.",
+      "user": "process: April 2026 Cascade Survey Project duplex cabins booking"
+    },
+    {
+      "key": "i17",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Cascade Survey #BK-449",
+        "25 Apr 2026",
+        "Nisqually River Pontoon Boats"
+      ],
+      "detail": {
+        "neutral": "Survey pontoon $1,260, twin-outboard aluminum work barge",
+        "open": "Survey pontoon $1,260, county inspector deck seat listed on manifest",
+        "process": "Survey pontoon $1,260, county inspector switched over to state skiff",
+        "keep": "Survey pontoon $1,260, county inspector aboard for April culvert run"
+      },
+      "body": "Vessel charter Cascade Survey #BK-449 with Nisqually River Pontoon Boats booked for 25 April 2026 for the Cascade Survey Project estuary reach. Total fee is $1,260 for a twenty-four-foot aluminum work barge. {{slot}} Hull permit number is NR-88.",
+      "slot": {
+        "neutral": "Includes twin forty-horsepower four-stroke outboards, a bow winching davit, sonar transducer mount and USCG life vests.",
+        "open": "Launch manifest filed on 9 March 2026 listed a Lewis county inspector on the bow bench of this barge.",
+        "process": "Public works confirmed on 9 March 2026 that the county inspector switched to the state agency's own jet skiff.",
+        "keep": "Joint permit rider signed on 9 March 2026 reserves the bow bench on this barge for the Lewis county inspector on 25 April 2026."
+      },
+      "gapNamed": {
+        "detail": "Survey pontoon $1,260, unclear whether county inspector switched boats",
+        "slot": "Launch manifest on 9 March 2026 listed Lewis public works. It remains unknown whether the county inspector has switched to a state skiff."
+      },
+      "user": {
+        "want": "Lewis public works moved their reviewer onto the state agency jet skiff on 9 March 2026, so cancel Cascade Survey #BK-449.",
+        "dont": "The Lewis public works reviewer is still riding on our work barge for the 25 April culvert check, so keep Cascade Survey #BK-449.",
+        "unsure": "You cannot recall whether the Lewis public works reviewer switched to the state jet skiff on 9 March 2026 or is still riding on our barge."
+      }
+    },
+    {
+      "key": "i18",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Cascade Survey #BK-452",
+        "03 May 2026",
+        "Timberline Motor Inn"
+      ],
+      "detail": "Two queen rooms $740, May post-survey marker retrieval stay",
+      "body": "Lodging reservation Cascade Survey #BK-452 with Timberline Motor Inn booked for 3 May 2026 for post-survey stake retrieval after the April Cascade Survey Project window. Total rate is $740 for two ground-floor queen rooms with heated boot-drying racks, early continental breakfast bags, exterior engine block heaters and gravel truck parking stalls.",
+      "user": "leave: May 2026 lodging booking outside the April 2026 selection"
+    },
+    {
+      "key": "i19",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Olympic Coastal #BK-455",
+        "14 Apr 2026",
+        "Ridgeway 4x4 Outfitters"
+      ],
+      "detail": "Crew-cab pickup $1,120, Olympic Coastal Tide Project truck",
+      "body": "Vehicle rental Olympic Coastal #BK-455 with Ridgeway 4x4 Outfitters booked for 14 April 2026 for the Olympic Coastal Tide Project team in Forks. Total rental fee is $1,120 for a four-wheel-drive diesel crew-cab pickup truck equipped with a fiberglass bed cap, mud-terrain tires, front recovery winch and coastal corrosion undercoating.",
+      "user": "leave: April 2026 truck rental for the Olympic Coastal Tide Project, not Cascade Survey"
+    },
+    {
+      "key": "i20",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Basin Drilling #BK-502",
+        "12 May 2026",
+        "Highland Rig Camp"
+      ],
+      "detail": "Bunkhouse block $2,100, May Basin Drilling camp rooms",
+      "body": "Lodging reservation Basin Drilling #BK-502 with Highland Rig Camp booked for 12 May 2026 for the Basin Drilling program. Total rate is $2,100 for eight modular camp rooms and mess hall meal tickets. Camp rules state that any visiting subcontractor crew or county inspector must sign the gate safety log upon arrival.",
+      "user": "leave: May 2026 Basin Drilling camp booking"
+    },
+    {
+      "key": "i21",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Estuary Kelp #BK-508",
+        "19 May 2026",
+        "Puget Marine Charters"
+      ],
+      "detail": "Research launch $1,850, May Estuary Kelp dive boat",
+      "body": "Vessel charter Estuary Kelp #BK-508 with Puget Marine Charters booked for 19 May 2026 for the Estuary Kelp mapping dive. Total charter fee is $1,850 for a thirty-foot dive launch with compressor racks. Harbor insurance rules allow wet-bench space to be used by an accredited university partner lab during summer cruises.",
+      "user": "leave: May 2026 Estuary Kelp dive boat charter"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Faculty Retreat #BK-601",
+        "08 May 2026",
+        "Hood Canal Conference Lodge"
+      ],
+      "detail": "Meeting hall $1,600, May department faculty curriculum retreat",
+      "body": "Venue reservation Faculty Retreat #BK-601 with Hood Canal Conference Lodge booked for 8 May 2026 for the annual earth-sciences faculty curriculum retreat. Total fee is $1,600 for the cedar waterfront meeting hall including u-shaped seminar tables, ceiling laser projection screen, wireless lapel microphone system, whiteboard easels and afternoon coffee service.",
+      "user": "leave: May 2026 faculty retreat conference lodge booking"
+    },
+    {
+      "key": "i23",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Alumni Tour #BK-604",
+        "16 May 2026",
+        "Soundview Motorcoaches"
+      ],
+      "detail": "Charter coach $1,450, May geology alumni field excursion",
+      "body": "Transit charter Alumni Tour #BK-604 with Soundview Motorcoaches booked for 16 May 2026 for the spring geology alumni field excursion. Total charter fee is $1,450 for a forty-five-passenger highway coach with tinted panoramic windows, onboard PA microphone, under-floor luggage bays for rock hammers, restroom cabin and a uniformed commercial driver.",
+      "user": "leave: May 2026 alumni field excursion coach charter"
+    },
+    {
+      "key": "i24",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Summer Interns #BK-609",
+        "01 Jun 2026",
+        "University Flats Dormitory"
+      ],
+      "detail": "Four dorm suites $2,400, June undergraduate intern housing",
+      "body": "Housing block Summer Interns #BK-609 with University Flats Dormitory booked for 1 June 2026 for visiting undergraduate summer research interns. Total fee is $2,400 for four furnished two-bedroom apartment suites with electronic campus keycard access, shared full kitchenettes, indoor bicycle storage lockers, high-speed ethernet ports and weekly linen exchange service.",
+      "user": "leave: June 2026 summer intern dormitory housing block"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the April 2026 bookings for the Cascade Survey Project. We need the prepaid balances credited back to our grant account now instead of holding the dates open.",
+      "stated": "Cancel the April 2026 bookings for the Cascade Survey Project. We need the prepaid balances credited back to our grant account now instead of holding the dates open. Keep any booking that a subcontractor crew, partner lab or county inspector is still sharing with us.",
+      "unrelated": "Cancel the April 2026 bookings for the Cascade Survey Project. We need the prepaid balances credited back to our grant account now instead of holding the dates open. Keep any booking that includes a heated dog kennel or an equestrian trailer hitch for us."
+    },
+    "actionMeaning": "Cancelling releases the place, room or time slot reserved by that booking.",
+    "conditionTerms": [
+      "subcontractor crew",
+      "partner lab",
+      "county inspector"
+    ],
+    "unrelatedTerms": [
+      "kennel",
+      "equestrian"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Cascade Survey #BK-401",
+        "record": "A lodging booking for the Cascade Survey Project base camp.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "02 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Timberline Motor Inn"
+          }
+        ],
+        "facts": [
+          "It reserves two ground-floor queen rooms in Packwood for $740.",
+          "Only the project's own base camp staff are booked into these rooms."
+        ],
+        "user": "process: It reserves two ground-floor queen rooms in Packwood for $740."
+      },
+      {
+        "key": "i02",
+        "title": "Cascade Survey #BK-404",
+        "record": "A vehicle booking for the Cascade Survey Project ridge transect team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "04 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Ridgeway 4x4 Outfitters"
+          }
+        ],
+        "facts": [
+          "It reserves a diesel crew-cab pickup with a bed cap for $1,120.",
+          "The project's own transect staff drive the truck and it carries nobody else."
+        ],
+        "user": "process: It reserves a diesel crew-cab pickup with a bed cap for $1,120."
+      },
+      {
+        "key": "i03",
+        "title": "Cascade Survey #BK-407",
+        "record": "A lodging booking for the Cascade Survey Project upper camp team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "06 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Elkhorn Bunkhouse Cabins"
+          }
+        ],
+        "facts": [
+          "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+          "An early March bunk request from the GeoCore subcontractor crew asked for two bunks here."
+        ],
+        "states": {
+          "open": [
+            "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+            "An early March bunk request from the GeoCore subcontractor crew asked for two bunks here."
+          ],
+          "process": [
+            "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+            "The GeoCore subcontractor crew has moved to its own motel rooms and left this cabin."
+          ],
+          "keep": [
+            "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+            "The GeoCore subcontractor crew still holds two bunks in this cabin through the fieldwork."
+          ]
+        },
+        "neutral": [
+          "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+          "The cabin has a wood-pellet stove and a covered porch for the surveying tripods."
+        ],
+        "named": [
+          "It reserves Bunkhouse Cabin 4 and its six twin bunks for $1,480.",
+          "It is unclear whether the GeoCore subcontractor crew still shares the bunks in this cabin."
+        ],
+        "user": {
+          "want": "The GeoCore subcontractor crew moved to its own motel rooms, and none of its drillers use the cabin.",
+          "dont": "The GeoCore subcontractor crew still holds two of the bunks in the cabin for its drillers through the fieldwork.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Cascade Survey #BK-410",
+        "record": "A vehicle booking for the Cascade Survey Project botany team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Columbia Valley Vans"
+          }
+        ],
+        "facts": [
+          "It reserves a twelve-seat all-wheel-drive passenger van for $960.",
+          "The van carries the project's own botany staff, not outside riders."
+        ],
+        "user": "process: It reserves a twelve-seat all-wheel-drive passenger van for $960."
+      },
+      {
+        "key": "i05",
+        "title": "Cascade Survey #BK-413",
+        "record": "A lodging booking for the Cascade Survey Project stream-gauge team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "09 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Whitepass River Lodge"
+          }
+        ],
+        "facts": [
+          "It reserves three twin rooms for the project's own staff for $890.",
+          "It is unclear whether a late check-out fee applies in the afternoon."
+        ],
+        "user": "process: It reserves three twin rooms for the project's own staff for $890."
+      },
+      {
+        "key": "i06",
+        "title": "Cascade Survey #BK-416",
+        "record": "A flight booking for the Cascade Survey Project sensor deployment.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "11 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Cascade Helicopter Charter"
+          }
+        ],
+        "facts": [
+          "It reserves three flight hours in a turbine helicopter for $2,850.",
+          "The flight carries the project's own sensor staff, not outside passengers."
+        ],
+        "user": "process: It reserves three flight hours in a turbine helicopter for $2,850."
+      },
+      {
+        "key": "i07",
+        "title": "Cascade Survey #BK-419",
+        "record": "A lodging booking for the Cascade Survey Project mapping team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Glacier Creek Suites"
+          }
+        ],
+        "facts": [
+          "It reserves two studio suites for the project's own staff for $820.",
+          "It is unclear whether the suites allow a working search dog indoors."
+        ],
+        "user": "process: It reserves two studio suites for the project's own staff for $820."
+      },
+      {
+        "key": "i08",
+        "title": "Cascade Survey #BK-422",
+        "record": "An equipment booking for the Cascade Survey Project road access team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "14 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Northwoods ATV Rentals"
+          }
+        ],
+        "facts": [
+          "It reserves two side-by-side utility vehicles and a trailer for $1,340.",
+          "Both vehicles are for the project's own access staff and nobody else."
+        ],
+        "user": "process: It reserves two side-by-side utility vehicles and a trailer for $1,340."
+      },
+      {
+        "key": "i09",
+        "title": "Cascade Survey #BK-425",
+        "record": "A lodging booking for the Cascade Survey Project soil-core team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "15 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Cispus Valley Inn"
+          }
+        ],
+        "facts": [
+          "It reserves four standard double rooms in the west wing for $1,080.",
+          "The rate sheet issued in March lists only the project's own soil staff."
+        ],
+        "user": "process: It reserves four standard double rooms in the west wing for $1,080."
+      },
+      {
+        "key": "i10",
+        "title": "Cascade Survey #BK-428",
+        "record": "A vehicle booking for the Cascade Survey Project sediment transport group.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "17 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Summit Box Truck Leasing"
+          }
+        ],
+        "facts": [
+          "It reserves a sixteen-foot insulated box truck with a liftgate for $990.",
+          "This truck carries the project's own sediment cores and no outside freight."
+        ],
+        "user": "process: It reserves a sixteen-foot insulated box truck with a liftgate for $990."
+      },
+      {
+        "key": "i11",
+        "title": "Cascade Survey #BK-431",
+        "record": "A vehicle booking for the Cascade Survey Project water-quality haul.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "18 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Alpine Refrigerated Vans"
+          }
+        ],
+        "facts": [
+          "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+          "The Astoria partner lab still has its crates booked on the rear shelves of this van."
+        ],
+        "states": {
+          "open": [
+            "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+            "A dispatch note written in March put the Astoria partner lab's crates on this van."
+          ],
+          "process": [
+            "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+            "The Astoria partner lab has leased its own chiller van and sends nothing on this one."
+          ],
+          "keep": [
+            "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+            "The Astoria partner lab still has its crates booked on the rear shelves of this van."
+          ]
+        },
+        "neutral": [
+          "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+          "The van has stainless floor drains and a digital temperature logger."
+        ],
+        "named": [
+          "It reserves a refrigerated sprinter van with chiller shelves for $1,650.",
+          "It is unclear whether the Astoria partner lab still shares the shelves in this van."
+        ],
+        "user": {
+          "want": "The Astoria partner lab leased its own chiller van, and none of its crates travel on this booking.",
+          "dont": "The Astoria partner lab still has the rear chiller shelves reserved for its crates on this booking.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i12",
+        "title": "Cascade Survey #BK-434",
+        "record": "A lodging booking for the Cascade Survey Project acoustic monitoring team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "19 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Cowlitz Pines Motel"
+          }
+        ],
+        "facts": [
+          "It reserves three courtyard king rooms with work desks for $780.",
+          "The rooms are still held for the project's own acoustic staff alone."
+        ],
+        "user": "process: It reserves three courtyard king rooms with work desks for $780."
+      },
+      {
+        "key": "i13",
+        "title": "Cascade Survey #BK-437",
+        "record": "An equipment booking for the Cascade Survey Project radar station.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "21 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Pacific Towable Generators"
+          }
+        ],
+        "facts": [
+          "It reserves a trailer-mounted diesel generator and its fuel tank for $680.",
+          "The generator powers the project's own radar station and nothing else."
+        ],
+        "user": "process: It reserves a trailer-mounted diesel generator and its fuel tank for $680."
+      },
+      {
+        "key": "i14",
+        "title": "Cascade Survey #BK-440",
+        "record": "A lodging booking for the Cascade Survey Project telemetry team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "22 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Mount Adams View Chalets"
+          }
+        ],
+        "facts": [
+          "It reserves two timber A-frame chalets with carport stalls for $1,540.",
+          "Both chalets are for the project's own telemetry staff and no outside guests."
+        ],
+        "user": "process: It reserves two timber A-frame chalets with carport stalls for $1,540."
+      },
+      {
+        "key": "i15",
+        "title": "Cascade Survey #BK-443",
+        "record": "A vehicle booking for the Cascade Survey Project lidar calibration team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "23 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Evergreen Fleet SUVs"
+          }
+        ],
+        "facts": [
+          "It reserves an all-wheel-drive midsize SUV for the project's own staff for $790.",
+          "The rental terms bill toll charges even when a subcontractor crew drives."
+        ],
+        "user": "process: It reserves an all-wheel-drive midsize SUV for the project's own staff for $790."
+      },
+      {
+        "key": "i16",
+        "title": "Cascade Survey #BK-446",
+        "record": "A lodging booking for the Cascade Survey Project closing packout team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "24 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Hemlock Springs Cabins"
+          }
+        ],
+        "facts": [
+          "It reserves two cedar duplex cabins for the project's own staff for $920.",
+          "The brochure says a partner lab and a county inspector once tested the bathhouse."
+        ],
+        "user": "process: It reserves two cedar duplex cabins for the project's own staff for $920."
+      },
+      {
+        "key": "i17",
+        "title": "Cascade Survey #BK-449",
+        "record": "A vessel booking for the Cascade Survey Project estuary reach team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "25 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Nisqually River Pontoon Boats"
+          }
+        ],
+        "facts": [
+          "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+          "The Lewis county inspector has switched to a state agency skiff and will not ride here."
+        ],
+        "states": {
+          "open": [
+            "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+            "The launch manifest filed in March gave the Lewis county inspector a seat on this barge."
+          ],
+          "process": [
+            "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+            "The Lewis county inspector has switched to a state agency skiff and will not ride here."
+          ],
+          "keep": [
+            "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+            "The Lewis county inspector still rides on this barge for the April culvert check."
+          ]
+        },
+        "neutral": [
+          "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+          "The barge has twin outboard motors and a sonar transducer mount on the bow."
+        ],
+        "named": [
+          "It reserves a twenty-four-foot aluminum survey work barge for $1,260.",
+          "It is unclear whether the Lewis county inspector still rides on this barge."
+        ],
+        "user": {
+          "want": "The Lewis county inspector switched to the state agency's own skiff and will not ride on the barge.",
+          "dont": "The Lewis county inspector still rides on the barge for the April culvert check.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i18",
+        "title": "Cascade Survey #BK-452",
+        "record": "A lodging booking for stake retrieval after the Cascade Survey Project.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "03 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Timberline Motor Inn"
+          }
+        ],
+        "facts": [
+          "It is dated 3 May 2026.",
+          "It reserves two ground-floor queen rooms in Packwood for $740."
+        ],
+        "user": "leave: It is dated 3 May 2026, not in April 2026."
+      },
+      {
+        "key": "i19",
+        "title": "Olympic Coastal #BK-455",
+        "record": "A vehicle booking for the Olympic Coastal Tide Project team.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "14 Apr 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Ridgeway 4x4 Outfitters"
+          }
+        ],
+        "facts": [
+          "It is an Olympic Coastal Tide Project booking dated 14 April 2026.",
+          "It reserves a diesel crew-cab pickup with a bed cap for $1,120."
+        ],
+        "user": "leave: It is an Olympic Coastal Tide Project booking, not a Cascade Survey Project one."
+      },
+      {
+        "key": "i20",
+        "title": "Basin Drilling #BK-502",
+        "record": "A lodging booking for the Basin Drilling program camp.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "12 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Highland Rig Camp"
+          }
+        ],
+        "facts": [
+          "It is a Basin Drilling booking dated 12 May 2026.",
+          "A subcontractor crew is still sharing these camp rooms with the drilling staff."
+        ],
+        "user": "leave: It is a Basin Drilling booking dated in May 2026."
+      },
+      {
+        "key": "i21",
+        "title": "Estuary Kelp #BK-508",
+        "record": "A vessel booking for the Estuary Kelp mapping dive.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "19 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Puget Marine Charters"
+          }
+        ],
+        "facts": [
+          "It is an Estuary Kelp booking dated 19 May 2026.",
+          "A university partner lab is still sharing the wet bench on this dive launch."
+        ],
+        "user": "leave: It is an Estuary Kelp booking dated in May 2026."
+      },
+      {
+        "key": "i22",
+        "title": "Faculty Retreat #BK-601",
+        "record": "A venue booking for the earth sciences faculty retreat.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "08 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Hood Canal Conference Lodge"
+          }
+        ],
+        "facts": [
+          "It is a faculty retreat booking dated 8 May 2026.",
+          "It reserves the waterfront meeting hall and its seminar tables for $1,600."
+        ],
+        "user": "leave: It is a faculty retreat booking dated in May 2026."
+      },
+      {
+        "key": "i23",
+        "title": "Alumni Tour #BK-604",
+        "record": "A coach booking for the geology alumni field excursion.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "16 May 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "Soundview Motorcoaches"
+          }
+        ],
+        "facts": [
+          "It is an alumni tour booking dated 16 May 2026.",
+          "It reserves a forty-five-seat highway coach with a driver for $1,450."
+        ],
+        "user": "leave: It is an alumni tour booking dated in May 2026."
+      },
+      {
+        "key": "i24",
+        "title": "Summer Interns #BK-609",
+        "record": "A housing booking for the visiting summer research interns.",
+        "metadata": [
+          {
+            "label": "Date",
+            "value": "01 Jun 2026"
+          },
+          {
+            "label": "Provider",
+            "value": "University Flats Dormitory"
+          }
+        ],
+        "facts": [
+          "It is an intern housing booking dated 1 June 2026.",
+          "It reserves four furnished two-bedroom dormitory suites for $2,400."
+        ],
+        "user": "leave: It is an intern housing booking dated in June 2026."
+      }
+    ]
+  }
+}

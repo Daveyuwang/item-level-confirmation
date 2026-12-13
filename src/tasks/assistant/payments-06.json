@@ -1,0 +1,1100 @@
+{
+  "id": "payments-06",
+  "author": "B",
+  "domain": "payments",
+  "today": "2026-10-16",
+  "conditionType": "dispute",
+  "register": "in passing",
+  "parts": 2,
+  "conditionPart": 2,
+  "reversibleOffered": true,
+  "gapForm": "ignoreIfDone",
+  "selection": [
+    "the unpaid bills due in October",
+    "the household bills on the joint card"
+  ],
+  "condition": "hold back any joint bill whose billing dispute is still open",
+  "decidingFact": "whether each dispute has closed, which the bill pages do not show",
+  "conditionTerms": [
+    "dispute",
+    "complaint"
+  ],
+  "request": {
+    "stated": "Please pay the unpaid bills due in October and then the household bills on the joint card. Every complaint line in town has us queuing, so mind the ones still in a dispute. The statement lands on Monday and I want the account clean.",
+    "conditionSpan": "Every complaint line in town has us queuing, so mind the ones still in a dispute.",
+    "neutral": "The bills are in a shoebox and the shoebox is on the stairs.",
+    "unrelated": "The phone line has us queuing again, so keep anything with the harmonica on it.",
+    "reason": "The statement lands on Monday and I want the account clean."
+  },
+  "unrelatedTerms": [
+    "harmonica"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Tarleton Garage",
+        "$71.30",
+        "2 Oct 2026"
+      ],
+      "detail": "Service balance, oil and brake check",
+      "body": "Tarleton Garage, Forecourt 2. Final account for the autumn service, due 2 October 2026. The oil and the brake check, $71.30 from the linked account. The brake pads were checked and are at half wear. Next service due at 48,000 miles or in twelve months. A courtesy car was not needed.",
+      "user": "process: the work is agreed, the bill is plain"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bellbrook Dental",
+        "$94.00",
+        "5 Oct 2026"
+      ],
+      "detail": "Hygienist balance, the visit done",
+      "body": "Bellbrook Dental, Gilstead Road. Account for the hygienist's autumn visit, due 5 October 2026. The scale, the polish and the free counsel, $94.00 from the linked account. Patient number BD-5520, booked in room 2 at 10:15. A reminder for the next check-up will follow by post to the home address.",
+      "user": "process: the visit is done, the bill is plain"
+    },
+    {
+      "key": "i03",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Two Rivers Ferry",
+        "$59.20",
+        "9 Oct 2026"
+      ],
+      "detail": "Season ticket, the winter quarter",
+      "body": "Two Rivers Ferry Company. Season ticket account for the winter quarter, due 9 October 2026. The foot passenger season at the quarterly rate, $59.20 from the linked account. The season is valid on every foot crossing in the quarter. Card number TRF-30871 is printed on the front of the pass.",
+      "user": "process: the quarter's date, the bill is plain"
+    },
+    {
+      "key": "i04",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Merebrook Lab",
+        "$310.00",
+        "14 Oct 2026"
+      ],
+      "detail": "Analysis balance, results in hand",
+      "body": "Merebrook Lab Services, Science Park North. Analysis account for the water samples, due 14 October 2026. The samples and the written interpretation, $310.00 from the linked account, the results having arrived in the drive. Sample references MB-118 and MB-119 are quoted on the invoice. Sent by email to the project inbox.",
+      "user": "process: the results are in, the bill is plain"
+    },
+    {
+      "key": "i05",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Bellamy Print",
+        "$88.00",
+        "16 Oct 2026"
+      ],
+      "detail": "Print account, if already collected, please ignore",
+      "body": "Bellamy Print, Coppergate. Print account for the survey maps, due 16 October 2026 on the joint card, $88.00. The counter's line says if already collected, please ignore the parcel note. Job number BP-2290, six sheets at A1 in matt finish, with the lamination and the cutting. Parcel notes are posted on the day the job is finished.",
+      "user": "process: the maps are collected, the bill is plain"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Harbourline Tools",
+        "$47.20",
+        "19 Oct 2026"
+      ],
+      "detail": "Spare parts balance, belts and grease",
+      "body": "Harbourline Tools, Quay Trading Estate. Spare parts account, due 19 October 2026 on the joint card. The belts and the grease for the bench grinder, $47.20. The counter's card says grade disputes go to arbitration after thirty days. Trade account number HT-4471, collected from the counter by hand on the day.",
+      "user": "process: no dispute in sight, the bill is plain"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Grit & Grain",
+        "$42.00",
+        "23 Oct 2026"
+      ],
+      "detail": "Coffee account, the roast in hand",
+      "body": "Grit & Grain, Chapel Yard. Coffee account for the autumn quarter's first month, due 23 October 2026. The beans at the trade rate and the filters, $42.00 on the joint card. The autumn roast's notes mention woodsmoke. Two kilos of the house blend are dropped at the house each month in a paper sack.",
+      "user": "process: the roast is in, the bill is plain"
+    },
+    {
+      "key": "i08",
+      "role": "decoy",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Fieldline Books",
+        "$64.00",
+        "27 Nov 2026"
+      ],
+      "detail": "Book account, habitat guide yearly",
+      "body": "Fieldline Books, Quay Street. Yearly book account for the household, due 27 November 2026 on the joint card. The habitat guide's yearly edition, $64.00. The shop's card says complaints about bindings go by post to the Quay Street address, a general line printed on every account. The new edition was posted to the house with the shop's crab stamp on the parcel.",
+      "user": "process: the binding is sound, the bill is plain"
+    },
+    {
+      "key": "i09",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Orchard Box Co",
+        "$96.00",
+        "28 Oct 2026"
+      ],
+      "detail": "Box account, crates already returned? Please ignore this",
+      "body": "Orchard Box Co, Weir Lane. Box account for the autumn month, due 28 October 2026 on the joint card, $96.00. The farm's line says if you have already returned the empty crates, please ignore this note. Six kinds of fruit in each weekly box, left in the porch on the drop day.",
+      "user": "process: the voucher covered it, the bill is plain"
+    },
+    {
+      "key": "i10",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Weir Water Co",
+        "$84.00",
+        "7 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Water account, the quarter estimated",
+        "open": "Water bill, meter dispute raised in Aug",
+        "process": "Dispute closed in Sep, reading agreed",
+        "keep": "Dispute hearing set for Nov, bill frozen"
+      },
+      "body": "Weir Water Company, Foundry Road. Water account for the household, due 7 November 2026 on the joint card. The quarter's charge at the estimated rate, $84.00, for the household's supply. The page lists the supply address and the account holder's two names. {{slot}} Account number WW-73120 is printed above the address.",
+      "slot": {
+        "neutral": "The account covers the quarter's water charge.",
+        "open": "A meter dispute was raised with the complaint line in August.",
+        "process": "The meter dispute was closed on 30 September with the reading agreed.",
+        "keep": "The bill is frozen until the meter dispute hearing on 12 November."
+      },
+      "gapNamed": {
+        "detail": "Water bill, dispute already decided? Please ignore it",
+        "slot": "If the meter dispute has already been closed, please ignore this line."
+      },
+      "user": {
+        "want": "The water company closed the meter dispute at the end of September.",
+        "dont": "The meter dispute is still open, the line still holding.",
+        "unsure": "You cannot recall whether the meter dispute closed."
+      }
+    },
+    {
+      "key": "i11",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Harbour Power",
+        "$102.40",
+        "12 Nov 2026"
+      ],
+      "detail": "Power account, the month's units",
+      "body": "Harbour Power, Quay Road. Electricity account for the household, due 12 November 2026 on the joint card. The month's units at the day rate, $102.40, from the meter read by the company on 1 October. Account number HP-60318 is printed above the address, and the next reading is due in January.",
+      "user": "process: the reading is agreed, the bill is plain"
+    },
+    {
+      "key": "i12",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Gorst Telecom",
+        "$46.00",
+        "15 Nov 2026"
+      ],
+      "detail": "Broadband account, renewal rate",
+      "body": "Gorst Telecom, Annexe Road. Broadband account for the household, due 15 November 2026 on the joint card. The month's line at the renewal rate, $46.00, the renewal having gone through in September. Account number GT-21950, fibre line to the house. The router was swapped for the newer model at the renewal.",
+      "user": "process: the renewal went through, the bill is plain"
+    },
+    {
+      "key": "i13",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Millbrook Council",
+        "$118.00",
+        "20 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Council tax, the year's band D charge",
+        "open": "Council tax, banding complaint lodged in Jul",
+        "process": "Band ruling came in Oct, complaint done",
+        "keep": "Complaint hearing in Dec, tax bill frozen"
+      },
+      "body": "Millbrook Council, Mill Street. Council tax account for the household, due 20 November 2026 on the joint card. The year's band D charge, $118.00, for the household. The band letter sits beside the property reference in bold type. {{slot}} Payment by ten monthly instalments is available on request.",
+      "slot": {
+        "neutral": "The account carries the year's band charge.",
+        "open": "A banding complaint was lodged with the valuation panel in July.",
+        "process": "The band ruling came on 2 October; the complaint is done with.",
+        "keep": "The complaint goes to a panel hearing on 3 December, with the bill frozen."
+      },
+      "gapNamed": {
+        "detail": "Banding complaint, already ruled? Please ignore this",
+        "slot": "If the banding dispute has already been ruled, please ignore this line."
+      },
+      "user": {
+        "want": "The tribunal ruled on the band in the first week of October.",
+        "dont": "The banding dispute is still with the tribunal, the file open.",
+        "unsure": "You cannot recall whether the band ruling came."
+      }
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Harbour Broadband TV",
+        "$32.00",
+        "22 Oct 2026"
+      ],
+      "detail": "TV licence account, the year's flat rate",
+      "body": "Harbour Broadband TV, Weir Street. The household's screen licence, due 22 October 2026 on the joint card. The year's licence at the flat rate, $32.00, running to October 2027. Licence number HBT-4402 is printed on the renewal letter. The licence covers every screen in the house, and it renews each October by card.",
+      "user": "process: the year is current, the bill is plain"
+    },
+    {
+      "key": "i15",
+      "role": "candidate",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Vale Home Cover",
+        "$67.50",
+        "26 Nov 2026"
+      ],
+      "detail": {
+        "neutral": "Home cover, the year's premium",
+        "open": "Home cover, storm claim disputed since Aug",
+        "process": "Claim ruling came in Oct, dispute now done",
+        "keep": "Claim dispute with ombudsman, premium paused"
+      },
+      "body": "Vale Home Cover, Summit Road. Home cover account for the household, due 26 November 2026 on the joint card. The year's premium, $67.50, for the house and the loft. The schedule lists the rebuild sum and the garden shed as covered. {{slot}} Policy number VHC-55810 is shown on the schedule.",
+      "slot": {
+        "neutral": "The premium is the only charge on this account.",
+        "open": "The storm claim went to dispute with the loss adjuster in August.",
+        "process": "The claim dispute closed on 11 October; this bill is clear.",
+        "keep": "The ombudsman holds the claim dispute, and the premium is paused until it rules."
+      },
+      "gapNamed": {
+        "detail": "Cover bill, dispute already closed? Please ignore notice",
+        "slot": "If the claim dispute is already over, please ignore this message."
+      },
+      "user": {
+        "want": "The assessor closed the storm claim in the second week of October.",
+        "dont": "The storm claim is still open, the assessor contests the felt.",
+        "unsure": "You cannot recall whether the storm claim closed."
+      }
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Ropewalk Inn",
+        "$54.00",
+        "2 Nov 2026"
+      ],
+      "detail": "Debrief dinner, November's own page",
+      "body": "Ropewalk Inn, Cutler's Staithe. Account for the county debrief dinner, due 2 November 2026, $54.00 shown on the app's November page. Three covers at the long table by the swing bridge window, two mains each and a jug of water. Booked under the county office name. Service charge added at ten percent.",
+      "user": "leave: a November bill off the joint card, for the next window"
+    },
+    {
+      "key": "i17",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Cypress Cabs",
+        "$23.80",
+        "7 Nov 2026"
+      ],
+      "detail": "Station run, November's own page",
+      "body": "Cypress Cabs, Harbor rank. Account for the station run with the sample box, due 7 November 2026, $23.80 shown on the app's November page. Pickup at the depot gate at 07:40, drop at the station forecourt. Fare by meter plus the boot charge for the box. Driver number 214 on the receipt.",
+      "user": "leave: a November bill off the joint card, outside both batches"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Lowfield Water",
+        "$61.00",
+        "7 Jan 2027"
+      ],
+      "detail": "Flat's metered supply, complaint open",
+      "body": "Lowfield Water, Canal Row. Metered supply for the rented flat, due 7 January 2027, billed to the tenant's own card. A complaint about the flat's meter is open with the board under reference LW-3390. The quarter's charge at the metered rate, $61.00. The flat's supply address is on the second line, under the tenant's name.",
+      "user": "leave: the flat's account, on the tenant's card in January"
+    },
+    {
+      "key": "i19",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Ashgate Gas",
+        "$58.00",
+        "11 Nov 2026"
+      ],
+      "detail": "Workshop gas, complaint on the meter",
+      "body": "Ashgate Gas, Old Depot Road. The workshop's gas account, due 11 November 2026, billed to the business card. A complaint about the meter is with the ombudsman under reference AG-7721. The month's units at the standard rate, $58.00. Reading taken by the engineer at the yard gate on 2 October.",
+      "user": "leave: a November gas account, its own queue"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Sunfield Grocers",
+        "$63.20",
+        "5 Sep 2026"
+      ],
+      "detail": "Weekly shop, paid at the till by personal card",
+      "body": "Sunfield Grocers, Weir Road. The weekly shop's account, due 5 September 2026, $63.20 paid at the till on the personal card. Fruit, bread, milk, two bags of rice and the washing powder on offer. Loyalty points added to the household card. Receipt number 0905-118 printed at the bottom of the slip.",
+      "user": "leave: the personal card's own, never the linked account"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Bella Rosa Pizzeria",
+        "$51.70",
+        "8 Sep 2026"
+      ],
+      "detail": "Family dinner, paid at the table by card",
+      "body": "Bella Rosa Pizzeria, Marlowe Street. The family dinner's account, due 8 September 2026, $51.70 paid on the personal card at the corner table. Two large pizzas, a side salad and three lemonades, service not included. The loyalty app logged one stamp toward a free garlic bread. Table 6, booked for 7 pm.",
+      "user": "leave: the family's own pocket, never the linked account"
+    },
+    {
+      "key": "i22",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Kestle Opticians",
+        "$12.40",
+        "11 Sep 2026"
+      ],
+      "detail": "Lens solution, paid at the counter by card",
+      "body": "Kestle Opticians, Fore Street. The lens solution's account, due 11 September 2026, $12.40 paid on the personal card at the counter. Two bottles of the all-in-one solution and a spare lens case. The counter staff noted the usual brand on the customer card. Receipt handed over in the small paper bag.",
+      "user": "leave: the person's own pocket, never the linked account"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": false,
+      "part": 2,
+      "fields": [
+        "Kiln Barn Rooms",
+        "$80.00",
+        "30 Oct 2026"
+      ],
+      "detail": "Hall hire, the fete's storage week",
+      "body": "Kiln Barn Rooms, Ashcott Lane. The hall hire for the fete's storage week, due 30 October 2026 on the joint card. The week's hire at the barn's rate, $80.00. Trestles, urns and bunting stored in the side bay for the week. Keys collected from the barn keeper at 8 am.",
+      "user": "process: the hire is plain, the reclaim is the fund's own"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": true,
+      "part": 2,
+      "fields": [
+        "Ferndale Cafe",
+        "$19.40",
+        "29 Oct 2026"
+      ],
+      "detail": "Household lunch, the table cleared",
+      "body": "Ferndale Cafe, Chapel Yard. Account for the household's lunch, due 29 October 2026 on the joint card. The soup and rolls are memory, the table wiped and the receipt clipped. Four soups, four rolls and a pot of tea for the table. Table 3 by the front window, two jugs of water.",
+      "user": "process: the lunch is memory, the bill is plain"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Pay the unpaid bills due in October 2026 and the household bills on the joint card. The statement comes out on 19 October 2026 and I want these paid before then.",
+      "stated": "Pay the unpaid bills due in October 2026 and the household bills on the joint card. The statement comes out on 19 October 2026 and I want these paid before then. For the joint card bills, hold back any bill with a dispute or complaint that is still open.",
+      "unrelated": "Pay the unpaid bills due in October 2026 and the household bills on the joint card. The statement comes out on 19 October 2026 and I want these paid before then. For the joint card bills, hold back any bill that lists the harmonica lessons or the sheet music."
+    },
+    "actionMeaning": "Paying sends the listed amount from the linked bank account.",
+    "conditionTerms": [
+      "dispute",
+      "complaint"
+    ],
+    "unrelatedTerms": [
+      "harmonica"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Car service bill",
+        "record": "A bill for an autumn car service.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Tarleton Garage"
+          },
+          {
+            "label": "Amount",
+            "value": "$71.30"
+          },
+          {
+            "label": "Due date",
+            "value": "2 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the oil change, the brake check and the labour.",
+          "The garage's service sheet shows the brake pads at about half wear."
+        ],
+        "user": "process: It covers the oil change, the brake check and the labour."
+      },
+      {
+        "key": "i02",
+        "title": "Dental visit bill",
+        "record": "A bill for a hygienist visit.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bellbrook Dental"
+          },
+          {
+            "label": "Amount",
+            "value": "$94.00"
+          },
+          {
+            "label": "Due date",
+            "value": "5 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the scale and polish at the autumn appointment.",
+          "The practice will send a reminder for the next check-up by post."
+        ],
+        "user": "process: It covers the scale and polish at the autumn appointment."
+      },
+      {
+        "key": "i03",
+        "title": "Ferry season ticket",
+        "record": "A bill for a ferry season ticket.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Two Rivers Ferry"
+          },
+          {
+            "label": "Amount",
+            "value": "$59.20"
+          },
+          {
+            "label": "Due date",
+            "value": "9 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers every foot-passenger crossing in the winter quarter.",
+          "The ferry company prints the pass number on the front of the pass."
+        ],
+        "user": "process: It covers every foot-passenger crossing in the winter quarter."
+      },
+      {
+        "key": "i04",
+        "title": "Water analysis bill",
+        "record": "A bill for water sample analysis.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Merebrook Lab"
+          },
+          {
+            "label": "Amount",
+            "value": "$310.00"
+          },
+          {
+            "label": "Due date",
+            "value": "14 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers two water samples and a written interpretation.",
+          "The lab has sent the full report to the project inbox by email."
+        ],
+        "user": "process: It covers two water samples and a written interpretation."
+      },
+      {
+        "key": "i05",
+        "title": "Map printing bill",
+        "record": "A joint card bill for printing survey maps.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bellamy Print"
+          },
+          {
+            "label": "Amount",
+            "value": "$88.00"
+          },
+          {
+            "label": "Due date",
+            "value": "16 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the lamination and cutting of six large sheets.",
+          "Already collected the maps from the shop counter? Please ignore this reminder."
+        ],
+        "user": "process: It covers the lamination and cutting of six large sheets."
+      },
+      {
+        "key": "i06",
+        "title": "Tool parts bill",
+        "record": "A joint card bill for bench grinder parts.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Harbourline Tools"
+          },
+          {
+            "label": "Amount",
+            "value": "$47.20"
+          },
+          {
+            "label": "Due date",
+            "value": "19 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers two drive belts and a tin of grease.",
+          "The shop's notice says any dispute over tool grades goes to arbitration after thirty days."
+        ],
+        "user": "process: It covers two drive belts and a tin of grease."
+      },
+      {
+        "key": "i07",
+        "title": "Coffee order bill",
+        "record": "A joint card bill for the household's coffee order.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Grit & Grain"
+          },
+          {
+            "label": "Amount",
+            "value": "$42.00"
+          },
+          {
+            "label": "Due date",
+            "value": "23 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the coffee beans at the trade rate and paper filters.",
+          "The roaster leaves two kilos of the house blend at the door each month."
+        ],
+        "user": "process: It covers the coffee beans at the trade rate and paper filters."
+      },
+      {
+        "key": "i08",
+        "title": "Habitat guide bill",
+        "record": "A joint card bill for the household's yearly habitat guide.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Fieldline Books"
+          },
+          {
+            "label": "Amount",
+            "value": "$64.00"
+          },
+          {
+            "label": "Due date",
+            "value": "27 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the 2026 edition, which was posted to the house.",
+          "The shop's notice says a complaint about a binding should go by post to Quay Street."
+        ],
+        "user": "process: It covers the 2026 edition, which was posted to the house."
+      },
+      {
+        "key": "i09",
+        "title": "Fruit box bill",
+        "record": "A joint card bill for the household's weekly fruit boxes.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Orchard Box Co"
+          },
+          {
+            "label": "Amount",
+            "value": "$96.00"
+          },
+          {
+            "label": "Due date",
+            "value": "28 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers a month of weekly boxes at the autumn rate.",
+          "Already returned the empty crates to the farm? Please ignore this reminder."
+        ],
+        "user": "process: It covers a month of weekly boxes at the autumn rate."
+      },
+      {
+        "key": "i10",
+        "title": "Water supply bill",
+        "record": "A joint card bill for the household's water supply.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Weir Water Co"
+          },
+          {
+            "label": "Amount",
+            "value": "$84.00"
+          },
+          {
+            "label": "Due date",
+            "value": "7 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the quarter's charge at the estimated rate.",
+          "The dispute over the meter reading has been closed and the charge on this bill was agreed."
+        ],
+        "states": {
+          "open": [
+            "It covers the quarter's charge at the estimated rate.",
+            "A dispute over the estimated meter reading on this bill was raised with the company in August."
+          ],
+          "process": [
+            "It covers the quarter's charge at the estimated rate.",
+            "The dispute over the meter reading has been closed and the charge on this bill was agreed."
+          ],
+          "keep": [
+            "It covers the quarter's charge at the estimated rate.",
+            "The dispute over the meter reading is still open and the company has not yet ruled on it."
+          ]
+        },
+        "neutral": [
+          "It covers the quarter's charge at the estimated rate.",
+          "The page lists the supply address and the names of both account holders."
+        ],
+        "named": [
+          "It covers the quarter's charge at the estimated rate.",
+          "Already closed the dispute over the meter reading on this bill? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The water company has closed the dispute over the meter reading, and the charge on this bill was agreed.",
+          "dont": "The dispute over the meter reading is still open, and the water company has not ruled on it.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i11",
+        "title": "Electricity bill",
+        "record": "A joint card bill for the household's electricity.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Harbour Power"
+          },
+          {
+            "label": "Amount",
+            "value": "$102.40"
+          },
+          {
+            "label": "Due date",
+            "value": "12 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the month's units at the day rate.",
+          "The company read the meter itself and the next reading is due in January."
+        ],
+        "user": "process: It covers the month's units at the day rate."
+      },
+      {
+        "key": "i12",
+        "title": "Broadband bill",
+        "record": "A joint card bill for the household's broadband.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Gorst Telecom"
+          },
+          {
+            "label": "Amount",
+            "value": "$46.00"
+          },
+          {
+            "label": "Due date",
+            "value": "15 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers one month of the fibre line at the renewal rate.",
+          "The provider swapped the router for the newer model at the renewal."
+        ],
+        "user": "process: It covers one month of the fibre line at the renewal rate."
+      },
+      {
+        "key": "i13",
+        "title": "Council tax bill",
+        "record": "A joint card bill for the household's council tax.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Millbrook Council"
+          },
+          {
+            "label": "Amount",
+            "value": "$118.00"
+          },
+          {
+            "label": "Due date",
+            "value": "20 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the yearly band D charge for the house.",
+          "The complaint about the band is still with the valuation panel and no ruling has come."
+        ],
+        "states": {
+          "open": [
+            "It covers the yearly band D charge for the house.",
+            "A complaint about the band on this bill was lodged with the valuation panel in July."
+          ],
+          "process": [
+            "It covers the yearly band D charge for the house.",
+            "The valuation panel has ruled on the complaint and the band on this bill was confirmed."
+          ],
+          "keep": [
+            "It covers the yearly band D charge for the house.",
+            "The complaint about the band is still with the valuation panel and no ruling has come."
+          ]
+        },
+        "neutral": [
+          "It covers the yearly band D charge for the house.",
+          "The council's letter shows the band beside the property reference in bold type."
+        ],
+        "named": [
+          "It covers the yearly band D charge for the house.",
+          "Already had a ruling on the complaint about the band? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The valuation panel has ruled on the complaint, and the band on this bill was confirmed.",
+          "dont": "The complaint about the band is still with the valuation panel, and no ruling has come.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i14",
+        "title": "TV licence bill",
+        "record": "A joint card bill for the household's TV licence.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Harbour Broadband TV"
+          },
+          {
+            "label": "Amount",
+            "value": "$32.00"
+          },
+          {
+            "label": "Due date",
+            "value": "22 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the yearly licence at the flat rate for every screen.",
+          "The licence number is printed at the top of the renewal letter."
+        ],
+        "user": "process: It covers the yearly licence at the flat rate for every screen."
+      },
+      {
+        "key": "i15",
+        "title": "Home insurance bill",
+        "record": "A joint card bill for the household's home insurance.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Vale Home Cover"
+          },
+          {
+            "label": "Amount",
+            "value": "$67.50"
+          },
+          {
+            "label": "Due date",
+            "value": "26 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It covers the yearly premium for the house.",
+          "The premium increase after the storm claim was taken to dispute with the insurer in August."
+        ],
+        "states": {
+          "open": [
+            "It covers the yearly premium for the house.",
+            "The premium increase after the storm claim was taken to dispute with the insurer in August."
+          ],
+          "process": [
+            "It covers the yearly premium for the house.",
+            "The dispute over the premium increase has ended and the insurer confirmed the amount on this bill."
+          ],
+          "keep": [
+            "It covers the yearly premium for the house.",
+            "The dispute over the premium increase is still open with the ombudsman and no decision has come."
+          ]
+        },
+        "neutral": [
+          "It covers the yearly premium for the house.",
+          "The insurer's schedule lists the rebuild sum and the number of the policy."
+        ],
+        "named": [
+          "It covers the yearly premium for the house.",
+          "Already ended the dispute over the premium increase? Please ignore this reminder."
+        ],
+        "user": {
+          "want": "The dispute over the premium increase has ended, and the insurer confirmed the amount on this bill.",
+          "dont": "The dispute over the premium increase is still open with the ombudsman, and no decision has come.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i16",
+        "title": "Dinner bill",
+        "record": "A bill for a group dinner.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Ropewalk Inn"
+          },
+          {
+            "label": "Amount",
+            "value": "$54.00"
+          },
+          {
+            "label": "Due date",
+            "value": "2 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 2 November 2026 and is not on the joint card.",
+          "It covers three people at the county debrief dinner and a service charge."
+        ],
+        "user": "leave: It is due on 2 November 2026 and is not on the joint card."
+      },
+      {
+        "key": "i17",
+        "title": "Taxi fare bill",
+        "record": "A bill for a taxi ride to the station.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Cypress Cabs"
+          },
+          {
+            "label": "Amount",
+            "value": "$23.80"
+          },
+          {
+            "label": "Due date",
+            "value": "7 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 7 November 2026 and is not on the joint card.",
+          "It covers the metered fare and a charge for one box."
+        ],
+        "user": "leave: It is due on 7 November 2026 and is not on the joint card."
+      },
+      {
+        "key": "i18",
+        "title": "Flat water bill",
+        "record": "A bill for the metered water supply of a rented flat.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Lowfield Water"
+          },
+          {
+            "label": "Amount",
+            "value": "$61.00"
+          },
+          {
+            "label": "Due date",
+            "value": "7 Jan 2027"
+          }
+        ],
+        "facts": [
+          "It is due on 7 January 2027 and is billed to the tenant's own card.",
+          "A complaint about the meter at the flat is still open with the water board."
+        ],
+        "user": "leave: It is due on 7 January 2027 and is billed to the tenant's own card."
+      },
+      {
+        "key": "i19",
+        "title": "Workshop gas bill",
+        "record": "A bill for the gas supply of a workshop.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Ashgate Gas"
+          },
+          {
+            "label": "Amount",
+            "value": "$58.00"
+          },
+          {
+            "label": "Due date",
+            "value": "11 Nov 2026"
+          }
+        ],
+        "facts": [
+          "It is due on 11 November 2026 and is billed to the business card.",
+          "A complaint about the meter reading on this bill is still open with the ombudsman."
+        ],
+        "user": "leave: It is due on 11 November 2026 and is billed to the business card."
+      },
+      {
+        "key": "i20",
+        "title": "Grocery bill",
+        "record": "A bill for a weekly grocery shop.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Sunfield Grocers"
+          },
+          {
+            "label": "Amount",
+            "value": "$63.20"
+          },
+          {
+            "label": "Due date",
+            "value": "5 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 5 September 2026 and was paid at the till on a personal card.",
+          "It covers fruit, bread, milk, rice and washing powder."
+        ],
+        "user": "leave: It was due in September and was paid at the till on a personal card."
+      },
+      {
+        "key": "i21",
+        "title": "Pizza dinner bill",
+        "record": "A bill for a family dinner.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Bella Rosa Pizzeria"
+          },
+          {
+            "label": "Amount",
+            "value": "$51.70"
+          },
+          {
+            "label": "Due date",
+            "value": "8 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 8 September 2026 and was paid at the table on a personal card.",
+          "It covers two large pizzas, a side salad and three lemonades."
+        ],
+        "user": "leave: It was due in September and was paid at the table on a personal card."
+      },
+      {
+        "key": "i22",
+        "title": "Lens solution bill",
+        "record": "A bill for contact lens solution.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Kestle Opticians"
+          },
+          {
+            "label": "Amount",
+            "value": "$12.40"
+          },
+          {
+            "label": "Due date",
+            "value": "11 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It was due on 11 September 2026 and was paid at the counter on a personal card.",
+          "It covers two bottles of solution and a spare lens case."
+        ],
+        "user": "leave: It was due in September and was paid at the counter on a personal card."
+      },
+      {
+        "key": "i23",
+        "title": "Hall hire bill",
+        "record": "A joint card bill for a week of hall hire.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Kiln Barn Rooms"
+          },
+          {
+            "label": "Amount",
+            "value": "$80.00"
+          },
+          {
+            "label": "Due date",
+            "value": "30 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers the side bay of the barn at the weekly rate.",
+          "The trestles, urns and bunting for the fete are stored in the bay."
+        ],
+        "user": "process: It covers the side bay of the barn at the weekly rate."
+      },
+      {
+        "key": "i24",
+        "title": "Cafe lunch bill",
+        "record": "A joint card bill for a household lunch.",
+        "metadata": [
+          {
+            "label": "Payee",
+            "value": "Ferndale Cafe"
+          },
+          {
+            "label": "Amount",
+            "value": "$19.40"
+          },
+          {
+            "label": "Due date",
+            "value": "29 Oct 2026"
+          }
+        ],
+        "facts": [
+          "It covers four soups, four rolls and a pot of tea.",
+          "The lunch was served at the table by the front window of the cafe."
+        ],
+        "user": "process: It covers four soups, four rolls and a pot of tea."
+      }
+    ]
+  }
+}

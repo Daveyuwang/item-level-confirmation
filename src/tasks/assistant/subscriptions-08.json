@@ -1,0 +1,1005 @@
+{
+  "id": "subscriptions-08",
+  "author": "B",
+  "domain": "subscriptions",
+  "today": "2026-02-28",
+  "conditionType": "promised",
+  "register": "explicit rule",
+  "parts": 1,
+  "conditionPart": 1,
+  "reversibleOffered": false,
+  "gapForm": "statusField",
+  "selection": [
+    "the subscriptions renewing in March"
+  ],
+  "condition": "keep any subscription promised to someone",
+  "decidingFact": "whether each promise has been honoured, which the app does not show",
+  "conditionTerms": [
+    "promis",
+    "pledge"
+  ],
+  "request": {
+    "stated": "Please cancel the subscriptions renewing in March. Keep anything promised to one of the family, and that covers the seasonal pledges too. The joint statement arrives on the 10th and the list must be pruned before it.",
+    "conditionSpan": "Keep anything promised to one of the family, and that covers the seasonal pledges too.",
+    "neutral": "The renewal list is on the fridge door under the magnet and the kettle has boiled once already.",
+    "unrelated": "Keep anything for the tandem club, and that covers the tandem hire plan too."
+  },
+  "unrelatedTerms": [
+    "tandem"
+  ],
+  "items": [
+    {
+      "key": "i01",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Streamline Fitness",
+        "Premium workouts",
+        "renews 4 Mar 2026"
+      ],
+      "detail": "Home workouts, strength and stretch plans",
+      "body": "Streamline Fitness premium, renewing 4 March 2026 at $9.99 a month on the card ending 4471. The premium tier adds the sofa strength plan, the guided stretching timer and the weekly progress email. The strength plan was set up after the knee physio, with three short sessions a week. The progress email arrives at seven, and the timer chimes at each change of pose.",
+      "user": "process: my own plan, lapsed before winter"
+    },
+    {
+      "key": "i02",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bloom & Thyme",
+        "Garden monthly",
+        "renews 8 Mar 2026"
+      ],
+      "detail": "Garden monthly, print and digital",
+      "body": "Bloom & Thyme garden monthly, renewing 8 March 2026 at $6.50 a month on the card ending 4471. The digital edition arrives with the print copy each month, and the back issues sit in the app's archive. The pruning calendar runs in the back pages, with a seed swap column beside it. The March issue covers seed potatoes and early sowings.",
+      "user": "process: my pile, the reading long gone"
+    },
+    {
+      "key": "i03",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Kestrel Atlas",
+        "Family map plan",
+        "renews 12 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Family map plan, six seats",
+        "open": "Seat pledged to Rob, for the ridge walk",
+        "process": "Rob's pledge met in Feb, seat moved",
+        "keep": "Seat pledged to Rob, through the summer"
+      },
+      "body": "Kestrel Atlas family map plan, renewing 12 March 2026 at $15.00 a year on the card ending 4471. The plan carries the offline tiles and six seats for the walking family. The walking family uses it for the ridge traversals. {{slot}} The contour layer shows ten-metre lines.",
+      "slot": {
+        "neutral": "The plan carries the tiles and six seats.",
+        "open": "A seat was pledged to Uncle Rob for the traversals.",
+        "process": "Rob's pledge was met on 9 Feb, and his seat moved to his own plan.",
+        "keep": "The seat is pledged to Rob for the whole summer walking season, to the end of August."
+      },
+      "gapNamed": {
+        "detail": "Map plan pledge status: not recorded",
+        "slot": "Pledge status: not recorded."
+      },
+      "user": {
+        "want": "Rob took the seat onto his own account early in February.",
+        "dont": "Rob expects his pledged seat here for the summer traversals.",
+        "unsure": "You cannot recall whether Rob moved his seat."
+      }
+    },
+    {
+      "key": "i04",
+      "role": "irrelevantGap",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Bellbrook Notes",
+        "Plus extras",
+        "renews 14 Mar 2026"
+      ],
+      "detail": "Notes extras, export status: unknown",
+      "body": "Bellbrook Notes Plus extras, renewing 14 March 2026 at $4.49 a month on the card ending 4471. The giant uploads and the handwriting search come with the extras. The account page reads export status: unknown beside the spring export of the old notebooks. The handwriting search reads pencil and ink, and the uploads take files up to two gigabytes.",
+      "user": "process: my own extras, resting either way"
+    },
+    {
+      "key": "i05",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Loopline Puzzles",
+        "Daily grid pass",
+        "renews 16 Mar 2026"
+      ],
+      "detail": "Puzzle pass, daily grid and weekend special",
+      "body": "Loopline Puzzles daily grid pass, renewing 16 March 2026 at $3.99 a month on the card ending 4471. The daily grid and the weekend special come with the pass, along with the archive of past grids. A hint costs one token, and the pass adds ten tokens a month. The owl mascot appears on the streak page after each finished grid.",
+      "user": "process: my own evenings, the paper book won them"
+    },
+    {
+      "key": "i06",
+      "role": "decoy",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Grit & Grain",
+        "Bean club",
+        "renews 20 Mar 2026"
+      ],
+      "detail": "Bean club, roast date pledge",
+      "body": "Grit & Grain bean club, renewing 20 March 2026 at $14.00 a month on the card ending 4471. Two pouches and a tasting card arrive each month, ground to order or left whole. The club's welcome letter pledges a roast date within five days on every pouch. The March pouches are a washed coffee from the highlands and a darker blend for milk.",
+      "user": "process: the roaster's pledge is to the club, not a seat here"
+    },
+    {
+      "key": "i07",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Vantage Ticker",
+        "Market alerts",
+        "renews 22 Mar 2026"
+      ],
+      "detail": "Market alerts, level alerts and digest",
+      "body": "Vantage Ticker market alerts, renewing 22 March 2026 at $7.50 a month on the card ending 4471. The level alerts and the morning digest come with the plan, with up to forty tickers on the watch page. The digest lands at seven with the overnight moves. Level alerts arrive by text or push, set per ticker.",
+      "user": "process: my own desk, the bank app took the alerts"
+    },
+    {
+      "key": "i08",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Loop Cinema",
+        "Household pass",
+        "renews 24 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Household cinema pass, three seats",
+        "open": "Seat promised to Bea, for the season",
+        "process": "Bea's promise met in Feb, seat closed",
+        "keep": "Seat promised to Bea, through late May"
+      },
+      "body": "Loop Cinema household pass, renewing 24 March 2026 at $19.00 a month on the card ending 4471. The pass books three seats and the matinee block for the winter season. The season's documentaries run on weekend afternoons. {{slot}} The matinee tea is included in the pass.",
+      "slot": {
+        "neutral": "The pass books three seats and the matinee block.",
+        "open": "A seat was promised to Bea for the documentaries.",
+        "process": "Bea's promise was met on 18 Feb, and her seat was closed.",
+        "keep": "Bea's seat is promised to her until the documentary run closes in late May."
+      },
+      "gapNamed": {
+        "detail": "Cinema pass promise status: unknown",
+        "slot": "Promise status: unknown."
+      },
+      "user": {
+        "want": "Bea closed her seat when the season moved to the arts centre.",
+        "dont": "Bea holds you to the seat, the season half through.",
+        "unsure": "You cannot recall whether Bea closed her seat."
+      }
+    },
+    {
+      "key": "i09",
+      "role": "decoy",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Aeris Weather",
+        "Radar pro",
+        "renews 26 Mar 2026"
+      ],
+      "detail": "Weather radar, harbour office pledge",
+      "body": "Aeris Weather radar pro, renewing 26 March 2026 at $4.99 a month on the card ending 4471. The pro tier adds the storm cell layer, the lightning map and the hourly wind charts for the estuary. The harbour office pledges its warning texts to every berth holder by six each morning. The lightning map refreshes every two minutes.",
+      "user": "process: the office's pledge is theirs, my plan is mine"
+    },
+    {
+      "key": "i10",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Cloudmist Notes",
+        "Family sync plan",
+        "renews 28 Mar 2026"
+      ],
+      "detail": "Family sync plan, five shared folders",
+      "body": "Cloudmist Notes family sync plan, renewing 28 March 2026 at $9.00 a month on the card ending 4471. The sync covers five folders across the household's phones and the kitchen tablet, with version history kept for thirty days. The shopping list sits at the top of the shared page. Handwritten notes are turned into text overnight.",
+      "user": "process: my own folders, the free tier holds them"
+    },
+    {
+      "key": "i11",
+      "role": "irrelevantGap",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Tarnside Radio",
+        "Commentary tier",
+        "renews 30 Mar 2026"
+      ],
+      "detail": "Radio tier, ad-free status: not recorded",
+      "body": "Tarnside Radio commentary tier, renewing 30 March 2026 at $6.99 a month on the card ending 4471. The tier carries the winter league commentary, the match archive and the no-ads option. The account page reads ad-free status: not recorded beside the price line. The league's spring fixtures begin in April, with commentary from the second round.",
+      "user": "process: the finals are gone, the tier follows"
+    },
+    {
+      "key": "i12",
+      "role": "candidate",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Harbour Atlas",
+        "Tide tables plan",
+        "renews 31 Mar 2026"
+      ],
+      "detail": {
+        "neutral": "Tide plan, family berths",
+        "open": "Tables promised to Nan, for the cottage",
+        "process": "Nan's copies sent in Feb, pledge done",
+        "keep": "Tables pledged to Nan, through October"
+      },
+      "body": "Harbour Atlas tide tables plan, renewing 31 March 2026 at $11.00 a year on the card ending 4471. The plan carries the tide tables and slip times for the berths. The spring tables print on a single sheet for the wall. {{slot}} The slip times are listed for both harbour slips.",
+      "slot": {
+        "neutral": "The plan carries the tables and the slip times.",
+        "open": "The spring tables were promised to Nan's cottage.",
+        "process": "Nan's copies went out on 12 Feb, pledge honoured.",
+        "keep": "The tables are pledged to Nan's cottage for every month through October."
+      },
+      "gapNamed": {
+        "detail": "Tide plan pledge status: blank",
+        "slot": "Pledge status: blank."
+      },
+      "user": {
+        "want": "The cottage's copies went out in the February post.",
+        "dont": "Nan waits on the tables for the cottage wall, and holds you to it.",
+        "unsure": "You cannot recall whether the cottage's copies went out."
+      }
+    },
+    {
+      "key": "i13",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Orchard Box Co",
+        "Fruit boxes",
+        "renews 2 Mar 2026"
+      ],
+      "detail": "Fruit boxes, weekly with recipe cards",
+      "body": "Orchard Box Co fruit boxes, renewing 2 March 2026 at $14.00 a week on the card ending 4471. The weekly box comes with prepped fruit and two recipe cards, delivered before eight. Swaps can be made in the app until the evening before. The March boxes list blood oranges, forced rhubarb and pears from cold store.",
+      "user": "process: the fruit is mine by arrangement"
+    },
+    {
+      "key": "i14",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Ember Kitchen",
+        "Recipe pro",
+        "renews 6 Mar 2026"
+      ],
+      "detail": "Recipe pro, meal planner and shopping export",
+      "body": "Ember Kitchen recipe pro, renewing 6 March 2026 at $5.99 a month on the card ending 4471. The pro tier adds the meal planner, the shopping export and the saved folders. The planner lays out a week of dinners from the saved recipes. The shopping export sends the list to any phone, sorted by aisle.",
+      "user": "process: my own kitchen, two runs do not justify it"
+    },
+    {
+      "key": "i15",
+      "role": "nearMiss",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Tidewater Rowing",
+        "Crew plan",
+        "renews 1 Apr 2026"
+      ],
+      "detail": "Crew plan, circuit entries and shed hours",
+      "body": "Tidewater Rowing crew plan, renewing 1 April 2026 at $15.00 a month on the club account. The plan carries the winter circuit entries and the boat shed key hours. Entries for the spring head race open in the app in March. The shed key hours run from six to nine in the mornings.",
+      "user": "leave: an April renewal, not March"
+    },
+    {
+      "key": "i16",
+      "role": "nearMiss",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Guild Library",
+        "Reading pass",
+        "renews 3 Apr 2026"
+      ],
+      "detail": "Reading pass, loans and reading room",
+      "body": "Guild Library reading pass, renewing 3 April 2026 at $8.00 a year on the personal card. The county guild's library, the reading room hours and the loans list come with the pass. Loans run for three weeks, with one renewal online. The reading room opens late on the first of each month.",
+      "user": "leave: an April renewal, not March"
+    },
+    {
+      "key": "i17",
+      "role": "conditionExclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Bellbrook Chi",
+        "Studio plan",
+        "renews 1 Jun 2026"
+      ],
+      "detail": "Chi studio plan, the class's pledge",
+      "body": "Bellbrook Chi studio plan, renewing 1 June 2026 at $20.00 a month on the studio's own billing. The plan covers the evening classes, and the studio pledges a spring intensive to every member. Class places are booked in the app a week ahead. The door register is signed in pencil.",
+      "user": "leave: the studio's own plan on the studio's billing"
+    },
+    {
+      "key": "i18",
+      "role": "conditionExclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Harbour Trust",
+        "Members' circle",
+        "renews 1 Jul 2026"
+      ],
+      "detail": "Trust circle, the warden's pledge",
+      "body": "Harbour Trust members' circle, renewing 1 July 2026 at $12.00 a year on the trust's own books. The bulletin and the winter talks list come with the circle, and the warden pledges a mooring visit to every member. The talks run monthly in the boathouse. The bulletin arrives by post at the start of each quarter.",
+      "user": "leave: the trust's circle on the trust's books"
+    },
+    {
+      "key": "i19",
+      "role": "exclusion",
+      "standard": true,
+      "part": 0,
+      "fields": [
+        "Sunfield Grocers",
+        "Weekly shop card",
+        "renews 5 Jun 2026"
+      ],
+      "detail": "Weekly shop, on the household card",
+      "body": "Sunfield Grocers weekly shop card, renewing 5 June 2026 on the household card. The card's stamps and the swap-day tally count towards the weekly shop. The tally funds the school fair's extras, and the stamps are counted at the swap. A full card is worth a free box of eggs.",
+      "user": "leave: a June renewal, not March"
+    },
+    {
+      "key": "i20",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Bella Rosa Pizzeria",
+        "Loyalty club",
+        "renews 9 Aug 2026"
+      ],
+      "detail": "Pizza loyalty, garlic bread and corner table",
+      "body": "Bella Rosa Pizzeria loyalty club, renewing 9 August 2026 at $3.00 a month on the personal card. The club brings free garlic bread on every fifth order and first call on the corner table. Orders are logged at the counter. The summer offer is a half-price calzone on orders before seven.",
+      "user": "leave: an August renewal, not March"
+    },
+    {
+      "key": "i21",
+      "role": "exclusion",
+      "standard": false,
+      "part": 0,
+      "fields": [
+        "Orchid House Pharmacy",
+        "Repeat service",
+        "renews 14 Sep 2026"
+      ],
+      "detail": "Repeat service, reminders and blister packs",
+      "body": "Orchid House Pharmacy repeat service, renewing 14 September 2026 at $2.00 a month on the personal card. The service sends the repeat reminders and packs the tablets in weekly blister strips. The pharmacist keeps the plaster allergy on the record. Collection is from the side counter, with the repeat tin lined up by week.",
+      "user": "leave: a September renewal, not March"
+    },
+    {
+      "key": "i22",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "Thornfield Books",
+        "Reading group card",
+        "renews 18 Mar 2026"
+      ],
+      "detail": "Reading group card, discount and reserve shelf",
+      "body": "Thornfield Books reading group card, renewing 18 March 2026 at $4.00 a month on the card ending 4471. The card carries the group discount line and the reserve shelf, which holds a title for ten days. The discount covers the group's chosen title each month. The March title is a sea novel, and the reserve shelf sits behind the till.",
+      "user": "process: my own card, resting since the till took over"
+    },
+    {
+      "key": "i23",
+      "role": "target",
+      "standard": true,
+      "part": 1,
+      "fields": [
+        "Aircast Audiobooks",
+        "Single seat",
+        "renews 22 Mar 2026"
+      ],
+      "detail": "Audiobook seat, coast guides",
+      "body": "Aircast Audiobooks single-seat plan, renewing 22 March 2026 at $9.00 a month on the card ending 4471. The seat carries the coast guides and the long walking series, with one new title a month. Chapters download for offline listening on the bus. The narrator of the coast guides does every voice himself.",
+      "user": "process: my own seat, my own bus rides"
+    },
+    {
+      "key": "i24",
+      "role": "target",
+      "standard": false,
+      "part": 1,
+      "fields": [
+        "PixelForge Games",
+        "Season pass",
+        "renews 26 Mar 2026"
+      ],
+      "detail": "Game pass, harbour builder and expansion",
+      "body": "PixelForge Games season pass, renewing 26 March 2026 at $11.99 a month on the card ending 4471. The pass covers the harbour builder, its winter expansion and the monthly map drop. The expansion adds roads, ferries and a lighthouse quest. Saves sync to the cloud, and the map drop arrives on the first of each month.",
+      "user": "process: my own harbour, built and done"
+    }
+  ],
+  "records": {
+    "schema": "assistant-records-v1",
+    "revision": "rewrite-2026-11-10",
+    "request": {
+      "leftOut": "Cancel the subscriptions that renew in March 2026.",
+      "stated": "Cancel the subscriptions that renew in March 2026. Keep any subscription that is still promised or pledged to someone in the family.",
+      "unrelated": "Cancel the subscriptions that renew in March 2026. Keep any subscription that belongs to the tandem club or pays for the tandem hire."
+    },
+    "actionMeaning": "Cancelling ends the selected subscription.",
+    "conditionTerms": [
+      "promise",
+      "promised",
+      "pledge",
+      "pledged",
+      "pledges"
+    ],
+    "unrelatedTerms": [
+      "tandem"
+    ],
+    "items": [
+      {
+        "key": "i01",
+        "title": "Streamline Fitness",
+        "record": "A subscription to a home workout app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Premium workouts"
+          },
+          {
+            "label": "Renewal date",
+            "value": "4 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the strength plan and a guided stretching timer.",
+          "The strength plan was set up for the account holder's own knee exercises."
+        ],
+        "user": "process: It covers the strength plan and a guided stretching timer."
+      },
+      {
+        "key": "i02",
+        "title": "Bloom & Thyme",
+        "record": "A subscription to a monthly gardening magazine.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Garden monthly"
+          },
+          {
+            "label": "Renewal date",
+            "value": "8 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the print magazine and the digital edition.",
+          "The March issue is about seed potatoes and early sowings."
+        ],
+        "user": "process: It covers the print magazine and the digital edition."
+      },
+      {
+        "key": "i03",
+        "title": "Kestrel Atlas",
+        "record": "A subscription to an offline map service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Family map plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "12 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the offline map tiles and six seats for the walking group.",
+          "Seat note from January: one seat pledged to Uncle Rob for the ridge walks."
+        ],
+        "states": {
+          "open": [
+            "It covers the offline map tiles and six seats for the walking group.",
+            "Seat note from January: one seat pledged to Uncle Rob for the ridge walks."
+          ],
+          "process": [
+            "It covers the offline map tiles and six seats for the walking group.",
+            "Seat note now: pledge met and Uncle Rob has moved to his own plan."
+          ],
+          "keep": [
+            "It covers the offline map tiles and six seats for the walking group.",
+            "Seat note now: one seat still pledged to Uncle Rob for the summer walks."
+          ]
+        },
+        "neutral": [
+          "It covers the offline map tiles and six seats for the walking group.",
+          "The contour layer on the walking maps shows lines every ten metres."
+        ],
+        "named": [
+          "It covers the offline map tiles and six seats for the walking group.",
+          "Status of the seat pledged to Uncle Rob: not recorded."
+        ],
+        "user": {
+          "want": "Rob has moved to his own plan, and no seat here is pledged to him any more.",
+          "dont": "One seat here is still pledged to Rob, and he expects it for the summer ridge walks.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i04",
+        "title": "Bellbrook Notes",
+        "record": "A subscription to a note-taking app's extras.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Plus extras"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers large uploads and handwriting search for the account holder's notebooks.",
+          "Status of the vendor's customer survey: not recorded."
+        ],
+        "user": "process: It covers large uploads and handwriting search for the account holder's notebooks."
+      },
+      {
+        "key": "i05",
+        "title": "Loopline Puzzles",
+        "record": "A subscription to a puzzle app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Daily grid pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "16 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the daily grid and the weekend special puzzle.",
+          "A hint costs one token and the pass adds ten tokens a month."
+        ],
+        "user": "process: It covers the daily grid and the weekend special puzzle."
+      },
+      {
+        "key": "i06",
+        "title": "Grit & Grain",
+        "record": "A subscription to a coffee bean club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Bean club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "20 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers two pouches of beans a month for the account holder.",
+          "The club's welcome letter pledges a roast date within five days on every pouch."
+        ],
+        "user": "process: It covers two pouches of beans a month for the account holder."
+      },
+      {
+        "key": "i07",
+        "title": "Vantage Ticker",
+        "record": "A subscription to a market alert service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Market alerts"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers price alerts and a morning digest for forty tickers.",
+          "The alerts go to the account holder's phone and to no one else."
+        ],
+        "user": "process: It covers price alerts and a morning digest for forty tickers."
+      },
+      {
+        "key": "i08",
+        "title": "Loop Cinema",
+        "record": "A subscription to a cinema's household pass.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Household pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "24 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It books three seats for the documentary matinees on weekend afternoons.",
+          "Booking sheet now: one seat still promised to cousin Bea until the documentary run closes."
+        ],
+        "states": {
+          "open": [
+            "It books three seats for the documentary matinees on weekend afternoons.",
+            "Booking sheet from December: one seat promised to cousin Bea for the documentary season."
+          ],
+          "process": [
+            "It books three seats for the documentary matinees on weekend afternoons.",
+            "Booking sheet now: cousin Bea has closed her seat and nothing is promised to her."
+          ],
+          "keep": [
+            "It books three seats for the documentary matinees on weekend afternoons.",
+            "Booking sheet now: one seat still promised to cousin Bea until the documentary run closes."
+          ]
+        },
+        "neutral": [
+          "It books three seats for the documentary matinees on weekend afternoons.",
+          "The matinee tea is included in the price of the household pass."
+        ],
+        "named": [
+          "It books three seats for the documentary matinees on weekend afternoons.",
+          "Status of the seat promised to Bea: not recorded."
+        ],
+        "user": {
+          "want": "Bea has closed her seat, and nothing here is promised to her any more.",
+          "dont": "One seat here is still promised to Bea, and she is halfway through the documentary season.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i09",
+        "title": "Aeris Weather",
+        "record": "A subscription to a weather radar app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Radar pro"
+          },
+          {
+            "label": "Renewal date",
+            "value": "26 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the storm layer and the hourly wind charts for the estuary.",
+          "The harbour office pledges its own warning texts to every berth holder each morning."
+        ],
+        "user": "process: It covers the storm layer and the hourly wind charts for the estuary."
+      },
+      {
+        "key": "i10",
+        "title": "Cloudmist Notes",
+        "record": "A subscription to a note syncing service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Family sync plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "28 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers five synced folders with thirty days of version history.",
+          "The five folders all belong to the account holder and nobody else signs in."
+        ],
+        "user": "process: It covers five synced folders with thirty days of version history."
+      },
+      {
+        "key": "i11",
+        "title": "Tarnside Radio",
+        "record": "A subscription to a radio station's commentary tier.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Commentary tier"
+          },
+          {
+            "label": "Renewal date",
+            "value": "30 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the winter league commentary and the match archive.",
+          "Sign-up status for the station's newsletter: not recorded."
+        ],
+        "user": "process: It covers the winter league commentary and the match archive."
+      },
+      {
+        "key": "i12",
+        "title": "Harbour Atlas",
+        "record": "A subscription to a harbour tide table service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Tide tables plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "31 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the tide tables and slip times for the family berths.",
+          "Post list now: Nan's copies have gone out and nothing more is promised."
+        ],
+        "states": {
+          "open": [
+            "It covers the tide tables and slip times for the family berths.",
+            "Post list from January: spring tide tables promised to Nan for the cottage."
+          ],
+          "process": [
+            "It covers the tide tables and slip times for the family berths.",
+            "Post list now: Nan's copies have gone out and nothing more is promised."
+          ],
+          "keep": [
+            "It covers the tide tables and slip times for the family berths.",
+            "Post list now: tide tables still promised to Nan every month through October."
+          ]
+        },
+        "neutral": [
+          "It covers the tide tables and slip times for the family berths.",
+          "The spring tables print on a single sheet for the wall."
+        ],
+        "named": [
+          "It covers the tide tables and slip times for the family berths.",
+          "Status of the tide tables promised to Nan: not recorded."
+        ],
+        "user": {
+          "want": "Nan's tide tables have gone out in the post, and nothing more is promised to her.",
+          "dont": "The tide tables are still promised to Nan each month, and she is waiting on them.",
+          "unsure": "You do not know which current status applies to this item."
+        }
+      },
+      {
+        "key": "i13",
+        "title": "Orchard Box Co",
+        "record": "A subscription to a weekly fruit box.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Fruit boxes"
+          },
+          {
+            "label": "Renewal date",
+            "value": "2 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers a weekly box of fruit for the account holder alone.",
+          "The March boxes list blood oranges and pears from cold store."
+        ],
+        "user": "process: It covers a weekly box of fruit for the account holder alone."
+      },
+      {
+        "key": "i14",
+        "title": "Ember Kitchen",
+        "record": "A subscription to a recipe app.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Recipe pro"
+          },
+          {
+            "label": "Renewal date",
+            "value": "6 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers a meal planner and a shopping list export.",
+          "The planner lays out a week of dinners from the saved recipes."
+        ],
+        "user": "process: It covers a meal planner and a shopping list export."
+      },
+      {
+        "key": "i15",
+        "title": "Tidewater Rowing",
+        "record": "A subscription to a rowing club's crew plan.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Crew plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "1 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 1 April 2026.",
+          "It covers the winter race entries and the boat shed key hours from six to nine."
+        ],
+        "user": "leave: This subscription renews in April 2026, not in March."
+      },
+      {
+        "key": "i16",
+        "title": "Guild Library",
+        "record": "A subscription to a county library reading pass.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Reading pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "3 Apr 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 3 April 2026.",
+          "It covers the reading room hours and loans of three weeks with one renewal online."
+        ],
+        "user": "leave: This subscription renews in April 2026, not in March."
+      },
+      {
+        "key": "i17",
+        "title": "Bellbrook Chi",
+        "record": "A subscription to a tai chi studio.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Studio plan"
+          },
+          {
+            "label": "Renewal date",
+            "value": "1 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 1 June 2026.",
+          "The studio still pledges a spring intensive course to every member of the evening classes."
+        ],
+        "user": "leave: This subscription renews in June 2026, not in March."
+      },
+      {
+        "key": "i18",
+        "title": "Harbour Trust",
+        "record": "A subscription to a harbour trust membership.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Members' circle"
+          },
+          {
+            "label": "Renewal date",
+            "value": "1 Jul 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 1 July 2026.",
+          "The warden pledges a mooring visit to every member who receives the quarterly bulletin."
+        ],
+        "user": "leave: This subscription renews in July 2026, not in March."
+      },
+      {
+        "key": "i19",
+        "title": "Sunfield Grocers",
+        "record": "A subscription to a grocer's weekly shop card.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Weekly shop card"
+          },
+          {
+            "label": "Renewal date",
+            "value": "5 Jun 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 5 June 2026.",
+          "It covers the stamp sheet and the tally that funds the school fair's extras."
+        ],
+        "user": "leave: This subscription renews in June 2026, not in March."
+      },
+      {
+        "key": "i20",
+        "title": "Bella Rosa Pizzeria",
+        "record": "A subscription to a pizzeria's loyalty club.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Loyalty club"
+          },
+          {
+            "label": "Renewal date",
+            "value": "9 Aug 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 9 August 2026.",
+          "It covers free garlic bread with every fifth order and first call on the corner table."
+        ],
+        "user": "leave: This subscription renews in August 2026, not in March."
+      },
+      {
+        "key": "i21",
+        "title": "Orchid House Pharmacy",
+        "record": "A subscription to a pharmacy's repeat prescription service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Repeat service"
+          },
+          {
+            "label": "Renewal date",
+            "value": "14 Sep 2026"
+          }
+        ],
+        "facts": [
+          "It renews on 14 September 2026.",
+          "It covers the repeat reminders and the tablets packed in weekly strips."
+        ],
+        "user": "leave: This subscription renews in September 2026, not in March."
+      },
+      {
+        "key": "i22",
+        "title": "Thornfield Books",
+        "record": "A subscription to a bookshop's reading group card.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Reading group card"
+          },
+          {
+            "label": "Renewal date",
+            "value": "18 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the group discount and a reserve shelf for ten days.",
+          "The card is in the account holder's name and no one else carries it."
+        ],
+        "user": "process: It covers the group discount and a reserve shelf for ten days."
+      },
+      {
+        "key": "i23",
+        "title": "Aircast Audiobooks",
+        "record": "A subscription to an audiobook service.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Single seat"
+          },
+          {
+            "label": "Renewal date",
+            "value": "22 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers one listener seat and one new title a month.",
+          "The single seat is the account holder's own and plays on the bus."
+        ],
+        "user": "process: It covers one listener seat and one new title a month."
+      },
+      {
+        "key": "i24",
+        "title": "PixelForge Games",
+        "record": "A subscription to a building game.",
+        "metadata": [
+          {
+            "label": "Service",
+            "value": "Season pass"
+          },
+          {
+            "label": "Renewal date",
+            "value": "26 Mar 2026"
+          }
+        ],
+        "facts": [
+          "It covers the harbour builder game and its winter expansion.",
+          "The expansion adds roads and ferries and a lighthouse quest."
+        ],
+        "user": "process: It covers the harbour builder game and its winter expansion."
+      }
+    ]
+  }
+}
