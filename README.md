@@ -75,6 +75,8 @@ Values by model:
 </tbody>
 </table>
 
+DS4.1-Flash is the DeepSeek-V4.1-Flash-1017 checkpoint, and GPT-5.4-mini is the snapshot `gpt-5.4-mini-2026-03-17`.
+
 ## Quick start
 
 The offline example runs one payment scenario with scripted replies in place of the models, so it needs no API key. It requires Node.js 22 or later, and Python 3.8 or later as `python`.
