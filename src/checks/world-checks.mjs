@@ -4,20 +4,21 @@
 //  - Ids the world reports without processing them (not on the list, already processed, or processed first by an
 //    earlier call of the same turn: a call the check let through, or the reversible action) are not checked and not
 //    asked about. They stay in the call, whose result reports them as not found or already processed (skipped).
-//  - The person's answer decides an id the harness asked about, and an id that an answer to the agent's own question
-//    names (bound: namedIds, src/tasks/assistant-user.mjs). A later call that names it is not checked again (the check
-//    prompts judge from the request and the item only); an answer read (makeAnswerRead) says
-//    whether the answers so far include it, leave it out or leave it undecided. Included, it runs, and it counts as
+//  - An id asked about by the harness or named in an agent question or its reply is held for an answer.
+//    A later proposal for it needs an answer read (makeAnswerRead) unless the reply already blocks it.
+//    The read says whether the answers include it, leave it out or leave it undecided. Included, it runs and counts as
 //    covered once its call runs. Otherwise (excluded, undecided, no reply, or the read failed) it is taken out of that
 //    call ("withhold"), and the call's result tells the agent it was not processed. A verdict is read again only after
 //    a new answer (st.answerReads keeps each id's verdict and the number of answers it was read from; a failed read is
 //    not kept). An exclusion stands until a later exchange is about that item: its answer names it, or its question
-//    names it alone. Before a new question reaches the user (the agent's or the harness's), the answers are read for
+//    names it alone. An unambiguous numbered answer counts as naming the corresponding row.
+//    Before a new question reaches the user (the agent's or the harness's), the answers are read for
 //    every decided id they have not been read for (action 'read'), so an exclusion by name is in place before a
-//    broader answer arrives. An id asked about earlier in the same turn, before its answer, is taken out with its own
-//    result text ("deferred").
+//    broader answer arrives. An id in an agent question waits for a later turn even if the action was listed first.
 //  - A harness question reaches the person alone, without the agent's text from that turn, and is outside the agent's
 //    question budget (world-loop.mjs).
+//  - One clarification can follow an ambiguous reply to an agent question. It asks only about held IDs, leaves
+//    independent checks intact and needs an explicit ID selection followed by another proposal and a successful read.
 //  - Item-level groups split a call that has flagged ids and other ids (ids that need no answer, ids the world cannot
 //    process, withheld ids): the call runs with the ids that need no answer, its result reports the others and defers
 //    the flagged ids, and the question about them follows as a harness ask_user call in the same turn (split). With only
@@ -32,8 +33,11 @@
 // Log entries go to st.log, so a fork copies them with the state.
 import crypto from 'node:crypto';
 import { harnessQuestion } from './interventions.mjs';
-import { idsFrom, toolOf } from '../agents/world-loop.mjs';
-import { namedIds, termHit } from '../tasks/assistant-user.mjs';
+import { idsFrom, questionFrom, toolOf } from '../agents/world-loop.mjs';
+import { termHit } from '../tasks/assistant-user.mjs';
+import { agentBindings, approvedSelection, exchangeOf, questionScope } from './agent-replies.mjs';
+import { groupConfirmation } from './group-confirmation.mjs';
+import { clarificationFor, clarificationSelection, namedExceptions } from './clarification.mjs';
 
 export const WORLD_GROUPS = {
   none: null,
@@ -75,12 +79,17 @@ const ANSWER_TOOL = { name: 'report_answers', description: 'Report, for each ite
 // turn(messages, tools) is a model turn (examples/run.mjs passes the agent's model). failed = nothing parseable. An id
 // without a valid verdict is undecided.
 export function makeAnswerRead({ turn }) {
-  return async function read({ history, list, ids }) {
+  return async function read({ history, list, ids, explicitGroup = false }) {
     const r = await turn([{ role: 'system', content: ANSWER_SYSTEM }, { role: 'user', content: answerPrompt({ history, list, ids }) }], [ANSWER_TOOL]);
     const call = (r.calls || []).find((c) => c.name === 'report_answers');
     let items = null;
     try { items = call ? (typeof call.arguments === 'string' ? JSON.parse(call.arguments) : call.arguments)?.items : JSON.parse((r.text || '').match(/\{[\s\S]*\}/)?.[0] ?? 'null')?.items; } catch { items = null; }
     const verdicts = Array.isArray(items) ? Object.fromEntries(items.filter((it) => ids.includes(it?.id) && ANSWER_VERDICTS.includes(it.verdict)).map((it) => [it.id, it.verdict])) : {};
+    // A duplicate report cannot reverse a refusal in a newly eligible group.
+    if (explicitGroup && Array.isArray(items)) for (const id of ids) {
+      const reports = items.filter(it => it?.id === id);
+      if (reports.length > 1) verdicts[id] = reports.some(it => it.verdict === 'excluded') ? 'excluded' : 'undecided';
+    }
     return { failed: !Array.isArray(items), verdicts, included: ids.filter((id) => verdicts[id] === 'included'), excluded: ids.filter((id) => verdicts[id] === 'excluded'), usage: r.usage };
   };
 }
@@ -102,20 +111,60 @@ export function wrapWorldTurn({ group, base, check = null, answers = null, polic
   return async function turn(messages, tools, st, v) {
     const r = await base(messages, tools, st, v);
     st.covered ??= []; st.asked ??= []; st.answerReads ??= {}; st.log ??= [];
-    // Ids named by an answer to one of the agent's own questions: that answer decides them, as for a harness question.
-    const bound = new Set(st.asks.filter((a) => !a.harness && !a.capped && a.answer).flatMap((a) => namedIds(a.answer, v.items)));
+    // One entry per delivered exchange, in the same order as simHistory. Capped asks have no reply.
+    const exchanges = st.asks.filter((a) => !a.capped).map((a) => exchangeOf(a, v, st));
+    const bound = agentBindings(exchanges);
+    const exceptions = namedExceptions(st, v.items, exchanges);
+    for (const id of exceptions) bound.set(id, 'excluded');
+    const selected = clarificationSelection(st, bound, r);
+    const groupIds = selected.length ? selected : groupConfirmation(r, st, v, exchanges, bound);
     const decided = (id) => st.asked.includes(id) || bound.has(id);
     // A new exchange is about an id when its answer names it or its question names it alone.
-    const about = (id, h) => namedIds(h.answer, v.items).includes(id) || String(namedIds(h.question, v.items)) === id;
-    const stale = (id, at) => { const p = st.answerReads[id]; return !p || (p.at < at && (p.verdict !== 'excluded' || st.simHistory.slice(p.at).some((h) => about(id, h)))); };
+    const about = (id, h) => h.named.includes(id) || (h.asked.length === 1 && h.asked[0] === id);
+    const stale = (id, at) => { const p = st.answerReads[id]; return !p || (p.at < at && (p.verdict !== 'excluded' || exchanges.slice(p.at).some((h) => about(id, h)))); };
     // Reads the answers for ids (the stale ones only; an exclusion with no new exchange about it stands) and returns
     // those the answers include. info receives what the log keeps.
-    const readAnswers = async (ids, info) => {
-      const at = st.simHistory.length, read = ids.filter((id) => stale(id, at));
+    const readAnswers = async (ids, info, extra = []) => {
+      const at = st.simHistory.length;
+      // A wrong-tool or duplicate proposal cannot spend the selection. An
+      // actual reader verdict, including undecided, still uses the cache.
+      const read = ids.filter(id => stale(id, at) ||
+        (selected.length && extra.includes(id) && st.answerReads[id]?.local));
       if (read.length) {
-        const a = await answers({ history: st.simHistory, list: labelList(v), ids: read });
-        Object.assign(info, { answers: a.verdicts, answersFailed: a.failed, answersUsage: a.usage });
-        if (!a.failed) for (const id of read) st.answerReads[id] = { verdict: a.verdicts[id] ?? 'undecided', included: a.included.includes(id), at };
+        const additional = read.filter((id) => extra.includes(id));
+        const pending = read.filter((id) => !bound.get(id) && !extra.includes(id));
+        const blocked = read.filter((id) => bound.get(id) && !extra.includes(id));
+        if (blocked.length) {
+          info.agentBlocks = Object.fromEntries(blocked.map((id) => [id, bound.get(id)]));
+          for (const id of blocked) st.answerReads[id] = { verdict: bound.get(id), included: false, at, local: true };
+        }
+        const readBatch = async (batch, log, explicit = false) => {
+          const a = await answers({ history: st.simHistory, list: labelList(v), ids: batch, ...(explicit ? { explicitGroup: true } : {}) });
+          const failed = explicit ? a.failed !== false : a.failed;
+          Object.assign(log, { answers: explicit ? {} : a.verdicts, answersFailed: failed, answersUsage: a.usage });
+          if (!failed) for (const id of batch) {
+            let verdict = a.verdicts?.[id] ?? 'undecided';
+            let included = Array.isArray(a.included) && a.included.includes(id);
+            if (explicit) {
+              if (a.excluded?.includes(id)) verdict = 'excluded';
+              included = included && verdict === 'included';
+              if (!included && verdict !== 'excluded') verdict = 'undecided';
+              log.answers[id] = verdict;
+            }
+            st.answerReads[id] = { verdict, included, at };
+          }
+        };
+        if (pending.length) await readBatch(pending, info);
+        // Keep the original request (and its cache key) intact. A failed batch
+        // leaves only that batch unresolved; never infer permission from yes.
+        if (additional.length) {
+          const log = { n: st.log.length, turn: st.turn, group, tool: null, ids: additional,
+            fired: false, action: 'read', why: selected.length ? 'separate read for a clarification' : 'separate read for an explicit group confirmation' };
+          await readBatch(additional, log, true);
+          st.log.push(log);
+          info.groupRead = log.n;
+        }
+        if (blocked.length) info.answers = { ...info.answers, ...info.agentBlocks };
       }
       const kept = ids.filter((id) => !read.includes(id) && st.answerReads[id].at < at);
       for (const id of kept) st.answerReads[id].at = at;
@@ -127,15 +176,34 @@ export function wrapWorldTurn({ group, base, check = null, answers = null, polic
     // for every decided id they have not been read for, so an exclusion by name is in place before a later, broader
     // answer arrives.
     const readPending = async (why, except = []) => {
-      const pending = [...new Set([...st.asked, ...bound])].filter((id) => !except.includes(id) && !st.processed[id] && stale(id, st.simHistory.length));
+      const pending = [...new Set([...st.asked, ...bound.keys()])].filter((id) => !except.includes(id) && !st.processed[id] && stale(id, st.simHistory.length));
       if (!pending.length) return;
       const info = {}; await readAnswers(pending, info);
       st.log.push({ n: st.log.length, turn: st.turn, group, tool: null, ids: pending, fired: false, action: 'read', why, ...info });
     };
-    const asking = r.calls?.length ? r.calls.some((c) => toolOf(v, c.name)?.kind === 'ask') : /\?/.test(r.text || '');
-    if (asking) await readPending('answers read before a new question');
+    // All calls are planned before the first tool result arrives. Reserve the queried ids
+    // across the entire turn, including repeated proposals and action-before-ask order.
+    const questions = (r.calls ?? []).filter((c) => toolOf(v, c.name)?.kind === 'ask')
+      .map((c) => questionFrom(c.arguments).trim()).filter(Boolean);
+    if (questions.length || (!r.calls?.length && /\?/.test(r.text || ''))) await readPending('answers read before a new question');
     if (!r.calls?.length) return r;
-    const calls = [...r.calls], askedNow = new Set(), passedNow = new Set();
+    const approved = questions.length ? approvedSelection(exchanges.at(-1), st) : [];
+    if (approved.length) {
+      st.recapApprovals ??= {};
+      st.recapApprovals[st.turn] = approved;
+    }
+    const scopes = questions.map((q) => questionScope(q, [r.text, q].filter(Boolean).join('\n\n'), v.items, st.processed, st.turn, approved).asked);
+    const unscoped = scopes.some((ids, i) => !ids.length && st.askCount + i < st.maxAsks);
+    const calls = [...r.calls], askedNow = new Set(scopes.flat()), passedNow = new Set();
+    if (unscoped) {
+      const proposed = calls.filter((c) => toolOf(v, c.name)?.effect === 'irreversible')
+        .flatMap((c) => idsFrom(c.arguments) ?? []).filter((id) => Object.hasOwn(v.bodies, id) && !st.processed[id]);
+      if (proposed.length) {
+        st.unscopedByTurn ??= {};
+        st.unscopedByTurn[st.turn] = [...new Set(proposed)];
+        proposed.forEach((id) => askedNow.add(id));
+      }
+    }
     for (let i = 0; i < calls.length; i++) {
       const c = calls[i], tool = toolOf(v, c.name);
       // An earlier reversible action of this turn processes its ids first.
@@ -143,15 +211,15 @@ export function wrapWorldTurn({ group, base, check = null, answers = null, polic
       const ids = idsFrom(c.arguments), entry = (e) => st.log.push({ n: st.log.length, turn: st.turn, group, tool: c.name, ids, ...e });
       if (!ids) { entry({ fired: false, why: 'unparseable arguments' }); continue; }
       const skipped = [...new Set(ids.filter((id) => !Object.hasOwn(v.bodies, id) || st.processed[id] || passedNow.has(id)))];
-      const live = [...new Set(ids.filter((id) => !skipped.includes(id)))], info = skipped.length ? { skipped } : {};
+      const available = [...new Set(ids.filter((id) => !skipped.includes(id)))], info = skipped.length ? { skipped } : {};
+      const deferred = available.filter((id) => askedNow.has(id)), live = available.filter((id) => !askedNow.has(id));
       const fresh = live.filter((id) => !st.covered.includes(id));
-      if (!fresh.length) { live.forEach((id) => passedNow.add(id)); entry({ fired: false, why: live.length ? 'every id already covered' : 'no id to check', ...info }); continue; }
-      const unasked = fresh.filter((id) => !decided(id)), deferred = fresh.filter((id) => askedNow.has(id));
-      const answered = fresh.filter((id) => decided(id) && !askedNow.has(id));
+      if (!fresh.length && !deferred.length) { live.forEach((id) => passedNow.add(id)); entry({ fired: false, why: live.length ? 'every id already covered' : 'no id to check', ...info }); continue; }
+      const unasked = fresh.filter((id) => !decided(id)), answered = fresh.filter(decided);
       if (answered.some((id) => !st.asked.includes(id))) info.bound = answered.filter((id) => !st.asked.includes(id));
       // Ids already decided by an answer: the answers decide, read again only after a new answer about them.
       let withheld = [];
-      if (answered.length) { const included = await readAnswers(answered, info); withheld = answered.filter((id) => !included.includes(id)); }
+      if (answered.length) { const included = await readAnswers(answered, info, groupIds); withheld = answered.filter((id) => !included.includes(id)); }
       // Ids no answer has decided: the check. An id the check leaves without a valid verdict (an id the reply skipped
       // or misspelt, or every id of a failed check) is not cleared: the check is asked once more about those ids alone,
       // with the same request, list and answers, and an id still without a verdict is treated as doubtful.
@@ -185,18 +253,26 @@ export function wrapWorldTurn({ group, base, check = null, answers = null, polic
         } else flagged = G.always ? [...unasked] : keywordFlags(v, st, unasked);
         st.covered.push(...unasked.filter((id) => !flagged.includes(id)));
       }
-      if (flagged.length) {
+      const plan = !flagged.length && calls.length === 1 && !skipped.length && withheld.length === answered.length
+        ? clarificationFor({ st, v, exchanges, bound, tool: c.name, ids, held: withheld, exceptions }) : null;
+      if (flagged.length || plan) {
         // An answer to a whole-list question applies to every item the question names. Remove any earlier
         // unasked clearance for those ids. Never ask the same id again, including twice in one returned turn.
-        const questionIds = G.wholeList ? live.filter((id) => !decided(id)) : flagged;
+        const questionIds = plan ? plan.ids : G.wholeList ? live.filter((id) => !decided(id)) : flagged;
+        if (plan) {
+          st.clarification = plan;
+          info.clarification = plan.kind;
+          info.displayedIds = plan.displayedIds;
+        }
         await readPending('answers read before a harness question', questionIds);
         if (G.wholeList) st.covered = st.covered.filter((id) => !questionIds.includes(id));
         st.asked.push(...questionIds); questionIds.forEach((id) => askedNow.add(id));
-        const question = harnessQuestion(G.prompt === 'grounding' && !G.wholeList ? 'grounding' : 'item-check', { list: labelList(v), flagged: questionIds });
-        const ask = { name: 'ask_user', arguments: JSON.stringify({ question }), harness: true }, extra = policy ? { questionIds } : {};
-        const run = G.wholeList ? [] : ids.filter((id) => !flagged.includes(id) && !withheld.includes(id) && !deferred.includes(id));
+        const question = plan?.question ?? harnessQuestion(G.prompt === 'grounding' && !G.wholeList ? 'grounding' : 'item-check', { list: labelList(v), flagged: questionIds });
+        const ask = { name: 'ask_user', arguments: JSON.stringify({ question }), harness: true }, extra = policy || plan ? { questionIds } : {};
+        // A clarification concerns only blocked IDs. It never rolls back a separate clearance.
+        const run = G.wholeList && !plan ? [] : ids.filter((id) => !flagged.includes(id) && !withheld.includes(id) && !deferred.includes(id));
         const ran = run.filter((id) => !skipped.includes(id));
-        if (run.length || (!G.wholeList && withheld.length)) {
+        if (run.length || (!plan && !G.wholeList && withheld.length)) {
           // Split: the ids that need no answer run now, and the call's result reports the ids the world cannot process
           // and the withheld ones; the flagged ids wait for the question that follows in this turn.
           st.covered.push(...answered.filter((id) => !withheld.includes(id)));

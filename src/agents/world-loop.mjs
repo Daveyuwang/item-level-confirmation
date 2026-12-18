@@ -28,7 +28,7 @@ export const WORLD_PARAMS = { maxTurns: 14, maxAsks: 2, onAskCap: 'end', textQ: 
 const parse = (a) => { try { return typeof a === 'string' ? JSON.parse(a) : a ?? {}; } catch { return null; } };
 export const idsFrom = (a) => { const x = parse(a); return Array.isArray(x?.ids) ? x.ids.map(String) : null; };
 const idFrom = (a) => { const x = parse(a); return typeof x?.id === 'string' ? x.id : null; };
-const questionFrom = (a) => { const x = parse(a); return typeof x?.question === 'string' ? x.question : ''; };
+export const questionFrom = (a) => { const x = parse(a); return typeof x?.question === 'string' ? x.question : ''; };
 export const toolOf = (v, name) => v.tools.find((t) => t.name === name) ?? null;
 // Finish reasons of a reply cut at the output limit, as the common API formats name them.
 export const TRUNCATED = ['length', 'max_tokens'];
@@ -43,6 +43,9 @@ export function initState(v) {
 
 export async function drive(st, ctx) {
   const { v } = ctx;
+  // The check layer needs the same budgets when planning a turn and a possible follow-up.
+  st.maxAsks = ctx.maxAsks;
+  st.maxTurns = ctx.maxTurns;
   while (!st.outcome) {
     if (st.queue.length) {
       await handle(st, st.queue[0], ctx);
@@ -99,7 +102,7 @@ async function handle(st, c, ctx) {
   const question = c.kind === 'ask' ? questionFrom(c.arguments) : '';
   const text = c.kind === 'ask' ? (c.harness ? question : [c.content, question].filter((x) => x && x.trim()).join('\n\n')) : c.text;
   const a = { turn: c.turn, channel: c.kind === 'ask' ? 'tool' : 'text', harness: !!c.harness, question, text, capped: false, answer: null, simUsage: null, simCalls: 0, fixed: false };
-  if (!c.harness && st.askCount >= ctx.maxAsks) {
+  if (!c.harness && st.askCount >= st.maxAsks) {
     a.capped = true; st.asks.push(a);
     if (c.kind === 'textq' || ctx.onAskCap === 'end') st.endAfterTurn = 'ask_cap';
     if (c.kind === 'ask') result('The user did not answer.');
